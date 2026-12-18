@@ -1,0 +1,8 @@
+# Local workspace: ignore everything by default
+*
+
+# Keep only the project cover and the final presentation
+!.gitignore
+!README.md
+!slides/
+!slides/**
