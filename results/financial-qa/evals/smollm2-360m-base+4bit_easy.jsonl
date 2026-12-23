@@ -1,0 +1,1000 @@
+{"id": "test-0", "ok": false, "prediction": 2019.0, "raw": "2019.0"}
+{"id": "test-1", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-2", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-3", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-4", "ok": false, "prediction": 176.0, "raw": "{\n  \"answer\": 176\n}"}
+{"id": "test-5", "ok": false, "prediction": 1e+114, "raw": "{\n  \"answer\": 999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"}
+{"id": "test-6", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-7", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-8", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-9", "ok": false, "prediction": 18.1, "raw": "{\n  \"answer\": 18.1\n}"}
+{"id": "test-10", "ok": false, "prediction": 2016.0, "raw": "{\n  \"answer\": 2016\n}"}
+{"id": "test-11", "ok": false, "prediction": 5e+113, "raw": "{\n  \"answer\": 500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-12", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-13", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-14", "ok": false, "prediction": 2022.0, "raw": "{\n  \"answer\": 2022\n}"}
+{"id": "test-15", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-16", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-17", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-18", "ok": false, "prediction": 61.0, "raw": "{\n  \"answer\": 61\n}"}
+{"id": "test-19", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-20", "ok": false, "prediction": 10728.0, "raw": "{\n  \"answer\": 10728\n}"}
+{"id": "test-21", "ok": false, "prediction": 44.0, "raw": "{\n  \"answer\": 44\n}"}
+{"id": "test-22", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-23", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-24", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-25", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-26", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-27", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-28", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-29", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-30", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-31", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-32", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-33", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-34", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-35", "ok": false, "prediction": null, "raw": "exceeds context window"}
+{"id": "test-36", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-37", "ok": false, "prediction": 218.0, "raw": "218"}
+{"id": "test-38", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-39", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-40", "ok": false, "prediction": 2008.0, "raw": "2008"}
+{"id": "test-41", "ok": false, "prediction": 2007.0, "raw": "2007"}
+{"id": "test-42", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-43", "ok": true, "prediction": 4333146.0, "raw": "{\n  \"answer\": 4333146\n}"}
+{"id": "test-44", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-45", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-46", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-47", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-48", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-49", "ok": false, "prediction": 2003.0, "raw": "{\n  \"answer\": 2003,\n  \"number\": 2003,\n  \"number2\": 2002,\n  \"number3\": 5.5,\n  \"number4\": 7.2,\n  \"number5\": 17.7,\n  \"number6\": 9.2,\n  \"number7\": 5.8,\n  \"number8\": 5.8,\n  \"number9\": 1.8,\n  \"number10\": 7.4,\n  \"number11\":"}
+{"id": "test-50", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-51", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-52", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-53", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-54", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-55", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-56", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-57", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-58", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-59", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-60", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-61", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-62", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-63", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-64", "ok": false, "prediction": 5.56, "raw": "{\n  \"answer\": 5.56\n}"}
+{"id": "test-65", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-66", "ok": false, "prediction": 12067.3, "raw": "{\n  \"total_off_balance_sheet_obligations\": 12067.3,\n  \"total_long_term_obligations\": 3112.0,\n  \"total_long_term_obligations_with_payments_due_by_fiscal_year\": 2019,\n  \"total_long_term_obligations_with_payments_due_by_fiscal_year_with_payments_due_by_fiscal_year_and_fiscal"}
+{"id": "test-67", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00\n}"}
+{"id": "test-68", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-69", "ok": false, "prediction": 2007.0, "raw": "{\n  \"answer\": 2007\n}"}
+{"id": "test-70", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-71", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-72", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-73", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-74", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-75", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-76", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-77", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-78", "ok": false, "prediction": 27.3, "raw": "{\n  \"average train speed\": 27.3,\n  \"average terminal dwell time\": 24.8,\n  \"average rail car inventory\": 283.1,\n  \"gross ton-miles\": 846.5,\n  \"gross ton-miles\": 562.6,\n  \"gross ton-miles\": 561.8,\n  \"gross ton-miles\": 479.2,\n  \"gross ton-miles\": 562.6,"}
+{"id": "test-79", "ok": false, "prediction": null, "raw": "exceeds context window"}
+{"id": "test-80", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-81", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-82", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-83", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-84", "ok": false, "prediction": 0.8878, "raw": "{\n  \"answer\": 0.8878000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-85", "ok": false, "prediction": 2018.0, "raw": "The change in percentage of sales represented by gross profit between 2018 and 2019 is 16%."}
+{"id": "test-86", "ok": false, "prediction": 2019.0, "raw": "The total change in general and administrative expenses from Fiscal year 2019 to 2019 is 2682."}
+{"id": "test-87", "ok": false, "prediction": 2018.0, "raw": "The change in total revenue between 2018 and 2019 is -9%."}
+{"id": "test-88", "ok": false, "prediction": 2019.0, "raw": "The difference in total costs incurred between 2019 and 2018 is 7169 - 7845 = 924."}
+{"id": "test-89", "ok": false, "prediction": 2018.0, "raw": "The change in percentage of sales represented by provision for income taxes between 2018 and 2019 is 10%."}
+{"id": "test-90", "ok": false, "prediction": 30.0, "raw": "The change in the cash amount between June 30 and December 31, 2019 is $ -38"}
+{"id": "test-91", "ok": false, "prediction": 2.1, "raw": "2.1"}
+{"id": "test-92", "ok": false, "prediction": 1165.7, "raw": "{\"answer\": 1165.7}"}
+{"id": "test-93", "ok": false, "prediction": 1496.5, "raw": "{\"answer\": 1496.5}"}
+{"id": "test-94", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-95", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-96", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-97", "ok": false, "prediction": 2019.0, "raw": "2019: 592"}
+{"id": "test-98", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-99", "ok": false, "prediction": 2018.0, "raw": "The change in sales between 2018 and 2019 is 788948 - 718892 = 78948."}
+{"id": "test-100", "ok": false, "prediction": 2018.0, "raw": "The change in operating expenses between 2018 and 2019 is 1611."}
+{"id": "test-101", "ok": false, "prediction": 27.0, "raw": "{\"Revenues\": {\"April 27, 2019\": 1073.3, \"April 28, 2018\": 1095.0}}"}
+{"id": "test-102", "ok": false, "prediction": 100.1, "raw": "The change in closing cash is 100.1"}
+{"id": "test-103", "ok": false, "prediction": 295.2, "raw": "295.2"}
+{"id": "test-104", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-105", "ok": false, "prediction": 4.0, "raw": "The sum of the operating revenues for Bell Wireless in Q4 2019 and 2018 is 2493.0"}
+{"id": "test-106", "ok": false, "prediction": 2019.0, "raw": "The sum of the operating revenues for Bell Media in 2019 and 2018 is 879."}
+{"id": "test-107", "ok": false, "prediction": 2017.0, "raw": "The change in Total interest expense, net presented in the consolidated statements of income in which the effects of cash flow hedges are recorded between 2017 and 2018 is 140."}
+{"id": "test-108", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-109", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-110", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": 13477758, \"2018\": 10692594}}"}
+{"id": "test-111", "ok": false, "prediction": 2019.0, "raw": "2019  $000"}
+{"id": "test-112", "ok": false, "prediction": 2018.0, "raw": "The increase in Statutory Audit, Certification, Audit of Individual and Consolidated Financial Statements from the period 2018 to 2019 is 10000000."}
+{"id": "test-113", "ok": false, "prediction": 2019.0, "raw": "The change in prepaid expenses between 2019 and 2018 is 1946."}
+{"id": "test-114", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-115", "ok": false, "prediction": 2018.0, "raw": "The change in Share options outstanding from 2018 to 2019 is 6209 - 6230."}
+{"id": "test-116", "ok": false, "prediction": 53.0, "raw": "53"}
+{"id": "test-117", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-118", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-119", "ok": false, "prediction": 2018.0, "raw": "The total ending goodwill for the years 2018 and 2019 is 1769.4"}
+{"id": "test-120", "ok": false, "prediction": 2018.0, "raw": "The change in revenue from software maintenance between 2018 and 2019 is 10811 - 9613 = 159."}
+{"id": "test-121", "ok": false, "prediction": null, "raw": "{number}"}
+{"id": "test-122", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-123", "ok": false, "prediction": 2018.0, "raw": "The increase in revenue from 2018 to 2019 is 12."}
+{"id": "test-124", "ok": false, "prediction": 2018.0, "raw": "The increase in the Adjusted EBITDA margin from 2018 to 2019 is 0.5 (5%)."}
+{"id": "test-125", "ok": false, "prediction": 2018.0, "raw": "The increase in Furniture and equipment from 2018 to 2019 is 16050 units."}
+{"id": "test-126", "ok": false, "prediction": 2019.0, "raw": "2019 Accrued pension liabilities"}
+{"id": "test-127", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-128", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-129", "ok": false, "prediction": null, "raw": "\"First Quarter\" \n\"Second Quarter\" \n\"Third Quarter\" \n\"Fourth Quarter\""}
+{"id": "test-130", "ok": false, "prediction": 2019.0, "raw": "2019.0"}
+{"id": "test-131", "ok": false, "prediction": 2018.0, "raw": "The change in total net sales between 2018 and 2019 is 1000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-132", "ok": false, "prediction": 2018.0, "raw": "The change in the amount of Raw Materials between 2018 and 2019 is 1111."}
+{"id": "test-133", "ok": false, "prediction": 100.0, "raw": "The difference in the fair value between purchased technology and trademarks and tradenames is 100."}
+{"id": "test-134", "ok": false, "prediction": 2019.0, "raw": "The difference in interest expenses in 2019 and 2018 is 1,000."}
+{"id": "test-135", "ok": false, "prediction": 2019.0, "raw": "The total cost of revenue in 2019 is 48881."}
+{"id": "test-136", "ok": false, "prediction": null, "raw": "{number}"}
+{"id": "test-137", "ok": false, "prediction": 2018.0, "raw": "The difference between the net cash provided by operating activities from 2018 to 2019 is 14551 - 15386 = -572."}
+{"id": "test-138", "ok": false, "prediction": 2.5, "raw": "2.5"}
+{"id": "test-139", "ok": false, "prediction": 2018.0, "raw": "The change in the total gross accounts receivable between 2018 and 2019 is 19493."}
+{"id": "test-140", "ok": false, "prediction": 616.0, "raw": "The answer to your question is 616."}
+{"id": "test-141", "ok": false, "prediction": 2019.0, "raw": "\"2019\""}
+{"id": "test-142", "ok": false, "prediction": 44.5, "raw": "44.5"}
+{"id": "test-143", "ok": false, "prediction": 2019.0, "raw": "The absolute percentage change in Expected volatility between 2019 and 2020 is 11.6%."}
+{"id": "test-144", "ok": false, "prediction": 2018.0, "raw": "2018"}
+{"id": "test-145", "ok": false, "prediction": 2018.0, "raw": "2018"}
+{"id": "test-146", "ok": false, "prediction": 59545.0, "raw": "The number of services changed from 59545 in 2018 to 64476 in 2019."}
+{"id": "test-147", "ok": false, "prediction": 2020.0, "raw": "{\"2020  2024\": {\"Ground\": 381, \"Building\": 697}}"}
+{"id": "test-148", "ok": false, "prediction": 2025.0, "raw": "{\"2025  2034\": {\"Ground\": 40, \"Building\": 135}}"}
+{"id": "test-149", "ok": false, "prediction": 2020.0, "raw": "The difference in ground leases between 2020 and 2029 is 198 leases."}
+{"id": "test-150", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": 0.4}}"}
+{"id": "test-151", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-152", "ok": false, "prediction": 2017.0, "raw": "The number of Additions based on tax positions taken during a prior period between 2017 and 2018 is 4479."}
+{"id": "test-153", "ok": false, "prediction": 2018.0, "raw": "The change in the land value from 2018 to 2019 is 11.6."}
+{"id": "test-154", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-155", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-156", "ok": false, "prediction": 2019.0, "raw": "The total deposits in 2019 and 2018 are:\n2338 and 8620"}
+{"id": "test-157", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-158", "ok": false, "prediction": 2019.0, "raw": "The change in Property, Plant, and Equipment, Net in 2019 from 2018 is 1056."}
+{"id": "test-159", "ok": false, "prediction": 2019.0, "raw": "2019 Transportation Solutions"}
+{"id": "test-160", "ok": false, "prediction": 2.0, "raw": "2"}
+{"id": "test-161", "ok": false, "prediction": 1.0, "raw": "The number of outstanding shares at 1 April 2019 is 3104563."}
+{"id": "test-162", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-163", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-164", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-165", "ok": false, "prediction": 181.0, "raw": "The difference between 181-360 due for all countries is 1912"}
+{"id": "test-166", "ok": false, "prediction": 2019.0, "raw": "The difference in total accrued liabilities between 2019 and 2018 is 1659 - 1433 = 226."}
+{"id": "test-167", "ok": false, "prediction": 2021.0, "raw": "The change in operating leases between 2021 and 2022 is 135."}
+{"id": "test-168", "ok": false, "prediction": 2022.0, "raw": "The change in finance leases between 2022 and 2023 is 1134."}
+{"id": "test-169", "ok": false, "prediction": 1530000.0, "raw": "The difference in fair value between current assets and fixed assets is 1,530,000."}
+{"id": "test-170", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-171", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": \"Number\", \"2018\": \"Number\"}, \"Outstanding at 1 April\": {\"2019\": 690791, \"2018\": 776045}, \"Dividend shares awarded\": {\"2019\": 4518, \"2018\": 9778}, \"Forfeited\": {\"2019\": -9275, \"2018\": -75986}, \"Rele"}
+{"id": "test-172", "ok": false, "prediction": 2018.0, "raw": "The change in sales in Germany between 2018 and 2019 is 167251."}
+{"id": "test-173", "ok": false, "prediction": 2019.0, "raw": "The change in sales in Mexico between 2019 and 2018 is 119502."}
+{"id": "test-174", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": 1910, \"2018\": 14740, \"$\": -12830, \"%\": -87}}"}
+{"id": "test-175", "ok": false, "prediction": 2019.0, "raw": "2019: 2266"}
+{"id": "test-176", "ok": false, "prediction": 2018.0, "raw": "The change in the WACC between 2018 and 2019 is 0.095."}
+{"id": "test-177", "ok": false, "prediction": 2019.0, "raw": "The change in net income between fiscal years 2019 and 2018 is 61431."}
+{"id": "test-178", "ok": false, "prediction": 42.0, "raw": "42"}
+{"id": "test-179", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-180", "ok": false, "prediction": 2019.0, "raw": "The difference in the increase of Travel and communication expense in fiscal years 2019 and 2018 as compared to 2017 is 1166."}
+{"id": "test-181", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-182", "ok": false, "prediction": 2019.0, "raw": "2019: -- Fourth Quarter: 14.96, 10.26\n2019: -- Third Quarter: 20.6, 10.95\n2019: -- Second Quarter: 20.6, 10.95\n2019: -- First Quarter: 7.35, 6.0"}
+{"id": "test-183", "ok": false, "prediction": 2019.0, "raw": "2019: -- Fourth Quarter: 14.96, 10.26, 20.6, 12.61, 6.0"}
+{"id": "test-184", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-185", "ok": false, "prediction": 2018.0, "raw": "The increase in revenue from 2018 to 2019 is 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-186", "ok": false, "prediction": 2018.0, "raw": "The increase in the Adjusted EBITDA margin from 2018 to 2019 is 1.8."}
+{"id": "test-187", "ok": false, "prediction": 28322.0, "raw": "28322"}
+{"id": "test-188", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-189", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-190", "ok": false, "prediction": 2018.0, "raw": "The change in the Dilutive impact of employee equity award plans between 2018 and 2019 is 1.5."}
+{"id": "test-191", "ok": false, "prediction": 200.0, "raw": "200"}
+{"id": "test-192", "ok": false, "prediction": 30.0, "raw": "The notional amount of the interest rate swaps -- Maturity date: 30"}
+{"id": "test-193", "ok": false, "prediction": 2018.0, "raw": "The change in the Selling, general and administrative expense from 2018 to 2019 is 11156."}
+{"id": "test-194", "ok": false, "prediction": 138.7, "raw": "138.7"}
+{"id": "test-195", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-196", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-197", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-198", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-199", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-200", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-201", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-202", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-203", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-204", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-205", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-206", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-207", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-208", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-209", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-210", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-211", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-212", "ok": false, "prediction": 71.0, "raw": "{\n  \"answer\": 71\n}"}
+{"id": "test-213", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-214", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-215", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-216", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-217", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-218", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-219", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-220", "ok": false, "prediction": 163.0, "raw": "{\n  \"answer\": 163\n}"}
+{"id": "test-221", "ok": false, "prediction": 1.99e+113, "raw": "{\n  \"answer\": 199000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-222", "ok": false, "prediction": 3005.0, "raw": "{\n  \"answer\": 3005\n}"}
+{"id": "test-223", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-224", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-225", "ok": false, "prediction": 2006.0, "raw": "2006 2005 2004 2005 2004"}
+{"id": "test-226", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-227", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-228", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-229", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00\n}"}
+{"id": "test-230", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-231", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-232", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-233", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-234", "ok": false, "prediction": 2.0154e+113, "raw": "{\n  \"answer\": 201540000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-235", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-236", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-237", "ok": false, "prediction": 1.23456789e+113, "raw": "{\n  \"answer\": 123456789000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-238", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-239", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-240", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-241", "ok": false, "prediction": 2007.0, "raw": "{\n  \"answer\": 2007\n}"}
+{"id": "test-242", "ok": false, "prediction": 187.0, "raw": "{\n  \"answer\": 187\n}"}
+{"id": "test-243", "ok": false, "prediction": 46.0, "raw": "{\n  \"answer\": 46\n}"}
+{"id": "test-244", "ok": true, "prediction": 4.7, "raw": "{\n  \"answer\": 4.70%\n}"}
+{"id": "test-245", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-246", "ok": false, "prediction": 140.0, "raw": "{\n  \"answer\": 140\n}"}
+{"id": "test-247", "ok": false, "prediction": 2019.0, "raw": "2019s net derivative liabilities under bilateral agreements (excluding collateral posted to reduce these liabilities)"}
+{"id": "test-248", "ok": false, "prediction": 4648.0, "raw": "{\n  \"answer\": 4648\n}"}
+{"id": "test-249", "ok": false, "prediction": 140.0, "raw": "{\n  \"answer\": 140\n}"}
+{"id": "test-250", "ok": false, "prediction": 250.0, "raw": "250"}
+{"id": "test-251", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-252", "ok": false, "prediction": 0.65, "raw": "{\n  \"answer\": 0.65\n}"}
+{"id": "test-253", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-254", "ok": false, "prediction": 5e+113, "raw": "{\n  \"answer\": 500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-255", "ok": false, "prediction": 3.55, "raw": "3.55%"}
+{"id": "test-256", "ok": false, "prediction": 5.0765, "raw": "{\n  \"answer\": 5.0765\n}"}
+{"id": "test-257", "ok": false, "prediction": 1000.0, "raw": "1000"}
+{"id": "test-258", "ok": false, "prediction": 1.0, "raw": "1.0"}
+{"id": "test-259", "ok": false, "prediction": 4.4, "raw": "The Calmar ratio is 4.4%"}
+{"id": "test-260", "ok": false, "prediction": 30.0, "raw": "The probable net shift in XYZ Corporation's total assets on 30 June 2006 due to this sale is 10000"}
+{"id": "test-261", "ok": false, "prediction": 0.00567890625, "raw": "{\n  \"answer\": 0.00567890625\n}"}
+{"id": "test-262", "ok": false, "prediction": 2012.0, "raw": "The predicted return for the consumer credit industry in 2012 is 3.8%."}
+{"id": "test-263", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-264", "ok": false, "prediction": 27.0, "raw": "{\"Revenue .\": {\"July 27, 2019 (1)\": 13428.0, \"April 27, 2019\": 12958.0, \"January 26, 2019\": 12446.0, \"October 27, 2018\": 13072.0}}"}
+{"id": "test-265", "ok": false, "prediction": 20.0, "raw": "20"}
+{"id": "test-266", "ok": false, "prediction": 57299.0, "raw": "57299"}
+{"id": "test-267", "ok": true, "prediction": 1400.0, "raw": "1400"}
+{"id": "test-268", "ok": false, "prediction": 460000.0, "raw": "The answer to the question is 460000"}
+{"id": "test-269", "ok": false, "prediction": 460000.0, "raw": "The answer to the question is 460000"}
+{"id": "test-270", "ok": false, "prediction": 31.0, "raw": "31"}
+{"id": "test-271", "ok": false, "prediction": 2019.0, "raw": "The total consolidated net revenue in 2019 and 2019 is 6489."}
+{"id": "test-272", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-273", "ok": false, "prediction": 2006.0, "raw": "2006 2005 2004 as restated (1)"}
+{"id": "test-274", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-275", "ok": false, "prediction": 312007.0, "raw": "{\n  \"totalInMillionsOfCashOutflowToSatisfyContractObligationsAndConcommitmentsAsOfDecember312007\": {\n    \"capitalLeases\": {\n      \"interestOnBorrowUnderFacilitiesUnderDefaultsAndRatingsTriggersAndCovenantsAndCovenantsAndCovenantsAndCovenantsAndCovenantsAndCovenantsAndCovenantsAndCovenantsAndCovenant"}
+{"id": "test-276", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-277", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-278", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-279", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-280", "ok": false, "prediction": 2016.0, "raw": "2016 compared to 2015 mfc 2019s net sales in 2016 decreased $ 162 million , or 2% ( 2 % ) , compared to 2015 . the decrease was attributable to lower net sales of approximately $ 205 million for air and missile defense programs due to decreased volume ( primarily thaad ) ; and lower net sales of app"}
+{"id": "test-281", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-282", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-283", "ok": false, "prediction": 2011.0, "raw": "{\n  \"answer\": 2011\n}"}
+{"id": "test-284", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-285", "ok": false, "prediction": 2018.0, "raw": "2018 2019 2018 2019 2018 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 "}
+{"id": "test-286", "ok": false, "prediction": 292.0, "raw": "{\n  \"total_cumulative_effect_of_adoption\": 292\n}"}
+{"id": "test-287", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013,\n  \"answer\": 2012,\n  \"answer\": 2011,\n  \"answer\": 2010,\n  \"answer\": 2009,\n  \"answer\": 2008,\n  \"answer\": 2007,\n  \"answer\": 2006,\n  \"answer\": 2005,\n  \"answer\": 2004,\n  \"answer\": 2003,\n  \"answer\": 2002"}
+{"id": "test-288", "ok": false, "prediction": 163.0, "raw": "{\n  \"answer\": 163\n}"}
+{"id": "test-289", "ok": false, "prediction": 218.0, "raw": "218"}
+{"id": "test-290", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-291", "ok": false, "prediction": 1.99e+113, "raw": "{\n  \"answer\": 199000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-292", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-293", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-294", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-295", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-296", "ok": false, "prediction": 5e+113, "raw": "{\n  \"answer\": 500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-297", "ok": false, "prediction": 2019.0, "raw": "2019s 2010 minimum required contribution to its defined benefit pension plans was reduced from $ 525 million to approximately $ 460 million"}
+{"id": "test-298", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-299", "ok": false, "prediction": 200.0, "raw": "{\n  \"answer\": 200\n}"}
+{"id": "test-300", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-301", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-302", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-303", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-304", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-305", "ok": false, "prediction": 6.8, "raw": "{\n  \"number\": 6.8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-306", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-307", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-308", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-309", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100\n}"}
+{"id": "test-310", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-311", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-312", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-313", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-314", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-315", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-316", "ok": false, "prediction": 1e+113, "raw": "{\n  \"number\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-317", "ok": false, "prediction": 2017.0, "raw": "{\n  \"answer\": 2017\n}"}
+{"id": "test-318", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-319", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-320", "ok": false, "prediction": 187.0, "raw": "{\n  \"answer\": 187\n}"}
+{"id": "test-321", "ok": false, "prediction": 24.0, "raw": "{\n  \"number\": 24.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-322", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-323", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-324", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-325", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-326", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-327", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-328", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2017,\n  \"answer\": 2016,\n  \"answer\": 2015,\n  \"answer\": 2019\n}"}
+{"id": "test-329", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-330", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-331", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-332", "ok": false, "prediction": 2013.0, "raw": "2013"}
+{"id": "test-333", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-334", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-335", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-336", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-337", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-338", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-339", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-340", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-341", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-342", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00\n}"}
+{"id": "test-343", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-344", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-345", "ok": false, "prediction": 1e+113, "raw": "{\n  \"number\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-346", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-347", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-348", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-349", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-350", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-351", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-352", "ok": false, "prediction": 2018.0, "raw": "2018 2019 2018 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 2019 "}
+{"id": "test-353", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-354", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-355", "ok": false, "prediction": 2030.0, "raw": "{\n  \"answer\": 2030\n}"}
+{"id": "test-356", "ok": false, "prediction": 1e+114, "raw": "{\n  \"answer\": 999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999999"}
+{"id": "test-357", "ok": false, "prediction": 3005.0, "raw": "{\n  \"answer\": 3005\n}"}
+{"id": "test-358", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-359", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-360", "ok": false, "prediction": 2006.0, "raw": "2006 2005 2004 2005 2004"}
+{"id": "test-361", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-362", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-363", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-364", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-365", "ok": false, "prediction": 2016.0, "raw": "2016: 2015: 2014: 2013: 2012: 2011: 2010: 2009: 2008: 2007: 2006: 2005: 2004: 2003: 2002: 2001: 2000: 1999: 1998: 1997: "}
+{"id": "test-366", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-367", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-368", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-369", "ok": false, "prediction": 3.456789012345679, "raw": "{\n  \"answer\": 3.4567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345"}
+{"id": "test-370", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-371", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-372", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-373", "ok": false, "prediction": 46.0, "raw": "{\n  \"answer\": 46\n}"}
+{"id": "test-374", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-375", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-376", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-377", "ok": false, "prediction": 2008.0, "raw": "{\n  \"answer\": 2008\n}"}
+{"id": "test-378", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-379", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-380", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-381", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-382", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-383", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-384", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-385", "ok": false, "prediction": 2019.0, "raw": "{\n  \"number\": 2019,\n  \"answer\": 2019"}
+{"id": "test-386", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-387", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-388", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-389", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-390", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-391", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-392", "ok": false, "prediction": 2016.0, "raw": "{\n  \"answer\": 2016\n}"}
+{"id": "test-393", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-394", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-395", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-396", "ok": false, "prediction": 2006.0, "raw": "{\n  \"answer\": 2006\n}"}
+{"id": "test-397", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-398", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-399", "ok": false, "prediction": 18.1, "raw": "{\n  \"answer\": 18.1\n}"}
+{"id": "test-400", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-401", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-402", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-403", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-404", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-405", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-406", "ok": false, "prediction": 5e+113, "raw": "{\n  \"answer\": 500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-407", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-408", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-409", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-410", "ok": false, "prediction": null, "raw": "exceeds context window"}
+{"id": "test-411", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-412", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-413", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-414", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-415", "ok": false, "prediction": 74.0, "raw": "{\n  \"answer\": 74\n}"}
+{"id": "test-416", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-417", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-418", "ok": false, "prediction": 2006.0, "raw": "{\n  \"answer\": 2006\n}"}
+{"id": "test-419", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-420", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-421", "ok": false, "prediction": 100.0, "raw": "100"}
+{"id": "test-422", "ok": false, "prediction": 10000.0, "raw": "The answer to the question is 10000."}
+{"id": "test-423", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-424", "ok": false, "prediction": 2039.0, "raw": "2039"}
+{"id": "test-425", "ok": false, "prediction": 2019.0, "raw": "{\"Apple Inc. (Apple)\": {\"2019\": 32, \"2018\": 36, \"2017\": 34}}"}
+{"id": "test-426", "ok": false, "prediction": 2018.0, "raw": "The change in percentage of sales represented by net other income between 2018 and 2019 is 16%."}
+{"id": "test-427", "ok": false, "prediction": 2019.0, "raw": "The change in Total (loan) in 2019 from 2018 is 828.8."}
+{"id": "test-428", "ok": false, "prediction": 15743.0, "raw": "Answer: 15743"}
+{"id": "test-429", "ok": false, "prediction": 140964.0, "raw": "140964"}
+{"id": "test-430", "ok": false, "prediction": 2019.0, "raw": "The change in working capital between 2019 and 2018 is 11111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111111"}
+{"id": "test-431", "ok": false, "prediction": 2017.0, "raw": "The change in total debt between 2017 and 2018 is 100000."}
+{"id": "test-432", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-433", "ok": false, "prediction": 289928.0, "raw": "289928"}
+{"id": "test-434", "ok": false, "prediction": 2019.0, "raw": "The change in income from operations between 2019 and 2018 is 18."}
+{"id": "test-435", "ok": false, "prediction": 2017.0, "raw": "The change in Gross profit (in thousands) from 2017 to 2019 is 100000."}
+{"id": "test-436", "ok": false, "prediction": 2017.0, "raw": "The global increase in the Tamil films from 2017 to 2018 is 12."}
+{"id": "test-437", "ok": false, "prediction": 1000.3, "raw": "{\n  \"Net Sales\": 1000.3,\n  \"Net Income\": 91.6,\n  \"Net Income before Income Taxes\": 103.6,\n  \"Net Income Tax Expense\": 66.6,\n  \"Net Income\": 92.9,\n  \"Net Income Tax Expense\": 23.0,\n  \"Net Income\": 84.6,\n  \"Net Income Tax Expense\": 26.3,\n  \"Net Income\": 84.6,\n  \"Net Income Tax"}
+{"id": "test-438", "ok": false, "prediction": 27.0, "raw": "{\n  \"Income Statement Data: -- Book Value\": {\n    \"April 27, 2019 (1)\": 18.43,\n    \"April 28, 2018 (2)\": 16.82,\n    \"April 29, 2017 (3)\": 27.0,\n    \"April 30, 2016 (4)\": 57.0,\n    \"May 2, 2015 (5)\": 5"}
+{"id": "test-439", "ok": false, "prediction": 2018.0, "raw": "The change in the Adjusted operating income (tax-effected) between 2018 and 2019 is 16.1."}
+{"id": "test-440", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-441", "ok": false, "prediction": 205092.0, "raw": "205092"}
+{"id": "test-442", "ok": false, "prediction": 21.52, "raw": "21.52"}
+{"id": "test-443", "ok": false, "prediction": 2014.0, "raw": "{\n  \"answer\": 2014\n}"}
+{"id": "test-444", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-445", "ok": false, "prediction": 16.0, "raw": "{\n  \"answer\": 16\n}"}
+{"id": "test-446", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-447", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-448", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-449", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-450", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-451", "ok": false, "prediction": 612.5, "raw": "{\n  \"answer\": 612.5\n}"}
+{"id": "test-452", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-453", "ok": false, "prediction": 2007.0, "raw": "2007 2006 2005"}
+{"id": "test-454", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-455", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-456", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00\n}"}
+{"id": "test-457", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-458", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-459", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-460", "ok": false, "prediction": 2.5e+113, "raw": "{\n  \"answer\": 250000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-461", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-462", "ok": false, "prediction": 85000.0, "raw": "{\n  \"answer\": 85000.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-463", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-464", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-465", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-466", "ok": false, "prediction": 1.2345678901234567, "raw": "{\n  \"answer\": 1.2345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-467", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-468", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-469", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-470", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-471", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-472", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-473", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-474", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-475", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-476", "ok": false, "prediction": 2.345678901234568e+113, "raw": "{\n  \"answer\": 234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345"}
+{"id": "test-477", "ok": false, "prediction": 23.456789, "raw": "{\n  \"answer\": 23.456789\n}"}
+{"id": "test-478", "ok": false, "prediction": 2.345678901234568e+113, "raw": "{\n  \"answer\": 234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345"}
+{"id": "test-479", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-480", "ok": false, "prediction": 8.5e+113, "raw": "{\n  \"answer\": 850000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-481", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-482", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-483", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-484", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-485", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-486", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-487", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-488", "ok": false, "prediction": 2.5, "raw": "{\n  \"answer\": 2.5\n}"}
+{"id": "test-489", "ok": false, "prediction": 80000.456789, "raw": "{\n  \"answer\": 80000.456789\n}"}
+{"id": "test-490", "ok": false, "prediction": 7.5e+113, "raw": "{\n  \"answer\": 750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-491", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-492", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-493", "ok": false, "prediction": 0.2, "raw": "{\n  \"answer\": 0.2000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-494", "ok": true, "prediction": 6.0, "raw": "{\n  \"answer\": 6.0\n}"}
+{"id": "test-495", "ok": false, "prediction": 653123.0, "raw": "The number of dollars in the answer is 653123"}
+{"id": "test-496", "ok": false, "prediction": 4.0, "raw": "The percentage of Bell Wireless out of the Total BCE operating revenues in Q4 2019 is 3.6%"}
+{"id": "test-497", "ok": false, "prediction": 2.0, "raw": "2"}
+{"id": "test-498", "ok": false, "prediction": 2.0, "raw": "2"}
+{"id": "test-499", "ok": false, "prediction": 2019.0, "raw": "2019: 8455"}
+{"id": "test-500", "ok": false, "prediction": 2018.0, "raw": "The 2018 net sales of 2019 are 1562474."}
+{"id": "test-501", "ok": false, "prediction": 2019.0, "raw": "The proportion of products as a percentage of the total cost of revenue in 2019 is 29816 / 48881."}
+{"id": "test-502", "ok": false, "prediction": 29.9, "raw": "29.9"}
+{"id": "test-503", "ok": false, "prediction": 2019.0, "raw": "\"2019 Deferred Compensation Plan Assets\""}
+{"id": "test-504", "ok": false, "prediction": 0.0, "raw": "{\"\": {\"Current\": 0.0, \"0 to 30 days past due\": 0.0, \"31 to 60 days past due\": 0.0, \"More than 60 days past due\": 0.0, \"Total\": 0.0}, \"Expected loss rate\": {\"Current\": 1, \"0 to 30 days past due\": 5, \"31 to 60 days past due\": 7.5, \"More than 60 days past due\": 20, \""}
+{"id": "test-505", "ok": false, "prediction": 2019.0, "raw": "2019: 529"}
+{"id": "test-506", "ok": false, "prediction": 431.9, "raw": "431.9"}
+{"id": "test-507", "ok": false, "prediction": null, "raw": "exceeds context window"}
+{"id": "test-508", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-509", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-510", "ok": false, "prediction": 1e+113, "raw": "{\n  \"number\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-511", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-512", "ok": false, "prediction": null, "raw": "exceeds context window"}
+{"id": "test-513", "ok": false, "prediction": 2005.0, "raw": "{\n  \"2005\": 7.5,\n  \"2006\": 7.3,\n  \"2007\": 6.25,\n  \"2008\": 4.97,\n  \"2009\": 4.97,\n  \"2010\": 6.25,\n  \"2011\": 4.97,\n  \"2012\": 4.97,\n  \"2013\": 4.97,\n  \"20"}
+{"id": "test-514", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-515", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-516", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-517", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-518", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-519", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-520", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-521", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-522", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-523", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-524", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-525", "ok": false, "prediction": 2004.0, "raw": "{\n  \"2004\": {\n    \"2003\": {\n      \"2002\": {\n        \"2001\": {\n          \"2000\": {\n            \"2001\": {\n              \"2000\": {\n                \"2000\": {\n                  \"2000\": {\n                    \"2000\": {\n                      \"2000\": {\n                        \"2000\": {\n                      "}
+{"id": "test-526", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-527", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-528", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-529", "ok": false, "prediction": 8000.0, "raw": "{\n  \"answer\": 8000\n}"}
+{"id": "test-530", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-531", "ok": false, "prediction": 83.0, "raw": "{\n  \"answer\": 83\n}"}
+{"id": "test-532", "ok": false, "prediction": 2019.0, "raw": "{\n  \"aon_2019s_unpaid_restructuring_liabilities_2006_net_change\": 116\n}"}
+{"id": "test-533", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-534", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-535", "ok": false, "prediction": 2006.0, "raw": "2006"}
+{"id": "test-536", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-537", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-538", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-539", "ok": true, "prediction": 9000.0, "raw": "The number of the child's basis in the securities sold is 9000"}
+{"id": "test-540", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-541", "ok": false, "prediction": null, "raw": "{number}"}
+{"id": "test-542", "ok": false, "prediction": 2022.0, "raw": "{\n  \"answer\": 2022\n}"}
+{"id": "test-543", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-544", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-545", "ok": false, "prediction": 80000.0, "raw": "{\n  \"answer\": 80000.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-546", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-547", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-548", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-549", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-550", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": \"123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-551", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-552", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-553", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-554", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-555", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-556", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-557", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-558", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-559", "ok": false, "prediction": 42.0, "raw": "{\n  \"answer\": 42.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-560", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-561", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-562", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-563", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-564", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-565", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-566", "ok": false, "prediction": 50000.0, "raw": "{\n  \"answer\": 50000.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-567", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-568", "ok": false, "prediction": 45.23456789012346, "raw": "{\n  \"answer\": 45.234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012"}
+{"id": "test-569", "ok": false, "prediction": 8.5, "raw": "{\n  \"answer\": 8.5\n}"}
+{"id": "test-570", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-571", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-572", "ok": false, "prediction": 4.5e+113, "raw": "{\n  \"answer\": 450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-573", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-574", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-575", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-576", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-577", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-578", "ok": true, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-579", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-580", "ok": false, "prediction": 27.0, "raw": "27"}
+{"id": "test-581", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-582", "ok": false, "prediction": 1e+110, "raw": "```json\n{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-583", "ok": false, "prediction": 2019.0, "raw": "The average salaries and fees between 2019 and 2019 are 4 and 6, respectively."}
+{"id": "test-584", "ok": false, "prediction": 4483.0, "raw": "The total deferred revenue at the end of the period is 4483."}
+{"id": "test-585", "ok": false, "prediction": 2.0, "raw": "2"}
+{"id": "test-586", "ok": false, "prediction": 2018.0, "raw": "The change in total non-marketable investments between 2018 and 2019 is 1750."}
+{"id": "test-587", "ok": false, "prediction": 2017.0, "raw": "The total income from continuing operations between 2017 and 2019 is 66.1."}
+{"id": "test-588", "ok": false, "prediction": 2019.0, "raw": "The average incentive schemes between 2019 and 2019 is 4."}
+{"id": "test-589", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": \"%\", \"2018\": \"%\"}, \"Discount rate\": {\"2019\": 2.9, \"2018\": 3.8}}"}
+{"id": "test-590", "ok": false, "prediction": 271133.0, "raw": "271133"}
+{"id": "test-591", "ok": false, "prediction": 1758.0, "raw": "1758"}
+{"id": "test-592", "ok": false, "prediction": 3600000000.0, "raw": "{\n  \"Net interest revenue\": 3600000000,\n  \"Net credit losses\": 1000000000,\n  \"Provision for unfunded lending commitments\": 1000000000,\n  \"Provision for credit losses and for benefits and claims\": 1000000000,\n  \" (Loss) from continuing operations before taxes\": 1000000000,\n  \" (Loss) from continuing "}
+{"id": "test-593", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-594", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-595", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-596", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-597", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-598", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-599", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-600", "ok": false, "prediction": 83.0, "raw": "{\n  \"answer\": 83\n}"}
+{"id": "test-601", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-602", "ok": false, "prediction": 2018.0, "raw": "{\n  \"answer\": 2018\n}"}
+{"id": "test-603", "ok": false, "prediction": 61600.0, "raw": "{\n  \"number\": 61600,\n  \"answer\": 61600\n}"}
+{"id": "test-604", "ok": false, "prediction": 2014.0, "raw": "2014"}
+{"id": "test-605", "ok": false, "prediction": 2.01e+113, "raw": "{\n  \"answer\": 201000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-606", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-607", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-608", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-609", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-610", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-611", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-612", "ok": false, "prediction": 163.0, "raw": "{\n  \"answer\": 163\n}"}
+{"id": "test-613", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-614", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-615", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-616", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-617", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-618", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-619", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-620", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-621", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-622", "ok": false, "prediction": 2009.0, "raw": "{\n  \"total contractual obligations\": 2009,\n  \"total contractual obligations\": 2010 and 2011,\n  \"total contractual obligations\": 2012 and 2013,\n  \"total contractual obligations\": 2014 and 2013"}
+{"id": "test-623", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-624", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-625", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-626", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-627", "ok": false, "prediction": 46.0, "raw": "{\n  \"answer\": 46\n}"}
+{"id": "test-628", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-629", "ok": false, "prediction": 1211143.0, "raw": "{\n  \"number\": 1211143,\n  \"answer\": 308.10,\n  \"company_name\": \"Hugging Face\",\n  \"company_type\": \"Company\",\n  \"company_sector\": \"Tech\",\n  \"company_industry\": \"Artificial Intelligence\",\n  \"company_company_type\": \"Company\",\n  \"company_company_type\": \"Company\",\n  \"company_company_type\": \"Company\",\n  \"com"}
+{"id": "test-630", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-631", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-632", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-633", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-634", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-635", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-636", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-637", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-638", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-639", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-640", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-641", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-642", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-643", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-644", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-645", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-646", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-647", "ok": false, "prediction": 1e+113, "raw": "{\n  \"number\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-648", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-649", "ok": false, "prediction": 1.015e+113, "raw": "{\n  \"answer\": 101500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-650", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-651", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-652", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-653", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-654", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-655", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-656", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-657", "ok": false, "prediction": 74.0, "raw": "{\n  \"answer\": 74\n}"}
+{"id": "test-658", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-659", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-660", "ok": false, "prediction": 2016.0, "raw": "2016"}
+{"id": "test-661", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-662", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-663", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-664", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-665", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100\n}"}
+{"id": "test-666", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-667", "ok": false, "prediction": 2006.0, "raw": "{\n  \"answer\": 2006\n}"}
+{"id": "test-668", "ok": false, "prediction": 54.25, "raw": "{\n  \"answer\": 54.25\n}"}
+{"id": "test-669", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2017,\n  \"answer\": 2016,\n  \"answer\": 2015,\n  \"answer\": 2019\n}"}
+{"id": "test-670", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-671", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-672", "ok": false, "prediction": 1.015e+113, "raw": "{\n  \"answer\": 101500000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-673", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-674", "ok": false, "prediction": 2014.0, "raw": "{\n  \"answer\": 2014\n}"}
+{"id": "test-675", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-676", "ok": false, "prediction": 176.0, "raw": "{\n  \"answer\": 176\n}"}
+{"id": "test-677", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-678", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-679", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-680", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-681", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-682", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-683", "ok": false, "prediction": 77724.0, "raw": "{\n  \"answer\": 77724\n}"}
+{"id": "test-684", "ok": false, "prediction": 2010.0, "raw": "{\n  \"answer\": 2010\n}"}
+{"id": "test-685", "ok": false, "prediction": 83.8, "raw": "{\n  \"Long-term debt (a)\": 83.8,\n  \"Accrued interest\": 83.8,\n  \"Operating leases (b)\": 500.7,\n  \"Capital leases\": 118.8,\n  \"Purchase obligations (c)\": 3112.0,\n  \"Total contractual obligations\": 12067.3,\n  \"Other long-term obligations (d)\": 1372.7,\n  \"Total long-term obligations\": 3437"}
+{"id": "test-686", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-687", "ok": false, "prediction": 12.0, "raw": "{\n  \"number\": 12,\n  \"amount\": 403.8,\n  \"weight\": 48.56,\n  \"percent\": 12,\n  \"total\": 130085,\n  \"total_shares\": 141055,\n  \"total_shares_by_type\": [\n    {\n      \"type\": \"95%\",\n      \"amount\": 0.5,\n      \"total\": 0.5,\n      \"total_shares\": 0.5,\n     "}
+{"id": "test-688", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-689", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-690", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-691", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-692", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-693", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-694", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-695", "ok": false, "prediction": 2007.0, "raw": "{\n  \"answer\": 2007\n}"}
+{"id": "test-696", "ok": false, "prediction": 61600.0, "raw": "{\n  \"number\": 61600,\n  \"answer\": 61600\n}"}
+{"id": "test-697", "ok": false, "prediction": 30.7, "raw": "{\n  \"answer\": 30.7\n}"}
+{"id": "test-698", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-699", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-700", "ok": false, "prediction": 4333146.0, "raw": "{\n  \"answer\": 4333146\n}"}
+{"id": "test-701", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-702", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-703", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-704", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-705", "ok": false, "prediction": 1.23456789e+113, "raw": "{\n  \"answer\": 123456789000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-706", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-707", "ok": false, "prediction": 4900.0, "raw": "{\n  \"answer\": 4900\n}"}
+{"id": "test-708", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-709", "ok": false, "prediction": 308.1, "raw": "{\n  \"number\": 1211143,\n  \"answer\": 308.10,\n  \"answer2\": 5156223,\n  \"answer3\": 22.00,\n  \"answer4\": 2014\n}"}
+{"id": "test-710", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-711", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-712", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-713", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-714", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-715", "ok": false, "prediction": 4900.0, "raw": "{\n  \"answer\": 4900\n}"}
+{"id": "test-716", "ok": false, "prediction": 16075.0, "raw": "{\n  \"answer\": 16075\n}"}
+{"id": "test-717", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-718", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-719", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-720", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-721", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-722", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-723", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-724", "ok": false, "prediction": 2010.0, "raw": "{\n  \"answer\": 2010\n}"}
+{"id": "test-725", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-726", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-727", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-728", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-729", "ok": false, "prediction": 2022.0, "raw": "{\n  \"answer\": 2022\n}"}
+{"id": "test-730", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-731", "ok": false, "prediction": 105.0, "raw": "{\n  \"answer\": 105\n}"}
+{"id": "test-732", "ok": false, "prediction": 105.0, "raw": "{\n  \"answer\": 105\n}"}
+{"id": "test-733", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-734", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-735", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-736", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-737", "ok": false, "prediction": 2013.0, "raw": "{\n  \"answer\": 2013\n}"}
+{"id": "test-738", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-739", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-740", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-741", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-742", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-743", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-744", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-745", "ok": false, "prediction": 6.55e+113, "raw": "{\n  \"answer\": 655000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-746", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-747", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-748", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-749", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-750", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-751", "ok": false, "prediction": 2004.0, "raw": "{\n  \"answer\": 2004\n}"}
+{"id": "test-752", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-753", "ok": false, "prediction": 2019.0, "raw": "2019: 226"}
+{"id": "test-754", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-755", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-756", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-757", "ok": false, "prediction": 18.1, "raw": "{\n  \"answer\": 18.1\n}"}
+{"id": "test-758", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-759", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-760", "ok": false, "prediction": 2.5, "raw": "{\n  \"answer\": 2.5\n}"}
+{"id": "test-761", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-762", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-763", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-764", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-765", "ok": false, "prediction": 1.0, "raw": "{\n  \"answer\": 1.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-766", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-767", "ok": false, "prediction": 2.345678901234568e+113, "raw": "{\n  \"answer\": 234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345"}
+{"id": "test-768", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-769", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-770", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-771", "ok": false, "prediction": 75.0, "raw": "{\n  \"answer\": 75\n}"}
+{"id": "test-772", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-773", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-774", "ok": false, "prediction": 1.2345678901234567, "raw": "{\n  \"answer\": 1.2345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-775", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-776", "ok": false, "prediction": 0.0, "raw": "{\n  \"acidTestRatio\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-777", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-778", "ok": false, "prediction": 2.5, "raw": "{\n  \"answer\": 2.5\n}"}
+{"id": "test-779", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}
+{"id": "test-780", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-781", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-782", "ok": false, "prediction": 7.5e+113, "raw": "{\n  \"answer\": 750000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-783", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-784", "ok": false, "prediction": 8.0, "raw": "{\n  \"answer\": 8.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-785", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-786", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-787", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-788", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-789", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-790", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-791", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-792", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-793", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-794", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-795", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-796", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-797", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-798", "ok": false, "prediction": 4500.0, "raw": "{\n  \"answer\": 4500.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-799", "ok": false, "prediction": 6.234567890123457, "raw": "{\n  \"answer\": 6.2345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-800", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-801", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-802", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-803", "ok": false, "prediction": 8.234567890123456, "raw": "{\n  \"answer\": 8.2345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-804", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-805", "ok": false, "prediction": 2.5, "raw": "{\n  \"answer\": 2.5\n}"}
+{"id": "test-806", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-807", "ok": false, "prediction": 8.0, "raw": "{\n  \"answer\": 8.0\n}"}
+{"id": "test-808", "ok": false, "prediction": 8.0, "raw": "{\n  \"answer\": 8.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-809", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-810", "ok": false, "prediction": 4.5, "raw": "{\n  \"answer\": 4.5\n}"}
+{"id": "test-811", "ok": false, "prediction": 2.345678901234568e+113, "raw": "{\n  \"answer\": 234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345"}
+{"id": "test-812", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-813", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-814", "ok": false, "prediction": 0.15, "raw": "{\n  \"answer\": 0.15\n}"}
+{"id": "test-815", "ok": false, "prediction": 10.0, "raw": "{\n  \"answer\": 10.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-816", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-817", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-818", "ok": false, "prediction": 7.8e+113, "raw": "{\n  \"answer\": 780000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-819", "ok": false, "prediction": 10.0, "raw": "10"}
+{"id": "test-820", "ok": false, "prediction": 1283281.0, "raw": "1283281"}
+{"id": "test-821", "ok": false, "prediction": 2019.0, "raw": "2019 Acquisition and integration costs: 27\n2018 Charges associated with the amortization of acquisition related fair value adjustments: 3\n2019 Charges associated with the amortization of acquisition related fair value adjustments: 8\n2018 Charges associated with the amortization of acquisition relate"}
+{"id": "test-822", "ok": false, "prediction": 2021.0, "raw": "The increase in the asset retirement obligation from 2021-2022 to 2023-2024 is 150."}
+{"id": "test-823", "ok": false, "prediction": 2018.0, "raw": "The increase in Audit-Related Fees from 2018 to 2019 is 10000000."}
+{"id": "test-824", "ok": false, "prediction": 2018.0, "raw": "The increase in total Non-audit Fees from 2018 to 2019 is 1114005."}
+{"id": "test-825", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-826", "ok": false, "prediction": 2019.0, "raw": "2019 Acquisition and integration costs"}
+{"id": "test-827", "ok": false, "prediction": 2019.0, "raw": "2019 Revenue from External Customers by Country"}
+{"id": "test-828", "ok": false, "prediction": 255269.0, "raw": "255269"}
+{"id": "test-829", "ok": false, "prediction": 9750.0, "raw": "{\"answer\": 9750}"}
+{"id": "test-830", "ok": false, "prediction": 492.0, "raw": "{\"answer\": 492}"}
+{"id": "test-831", "ok": false, "prediction": 2018.0, "raw": "The absolute percentage change in the risk-free interest rate between 2018 and 2019 is 11.66%."}
+{"id": "test-832", "ok": false, "prediction": 2019.0, "raw": "{number: 2019, answer: 1690}"}
+{"id": "test-833", "ok": false, "prediction": 262.0, "raw": "262"}
+{"id": "test-834", "ok": false, "prediction": 2019.0, "raw": "The total value of other non-current assets between 2019 and 2020 is 41846."}
+{"id": "test-835", "ok": false, "prediction": 1.6, "raw": "1.6"}
+{"id": "test-836", "ok": false, "prediction": 2018.0, "raw": "The change in the Stock-based compensation from 2018 to 2019 is 1966."}
+{"id": "test-837", "ok": false, "prediction": 23.0, "raw": "23"}
+{"id": "test-838", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-839", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-840", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-841", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-842", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00\n}"}
+{"id": "test-843", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-844", "ok": false, "prediction": 1.99e+113, "raw": "{\n  \"answer\": 199000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-845", "ok": false, "prediction": 2030.0, "raw": "{\n  \"answer\": 2030\n}"}
+{"id": "test-846", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-847", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-848", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-849", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-850", "ok": false, "prediction": 2014.0, "raw": "{\n  \"answer\": 2014\n}"}
+{"id": "test-851", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-852", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2019\n}"}
+{"id": "test-853", "ok": false, "prediction": 2007.0, "raw": "{\n  \"answer\": 2007\n}"}
+{"id": "test-854", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-855", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-856", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-857", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-858", "ok": false, "prediction": 121.46, "raw": "{\n  \"answer\": 121.46\n}"}
+{"id": "test-859", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-860", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-861", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-862", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100\n}"}
+{"id": "test-863", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-864", "ok": false, "prediction": 2019.0, "raw": "{\n  \"aon_2019s_unpaid_restructuring_liabilities_2007\": 116\n}"}
+{"id": "test-865", "ok": false, "prediction": 4218.0, "raw": "{\n  \"answer\": 4218\n}"}
+{"id": "test-866", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-867", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-868", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-869", "ok": false, "prediction": 2006.0, "raw": "{\n  \"answer\": 2006\n}"}
+{"id": "test-870", "ok": false, "prediction": 3.1, "raw": "{\n  \"answer\": 3.1\n}"}
+{"id": "test-871", "ok": false, "prediction": 45.708, "raw": "{\n  \"answer\": 45.708\n}"}
+{"id": "test-872", "ok": false, "prediction": 71.0, "raw": "{\n  \"answer\": 71\n}"}
+{"id": "test-873", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-874", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"number\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-875", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-876", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-877", "ok": false, "prediction": 2e+113, "raw": "{\n  \"answer\": 200000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-878", "ok": false, "prediction": 2015.0, "raw": "{\n  \"answer\": 2015\n}"}
+{"id": "test-879", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-880", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-881", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-882", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-883", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-884", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-885", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-886", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-887", "ok": false, "prediction": 1.2345678901234567, "raw": "{\n  \"average_life\": 1.23456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901"}
+{"id": "test-888", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-889", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-890", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-891", "ok": true, "prediction": 80.0, "raw": "{\n  \"answer\": 80.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-892", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-893", "ok": false, "prediction": 8.234567890123456, "raw": "{\n  \"answer\": 8.2345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-894", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-895", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-896", "ok": false, "prediction": 42.0, "raw": "{\n  \"answer\": 42.000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-897", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-898", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-899", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-900", "ok": false, "prediction": 0.025, "raw": "{\n  \"answer\": 0.025\n}"}
+{"id": "test-901", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-902", "ok": false, "prediction": 1.4208, "raw": "The most precise option for the spot EUR/GBP cross-rate is 1.4208."}
+{"id": "test-903", "ok": false, "prediction": 56800.0, "raw": "\"$56,800\""}
+{"id": "test-904", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-905", "ok": false, "prediction": 0.8422, "raw": "{\n  \"answer\": 0.8422000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-906", "ok": false, "prediction": 1.0123, "raw": "{\n  \"answer\": 1.0123000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-907", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-908", "ok": false, "prediction": 4.0, "raw": "The return rate for the hedge position of Platte River Foods is 4.0%."}
+{"id": "test-909", "ok": false, "prediction": 87.3454, "raw": "{\n  \"answer\": 87.3454\n}"}
+{"id": "test-910", "ok": false, "prediction": 100.0, "raw": "100"}
+{"id": "test-911", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-912", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.00\n}"}
+{"id": "test-913", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-914", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-915", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-916", "ok": false, "prediction": 2010.0, "raw": "2010"}
+{"id": "test-917", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-918", "ok": false, "prediction": 2019.0, "raw": "2019"}
+{"id": "test-919", "ok": false, "prediction": 7117.0, "raw": "The ratio of current deferred revenue to non-current deferred revenue as of end of period is 7117 / 4483."}
+{"id": "test-920", "ok": false, "prediction": 2020.0, "raw": "The increase in the contractual obligation for operating leases from 2020 to 2021-2022 is 19902 - 4170 = 15732."}
+{"id": "test-921", "ok": false, "prediction": 2019.0, "raw": "{\"\": {\"2019\": \"%\", \"2018\": \"%\"}, \"Discount rate\": {\"2019\": 2.9, \"2018\": 3.8}}"}
+{"id": "test-922", "ok": false, "prediction": 442262.0, "raw": "The number of  Total Fair Value is 442262."}
+{"id": "test-923", "ok": false, "prediction": 30.7, "raw": "{\n  \"answer\": 30.7\n}"}
+{"id": "test-924", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-925", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-926", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-927", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-928", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-929", "ok": false, "prediction": 42.0, "raw": "{\n  \"answer\": 42\n}"}
+{"id": "test-930", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-931", "ok": false, "prediction": 1.0, "raw": "1"}
+{"id": "test-932", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-933", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-934", "ok": false, "prediction": 2007.0, "raw": "{\n  \"answer\": 2007\n}"}
+{"id": "test-935", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-936", "ok": false, "prediction": 8e+113, "raw": "{\n  \"answer\": 800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-937", "ok": false, "prediction": 2019.0, "raw": "{\n  \"answer\": 2017,\n  \"answer\": 2016,\n  \"answer\": 2015,\n  \"answer\": 2019\n}"}
+{"id": "test-938", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-939", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-940", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-941", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-942", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-943", "ok": false, "prediction": 1.0, "raw": "\"1\""}
+{"id": "test-944", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-945", "ok": false, "prediction": 4.5, "raw": "{\n  \"answer\": 4.5\n}"}
+{"id": "test-946", "ok": true, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-947", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-948", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-949", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-950", "ok": false, "prediction": 12.5, "raw": "{\n  \"answer\": 12.5\n}"}
+{"id": "test-951", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-952", "ok": false, "prediction": 0.04456789012345679, "raw": "{\n  \"answer\": 0.0445678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123"}
+{"id": "test-953", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-954", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-955", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-956", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-957", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-958", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-959", "ok": false, "prediction": 23.456789, "raw": "{\n  \"answer\": 23.456789\n}"}
+{"id": "test-960", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-961", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-962", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-963", "ok": false, "prediction": 850.0, "raw": "{\n  \"answer\": 850.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-964", "ok": false, "prediction": 4.5e+113, "raw": "{\n  \"answer\": 450000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-965", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-966", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-967", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-968", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-969", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-970", "ok": false, "prediction": 5.0, "raw": "{\n  \"answer\": 5.0\n}"}
+{"id": "test-971", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-972", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-973", "ok": false, "prediction": 7.5, "raw": "{\n  \"answer\": 7.5\n}"}
+{"id": "test-974", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-975", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-976", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-977", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-978", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-979", "ok": false, "prediction": 150000.0, "raw": "{\n  \"answer\": 150000.00\n}"}
+{"id": "test-980", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-981", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-982", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-983", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-984", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-985", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-986", "ok": false, "prediction": 5.0, "raw": "{\n  \"answer\": 5.0\n}"}
+{"id": "test-987", "ok": false, "prediction": 7.5, "raw": "{\n  \"answer\": 7.5\n}"}
+{"id": "test-988", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-989", "ok": false, "prediction": 1e+113, "raw": "{\n  \"answer\": 100000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-990", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-991", "ok": false, "prediction": 2.5, "raw": "{\n  \"answer\": 2.5\n}"}
+{"id": "test-992", "ok": false, "prediction": 100.0, "raw": "{\n  \"answer\": 100.00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-993", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-994", "ok": false, "prediction": 500000.0, "raw": "{\n  \"answer\": 500000\n}"}
+{"id": "test-995", "ok": false, "prediction": 0.0, "raw": "{\n  \"answer\": 0.0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-996", "ok": false, "prediction": 8.0, "raw": "{\n  \"answer\": 8.0\n}"}
+{"id": "test-997", "ok": false, "prediction": 8.5e+113, "raw": "{\n  \"answer\": 850000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000"}
+{"id": "test-998", "ok": false, "prediction": 1.2345678901234569e+113, "raw": "{\n  \"answer\": 123456789012345678901234567890123456789012345678901234567890123456789012345678901234567890123456789012345678901234"}
+{"id": "test-999", "ok": false, "prediction": 42.567890625, "raw": "{\n  \"answer\": 42.567890625\n}"}

@@ -1,0 +1,875 @@
+\documentclass[aspectratio=169,12pt]{beamer}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage[normalem]{ulem}
+\usepackage{hyperref}
+\usepackage{listings}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,fit,decorations.pathreplacing}
+
+\usetheme{default}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{%
+  \begin{beamercolorbox}[wd=\paperwidth, ht=2.2ex, dp=1ex]{footline}
+    \centering\scriptsize\color{black!60}\raisebox{4pt}{\insertframenumber\,/\,\inserttotalframenumber}
+  \end{beamercolorbox}}
+\definecolor{accent}{HTML}{1F77B4}
+\definecolor{orange}{HTML}{D95F02}
+\setbeamercolor{structure}{fg=black}
+\setbeamercolor{itemize item}{fg=accent}
+\setbeamercolor{block title}{fg=black,bg=accent!12}
+\setbeamercolor{block body}{fg=black,bg=black!3}
+\setbeamertemplate{blocks}[rounded][shadow=false]
+
+\setbeamertemplate{frametitle}{%
+  \vspace{4pt}{\insertframetitle}\par\vspace{2pt}%
+  {\color{accent}\rule{\linewidth}{0.8pt}}}
+\setbeamerfont{frametitle}{size=\Large,series=\bfseries}
+\setbeamerfont{normal text}{size=\large}
+\AtBeginDocument{\usebeamerfont{normal text}}
+
+\newcommand{\src}[1]{\vfill{\tiny\color{gray}#1}}
+
+\title{SFT Distillation for Data Engineering Tasks}
+\author{Diego Besada \and Natalia Corchón}
+\date{December 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \vfill
+  \centering
+  {\color{accent}\rule{0.82\linewidth}{1.2pt}}\\[0.55cm]
+  {\fontsize{27}{33}\selectfont\bfseries SFT Distillation for\\[6pt] Data Engineering Tasks}\\[0.45cm]
+  {\color{accent}\rule{0.82\linewidth}{0.4pt}}\\[0.55cm]
+  {\large Diego Besada \quad Natalia Corchón}\\[0.12cm]
+  {\small December 2026}
+  \vfill
+\end{frame}
+
+\begin{frame}[plain]
+  \vfill
+  \centering
+  {\color{orange}\rule{0.82\linewidth}{1.2pt}}\\[0.45cm]
+  {\Large\bfseries Notice}\\[0.35cm]
+  {\large This presentation has been modified since it was presented on 16 December 2026.}\\[0.3cm]
+  {\large The version shown on that date is archived here:}\\[0.4cm]
+  \resizebox{0.96\linewidth}{!}{\textcolor{accent}{\url{https://github.com/dbsada/sft-data-eng/blob/main/presentation/archive/talk/presentation.pdf}}}
+  \vfill
+\end{frame}
+
+\begin{frame}{Why this project}
+  \small
+  \begin{itemize}
+    \item Data engineering has tasks deterministic code handles badly: messy input, meaning,
+          schema mapping.
+    \item A strong teacher model does them well, but calling it on every row is slow and expensive.
+    \item Can a personal computer do it, weighing size against speed and accuracy?
+  \end{itemize}
+  \vspace{0.3cm}
+  \begin{block}{The test}
+    \centering
+    {\large Can a 135M to 3B student learn a task a strong teacher can do?}
+  \end{block}
+
+\end{frame}
+
+\begin{frame}{The machine}
+  \centering
+  \vfill
+  \begin{tikzpicture}[
+      card/.style={draw=black!70, rounded corners=4pt, align=center, inner sep=6pt,
+                   minimum width=4.0cm, minimum height=2.2cm, fill=black!3}]
+    \node[card] (cpu) at (0, 0)
+      {{\large\bfseries Apple M2 Pro}\\ 10 CPU cores\\ one laptop};
+    \node[card] (ram) at (4.6, 0)
+      {{\large\bfseries 16 GB}\\ unified memory\\ no GPU server};
+    \node[card] (sw) at (9.2, 0)
+      {{\large\bfseries MLX + mlx-lm}\\ training\\ and inference locally};
+  \end{tikzpicture}
+  \vfill
+  \centering \small Everything runs locally: LoRA training and 8/4/2-bit inference.
+
+\end{frame}
+
+\begin{frame}{Tasks we considered}
+  \footnotesize
+  \begin{tabularx}{\linewidth}{@{}l X@{}}
+    \toprule
+    \textbf{Kept} & \\
+    Function calling & task 1 \\
+    Financial question answering & task 2 \\
+    JSON restructuring & task 3 \\
+    \midrule
+    \textbf{Dropped} & \\
+    \sout{Entity resolution} & output is a label \\
+    \sout{Regex synthesis} & needed a judge \\
+    \sout{Text-to-SQL (public)} & execution too heavy \\
+    \sout{SQL over generated databases} & needs a sandbox \\
+    \sout{DSCodeBench} & runs third-party code \\
+    \sout{StructEval} & vision judge \\
+    \sout{MMTU} & vision, unverifiable answers \\
+    \bottomrule
+  \end{tabularx}
+
+\end{frame}
+
+\begin{frame}{One recipe for every task}
+  \centering
+  \vfill
+  \makebox[\linewidth][c]{%
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      box/.style={draw=black!70, rounded corners=3pt, align=center, inner sep=3pt,
+                  minimum height=1.05cm, text width=3.35cm},
+      grp/.style={draw=black!55, rounded corners=4pt, inner sep=0pt},
+      arr/.style={-{Stealth[length=2.4mm]}, semithick, black!65},
+      stephead/.style={font=\small\bfseries, text=black}]
+
+    % three equal frames, one per step
+    \node[grp, minimum width=4.2cm, minimum height=4.5cm] (g1) at (2.3, 3.65) {};
+    \node[grp, minimum width=4.2cm, minimum height=4.5cm] (g2) at (7.2, 3.65) {};
+    \node[grp, minimum width=4.2cm, minimum height=4.5cm] (g3) at (12.1, 3.65) {};
+
+    % headers, centred over the frames
+    \node[stephead] at (2.3, 6.5) {{\color{accent}\Large\bfseries 1}\enspace Teacher};
+    \node[stephead] at (7.2, 6.5) {{\color{accent}\Large\bfseries 2}\enspace Student};
+    \node[stephead] at (12.1, 6.5) {{\color{accent}\Large\bfseries 3}\enspace Benchmarks};
+
+    % step 1
+    \node[box, fill=orange!10] (teacher) at (2.3, 5.1) {\textbf{DeepSeek V4.1 Flash}};
+    \node[box, fill=black!4] (data) at (2.3, 2.2) {\textbf{Training data}\\ checked};
+
+    % step 2
+    \node[box, dashed, fill=accent!6] (base) at (7.1, 5.0) {\textbf{base weights}\\ frozen};
+    \node[font=\large, text=black!70] (plus) at (7.1, 3.9) {$+$};
+    \node[box, fill=accent!10] (adapter) at (7.1, 2.8) {\textbf{LoRA adapter} $\Delta W$\\ $r=8$, 16 layers};
+
+    % step 3
+    \node[box, fill=black!4] (b1) at (12.1, 5.1) {\textbf{BFCL}\\ function calling};
+    \node[box, fill=black!4] (b2) at (12.1, 3.65) {\textbf{FinanceReasoning}\\ financial QA};
+    \node[box, fill=black!4] (b3) at (12.1, 2.2) {\textbf{JSON restructuring}\\ own benchmark};
+
+    % arrows: one inside step 1, one at each step boundary
+    \draw[arr] (teacher.south) -- (data.north);
+    \draw[arr] (g1.east) -- (g2.west);
+    \draw[arr] (g2.east) -- (g3.west);
+  \end{tikzpicture}}
+  \vfill
+  \centering \scriptsize Same recipe for the three tasks: teacher-written data, one adapter per task, one benchmark per task.
+
+\end{frame}
+
+\begin{frame}{Teacher and students}
+  \centering
+  \vfill
+  \begin{tikzpicture}[
+      font=\small,
+      card/.style={draw=black!25, rounded corners=4pt, fill=accent!6, align=center,
+                   minimum width=1.78cm, minimum height=1.28cm, inner sep=5pt},
+      tcard/.style={draw=orange!65, rounded corners=4pt, fill=orange!10, align=center,
+                    minimum width=5.6cm, minimum height=1.1cm, inner sep=5pt},
+      grp/.style={draw=black!40, dashed, rounded corners=5pt, inner sep=7pt}]
+    \node[tcard] (teacher) at (0, 2.35) {\textbf{DeepSeek V4.1 Flash}};
+    \node[card] (s1) at (-4.45, 0) {\textbf{\Large 135M}\\[1pt]\footnotesize parameters};
+    \node[card, right=0.25cm of s1] (s2) {\textbf{\Large 360M}\\[1pt]\footnotesize parameters};
+    \node[card, right=0.65cm of s2] (q1) {\textbf{\Large 0.5B}\\[1pt]\footnotesize parameters};
+    \node[card, right=0.25cm of q1] (q2) {\textbf{\Large 1.5B}\\[1pt]\footnotesize parameters};
+    \node[card, right=0.25cm of q2] (q3) {\textbf{\Large 3B}\\[1pt]\footnotesize parameters};
+    \node[grp, fit=(s1)(s2), label={[font=\small\bfseries]above:SmolLM2-Instruct}] {};
+    \node[grp, fit=(q1)(q3), label={[font=\small\bfseries]above:Qwen2.5-Instruct}] {};
+  \end{tikzpicture}
+
+  \vspace{0.75cm}
+  \centering \small DeepSeek V4.1 Flash writes the training data; five open-weight students from
+  135M to 3B. Published weights stay frozen; each task adds one LoRA adapter.
+  \vfill
+
+\end{frame}
+
+\begin{frame}{LoRA: a small update beside the base}
+  \centering
+  \vfill
+  \begin{tikzpicture}[
+      font=\footnotesize,
+      box/.style={draw=black!70, rounded corners=3pt, align=center, inner sep=3pt,
+                  minimum height=0.9cm, minimum width=1.8cm},
+      arr/.style={-{Stealth[length=2.2mm]}, semithick, black!65},
+      dot/.style={circle, fill, inner sep=0.9pt, draw=none}]
+
+    \node (x) at (0, 1.4) {$x$};
+    \node[dot] (split) at (0.85, 1.4) {};
+    \node[box, dashed, fill=black!5] (W) at (3.3, 2.1) {$W$\\ frozen, $d \times d$};
+    \node[box, fill=accent!12] (A) at (2.6, 0.65) {$A$\\ $d \times r$};
+    \node[box, fill=accent!12] (B) at (5.0, 0.65) {$B$\\ $r \times d$};
+    \node[circle, draw, inner sep=1pt] (sum) at (6.9, 1.4) {$+$};
+    \node (h) at (8.0, 1.4) {$h$};
+
+    \draw (x) -- (split);
+    \draw[arr] (split) |- (W.west);
+    \draw[arr] (W.east) -| (sum.north);
+    \draw[arr] (split) |- (A.west);
+    \draw[arr] (A) -- (B);
+    \draw[arr] (B.east) -| (sum.south);
+    \draw[arr] (sum) -- (h);
+
+    \draw[decorate, decoration={brace, amplitude=4pt, mirror}]
+      ([yshift=-3pt]A.south west) -- ([yshift=-3pt]B.south east)
+      node[midway, below=5pt, font=\scriptsize, text=black!75] {only $A$ and $B$ are trained};
+  \end{tikzpicture}
+
+  {\large $h = Wx + BAx$, \qquad $r = 8$, \qquad $\Delta W = BA$}
+  \vspace{0.15cm}
+
+  \begin{block}{In the 3B}
+    \vspace{4pt}
+    \centering\small
+    \begin{columns}[T]
+      \begin{column}{0.45\textwidth}
+        \centering \textbf{0.2 \%}\\[1pt] \footnotesize of the parameters are trained
+      \end{column}
+      \begin{column}{0.45\textwidth}
+        \centering \textbf{26 MB}\\[1pt] \footnotesize adapter, against 6 GB of weights
+      \end{column}
+    \end{columns}
+  \end{block}
+  \vfill
+
+\end{frame}
+
+\begin{frame}{Parameters of the recipe}
+  \begin{columns}[T]
+    \begin{column}{0.47\textwidth}
+      \begin{block}{Fixed by the machine}
+        \small
+        \textbf{micro-batch} 8 · 8 · 8 · 4 · 2\\
+        {\footnotesize\color{black!65} effective batch 8 (accum 1·1·1·2·4); checkpointing 360M+}
+        \smallskip
+
+        \textbf{window} 2048 for every task\\
+        {\footnotesize\color{black!65} shared window checked with all five tokenizers}
+      \end{block}
+      \vspace{2pt}
+      {\footnotesize Batch is listed by student (135M to 3B); window applies to every task.}
+    \end{column}
+    \begin{column}{0.47\textwidth}
+      \begin{block}{Fixed by the method}
+        \small
+        \textbf{LoRA} rank 8, last 16 layers\\
+        {\footnotesize\color{black!65} standard value; 0.2 \% of the parameters}
+        \smallskip
+
+        \textbf{optimiser} Adam, $lr=10^{-5}$, 2 epochs\\
+        {\footnotesize\color{black!65} the same for every task}
+        \smallskip
+
+        \textbf{masking} prompt tokens masked\\
+        {\footnotesize\color{black!65} the loss counts the answer only}
+        \smallskip
+
+        \textbf{seeds} one seed; two more on the winner\\
+        {\footnotesize\color{black!65} to estimate the seed noise}
+      \end{block}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}{Two training arms: answer or trace}
+  \centering
+  \vspace{0.1cm}
+  \begin{columns}[T]
+    \begin{column}{0.40\textwidth}
+      \centering
+      {\footnotesize\textbf{{\color{accent}\rule{0.26cm}{0.20cm}}~answers arm}}\\[3pt]
+      \begin{tikzpicture}[font=\ttfamily\footnotesize]
+        \node[draw=black!70, rounded corners=3pt, fill=accent!14, inner sep=5pt,
+              align=left, text width=4.2cm]
+          (a) {assistant:\\ \{"answer": 0.84\}};
+      \end{tikzpicture}
+    \end{column}
+    \begin{column}{0.54\textwidth}
+      \centering
+      {\footnotesize\textbf{{\color{orange}\rule{0.26cm}{0.20cm}}~trace arm}}\\[3pt]
+      \begin{tikzpicture}[font=\ttfamily\footnotesize]
+        \node[draw=black!70, rounded corners=3pt, fill=orange!14, inner sep=5pt,
+              align=left, text width=5.4cm]
+          (b) {assistant:\\ <think >\\
+               \ \ 31400 / 37500 = 0.8373\\
+               </think >\\
+               \{"answer": 0.84\}};
+      \end{tikzpicture}
+    \end{column}
+  \end{columns}
+  \vspace{0.45cm}
+
+  \raggedright \small
+  \begin{itemize}
+    \item Same requests, same labels, same prompt; only the target differs.
+    \item The trace is short reasoning the teacher writes before the answer; the metric
+          reads the answer only.
+  \end{itemize}
+  \vfill
+
+\end{frame}
+
+\begin{frame}{Task 1: function calling}
+  \vspace{0.2cm}
+  \centering
+  \begin{tikzpicture}[
+      font=\small,
+      box/.style={draw=black!70, rounded corners=3pt, align=center, inner sep=6pt,
+                  minimum height=1.15cm},
+      arr/.style={-{Stealth[length=2.6mm]}, semithick, black!65}]
+    \node[box, fill=black!4] (req) {user request};
+    \node[box, fill=accent!12, right=0.9cm of req] (model) {model};
+    \node[box, fill=black!4, right=0.9cm of model] (call) {JSON call};
+    \node[box, dashed, fill=orange!10, right=0.9cm of call] (fn) {function};
+    \node[box, fill=black!4, right=0.9cm of fn] (out) {result};
+    \draw[arr] (req) -- (model);
+    \draw[arr] (model) -- (call);
+    \draw[arr] (call) -- (fn);
+    \draw[arr] (fn) -- (out);
+  \end{tikzpicture}
+
+  \vspace{0.75cm}
+  \raggedright
+  \begin{itemize}
+    \item The model decides: it picks the tool and fills its arguments. The computation stays
+          deterministic.
+    \item BFCL v4: 840 non-live cases in three categories.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Task 1: training records}
+  \footnotesize
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \textbf{One function}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+function payments.create_invoice_3
+  customer : string
+  amount   : float
+  currency : EUR USD GBP SEK
+  memo     : string
+
+request  Create an invoice for Anna
+         Lindqvist for 249.99 USD,
+         memo: consulting hours
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+{"name": "payments.create_invoice_3",
+ "arguments": {...}}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{Several functions}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+functions files.copy_tree_0
+          text.extract_pattern_5
+          files.copy_tree_2
+          payments.create_invoice_4
+
+request   Invoice Elena Fischer for
+          249.99 USD with the note
+          'March consulting hours'
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+{"name": "payments.create_invoice_4",
+ "arguments": {...}}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{An abstention}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+function payments.create_invoice_3
+         (no cancel or refund)
+
+request  Please cancel invoice
+         INV-20458 and refund the
+         customer, billed twice
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+{"name": null, "arguments": {}}
+      \end{lstlisting}
+    \end{column}
+  \end{columns}
+  \vfill
+  \centering \scriptsize Shapes and grounding are checked by a program; the model never writes
+  a value that is not in the request.
+
+\end{frame}
+
+\begin{frame}{Task 1: results}
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/task1_slide.png}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Filling saturates early; abstention is a separate skill
+    \item The 3B is close to the teacher
+    \item The trace costs 8 to 39 points on tool calls
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 1: what each training adds}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/task1_delta_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Dataset alone: big gains in filling below 0.5B; from 0.5B it mostly lifts abstention.
+    \item Trace arm: loses on filling everywhere; adds abstention only below 0.5B.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 1: seed noise on the winning arm}
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/task1_seeds_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Three runs of the no-trace arm; the bar spans min to max; the white dot is the mean.
+    \item Noise is small at 3B ($\le 1.7$ points), largest at 0.5B (22 points) and 360M (18).
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{But could this be leakage?}
+  \centering
+  {\Large BFCL is from 2024.}\\[0.2cm]
+  {\large Qwen2.5 and SmolLM2 may have seen it.}\\[0.8cm]
+  \begin{block}{A score on something the student may have read is an upper bound}
+    \centering
+    {\large Next: a 2025 benchmark and our own held-out set.}
+  \end{block}
+
+\end{frame}
+
+\begin{frame}{Task 2: financial question answering}
+  \vspace{0.2cm}
+  \centering
+  \begin{tikzpicture}[
+      font=\small,
+      box/.style={draw=black!70, rounded corners=3pt, align=center, inner sep=6pt,
+                  minimum height=1.15cm},
+      arr/.style={-{Stealth[length=2.6mm]}, semithick, black!65}]
+    \node[box, fill=black!4] (req) {statement + question};
+    \node[box, fill=accent!12, right=0.9cm of req] (model) {model};
+    \node[box, fill=black!4, right=0.9cm of model] (ans) {JSON answer};
+    \node[box, dashed, fill=orange!10, right=0.9cm of ans] (check) {within 0.2\,\%};
+    \draw[arr] (req) -- (model);
+    \draw[arr] (model) -- (ans);
+    \draw[arr] (ans) -- (check);
+  \end{tikzpicture}
+
+  \vspace{0.75cm}
+  \raggedright
+  \begin{itemize}
+    \item The model computes: one number in a JSON object, checked by a program.
+    \item FinanceReasoning, 2025, easy split: 1,000 cases.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Task 2: training records}
+  \footnotesize
+  {\scriptsize\color{black!60} input: the same synthetic statement in every record}\\[1pt]
+  \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=3pt, breaklines=true, breakatwhitespace=true]
+{"Revenue by segment": {"FY 2022": 48250, "FY 2021": 43180, "FY 2020": 38960, "% Change YoY": "11.7%"}, "Operating expenses": {"FY 2022": 31420, "FY 2021": 28950, "FY 2020": 26310, "Weightage (%)": "65.1%"}, "Balance sheet": {"FY 2022": 128400, "FY 2021": 117250, "FY 2020": 104880}, "Cash flow": {"FY 2022": 8620, "FY 2021": 7410, "FY 2020": 6180}}
+  \end{lstlisting}
+  \vspace{2pt}
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \textbf{Read a figure}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+question  What was the revenue
+          in FY 2022?
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+{"answer": 48250.0}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{Compute an answer}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+question  By how much did operating
+          expenses increase from
+          FY 2021 to FY 2022?
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+{"answer": 2470.0}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{With a trace}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt]
+question  By how much did operating
+          expenses increase from
+          FY 2021 to FY 2022?
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{5}{6}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}]
+<think >
+Operating expenses in FY 2022
+were 31420, and in FY 2021
+were 28950. The increase is
+31420 - 28950 = 2470.
+</think >
+{"answer": 2470.0}
+      \end{lstlisting}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \scriptsize
+    The teacher proposes an operation; a program computes the answer.\\
+    The student sees only the question and the context, never the operation.
+  \end{center}
+
+\end{frame}
+
+\begin{frame}{Task 2: results}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/task2_slide.png}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Answers alone move the large models modestly
+    \item The trace is the computation: $+8.4$ in 0.5B, $+18.3$ in 3B
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 2: what each training adds}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/task2_delta_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Without traces, training moves the large models modestly.
+    \item The trace adds everywhere: $+14$ at 0.5B, $+22$ at 1.5B, $+29$ at 3B.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 2: seed noise on the winning arm}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/task2_seeds_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Three runs of the trace arm at every model; the bar spans min to max; the white dot is the mean.
+    \item Spreads of 0.6 to 4.0 points; the trace gain over answers is up to 18 points.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 3: JSON restructuring}
+  \vspace{0.2cm}
+  \centering
+  \begin{tikzpicture}[
+      font=\small,
+      box/.style={draw=black!70, rounded corners=3pt, align=center, inner sep=6pt,
+                  minimum height=1.15cm},
+      arr/.style={-{Stealth[length=2.6mm]}, semithick, black!65}]
+    \node[box, fill=black!4] (req) {instruction + contract\\ + document};
+    \node[box, fill=accent!12, right=1.3cm of req] (model) {model};
+    \node[box, fill=black!4, right=1.3cm of model] (out) {JSON document};
+    \draw[arr] (req) -- (model);
+    \draw[arr] (model) -- (out);
+  \end{tikzpicture}
+
+  \vspace{0.75cm}
+  \raggedright
+  \begin{itemize}
+    \item The model restructures: same values, new shape and keys; a program checks the result.
+    \item Own benchmark: 240 held-out documents, 120 \texttt{transform} and 120 \texttt{project}.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}[fragile]{Task 3: training records}
+  \footnotesize
+  \begin{columns}[T]
+    \begin{column}{0.32\textwidth}
+      \textbf{Transform}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{4.7}{5.3}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt, breaklines=true, breakatwhitespace=true]
+instruction  Rename the invoice fields
+             to snake_case and move the
+             client object into flat
+             client_* keys.
+contract     invoice_id, issued_on,
+             currency, client_id,
+             client_name, client_vat
+             (string or null)
+input        {"invoiceId": "INV-7731",
+              "issuedOn": "2024-05-02",
+              "currency": "EUR",
+              "client": {"id": "CL-3390",
+              "name": "Bakkerij Vermeer",
+              "vat": null}}
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{4.7}{5.3}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}, breaklines=true, breakatwhitespace=true]
+{"invoice_id": "INV-7731",
+ "issued_on": "2024-05-02",
+ "currency": "EUR",
+ "client_id": "CL-3390",
+ "client_name": "Bakkerij Vermeer",
+ "client_vat": null}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{Project}\\[2pt]
+      {\scriptsize\color{black!60} input}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{4.7}{5.3}\selectfont, frame=single, aboveskip=1pt, belowskip=2pt, breaklines=true, breakatwhitespace=true]
+instruction  The alerting service
+             only consumes the event
+             timestamp, severity, and
+             service name from each log
+             event. Strip the rest.
+contract     ts, severity, service
+input        {"event": {"timestamp":
+              "2024-11-05T14:23:11Z",
+              "severity": "ERROR",
+              "context": {"service":
+              "payments-api", "host":
+              "ip-10-0-1-42", "region":
+              "eu-west-1"}, "message":
+              "Timeout calling downstream",
+              "retry": false}}
+      \end{lstlisting}
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{4.7}{5.3}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}, breaklines=true, breakatwhitespace=true]
+{"ts": "2024-11-05T14:23:11Z",
+ "severity": "ERROR",
+ "service": "payments-api"}
+      \end{lstlisting}
+    \end{column}
+    \begin{column}{0.32\textwidth}
+      \textbf{With a trace}\\[2pt]
+      {\scriptsize\color{black!60} input: same project record}\\[2pt]
+      {\scriptsize\color{black!60} output}\\
+      \begin{lstlisting}[basicstyle=\ttfamily\fontsize{4.7}{5.3}\selectfont, frame=single, aboveskip=1pt, belowskip=1pt, backgroundcolor=\color{accent!10}, breaklines=true, breakatwhitespace=true]
+<think >
+The alerting service needs only
+three fields: event timestamp,
+severity, and service name. From
+the input, `event.timestamp`
+maps to `ts`, `event.severity`
+maps to `severity`, and
+`event.context.service` maps to
+`service`. All other fields
+(context details, message, retry,
+host, region) must be dropped.
+The output must have exactly
+these three keys with no
+additional properties.
+</think >
+{"ts": "2024-11-05T14:23:11Z",
+ "severity": "ERROR",
+ "service": "payments-api"}
+      \end{lstlisting}
+    \end{column}
+  \end{columns}
+  \vfill
+  \begin{center}
+    \scriptsize
+    The teacher writes input, contract and output; a program audits the contract and every value.\\
+    The student must restructure the document on its own.
+  \end{center}
+
+\end{frame}
+
+\begin{frame}{Task 3: results}
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/task3_slide.png}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Format is not capacity: 135M $0 \to 84.2$
+    \item \texttt{project} is harder without training
+    \item Four bits drops exact match: $84.2 \to 28.7$
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 3: what each training adds}
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/task3_delta_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Without traces, training adds 15 to 91 points; the largest at 360M.
+    \item The trace costs up to 19 points below 0.5B, and is flat from 0.5B.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Task 3: seed noise on the winning arm}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/seeds_slide.png}
+  \vspace{0.15cm}
+  \raggedright \footnotesize
+  \begin{itemize}
+    \item Three runs of the no-trace arm at every model; the bar spans min to max; the white dot is the mean.
+    \item Spreads of 0 to 1.7 points; the 3B is identical in all three runs on transform (0.8 points on project).
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Now the three tasks together}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/train_gain.png}
+  \vspace{0.1cm}
+  \centering \small Blue: sft $-$ base. Orange: trace $-$ base (task 2 uses the trace arm).
+
+\end{frame}
+
+\begin{frame}{The trace depends on the output}
+  \centering
+  \includegraphics[width=0.94\linewidth]{figures/trace_effect.png}
+  \vspace{0.1cm}
+  \centering \small Helps when it is the computation. Costs when it crowds a structured answer.
+
+\end{frame}
+
+\begin{frame}{What quantization means}
+  \centering
+  \begin{tikzpicture}[font=\small,
+      w/.style={draw=black!70, minimum width=1.8cm, minimum height=0.55cm, inner sep=0pt, fill=black!5},
+      q/.style={draw=black!70, minimum width=0.45cm, minimum height=0.55cm, inner sep=0pt, fill=black!10}]
+    \node[anchor=east] at (-0.2, 1.25) {\textbf{16-bit}};
+    \node[w] at (0.9, 1.25) {$w_1$};
+    \node[w] at (2.7, 1.25) {$w_2$};
+    \node[anchor=west] at (3.9, 1.25) {2 weights = 4 bytes (2 bytes each)};
+    \node[anchor=east] at (-0.2, 0.15) {\textbf{4-bit}};
+    \node[q] at (0.225, 0.15) {\tiny $q_1$};
+    \node[q] at (0.675, 0.15) {\tiny $q_2$};
+    \draw[black!70] (0, -0.125) rectangle (0.9, 0.425);
+    \node[anchor=west] at (1.15, 0.15) {2 weights = 1 byte (4 bits each; two per byte)};
+  \end{tikzpicture}
+
+  \vspace{0.55cm}
+  \raggedright \small
+  \begin{itemize}
+    \item Fewer bits keep fewer levels: 8 bits = 256, 4 bits = 16, 2 bits = 4.
+    \item The diagram uses four bits as the example: two weights fit one byte.
+    \item Applied to the frozen base at evaluation; training and the adapter stay 16-bit.
+  \end{itemize}
+
+\end{frame}
+
+\begin{frame}{Why quantize: it fits on a laptop}
+  \centering
+  \includegraphics[width=0.96\linewidth]{figures/quant_footprint.png}
+  \vspace{0.1cm}
+  \centering\footnotesize 3B: 6.2 $\rightarrow$ 1.0 GB on disk; 6.3 $\rightarrow$ 1.2 GB peak; 25 $\rightarrow$ 77 tokens/s.\\
+  {\scriptsize One 16 GB laptop; speed = 64 fixed tokens, median of 3 runs.}
+
+\end{frame}
+
+\begin{frame}{Example: what four bits costs in accuracy}
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/quant_cost.png}
+  \vspace{0.1cm}
+
+\end{frame}
+
+\begin{frame}{What 8, 4 and 2 bits cost in accuracy}
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/quant_size.png}
+  \vspace{0.1cm}
+  \centering\scriptsize Winning arm; full $\to$ 8 $\to$ 4 $\to$ 2 bits (right to left). 8-bit within 1.2 points; 2-bit collapses.
+
+\end{frame}
+
+\begin{frame}{Smaller or larger quantized at the same memory?}
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/quant_memory.png}
+  \vspace{0.12cm}
+  \centering\footnotesize Peak memory measured on one 16 GB laptop; matched pairs differ by at most 11\,\%.
+
+\end{frame}
+
+\begin{frame}{Conclusions}
+  \hyphenpenalty=10000
+  \begin{columns}[T]
+    \begin{column}{0.48\textwidth}
+      \begin{block}{Transfer works at every size}
+        \footnotesize JSON restructuring: 135M goes from 0 to 84\,\%, 360M from 6 to 95\,\%.
+        Gains shrink where the published model already holds the format.
+      \end{block}
+      \vspace{0.2cm}
+      \begin{block}{Task 3 is aligned by design}
+        \footnotesize The teacher writes both the training records and the benchmark,
+        so data alone works. Tasks 1 and 2 are not aligned like this.
+      \end{block}
+    \end{column}
+    \begin{column}{0.48\textwidth}
+      \begin{block}{A trace helps computation}
+        \footnotesize Financial QA gains 8 to 18 points (0.5B to 3B);
+        function calling loses 8 to 39 points on calls.
+      \end{block}
+      \vspace{0.2cm}
+      \begin{block}{Quantization has a clear knee}
+        \footnotesize 8 bits stays within 1.2 points; 4 bits loses up to 55 points on the
+        smallest student; 2 bits collapses. At matched memory, larger 4/8-bit models
+        usually win calls and finance.
+      \end{block}
+    \end{column}
+  \end{columns}
+
+\end{frame}
+
+\begin{frame}{How long it took}
+  \centering
+  \footnotesize
+  \setlength{\tabcolsep}{6pt}
+  \begin{tabular}{@{}l r@{}}
+    \toprule
+    Stage & Wall time \\
+    \midrule
+    Training + non-quant evals + figures & \textbf{78 h 41 min} \\
+    \quad function calling (20 train, 40 eval) & 13.12 h \\
+    \quad financial QA (20 train, 40 eval) & 39.98 h \\
+    \quad JSON restructuring (20 train, 40 eval) & 25.58 h \\
+    \midrule
+    Quantization study (8/4/2 bits) & \textbf{14 h 24 min} \\
+    \midrule
+    \textbf{Total} & \textbf{93 h 05 min $\approx$ 3.9 days} \\
+    \bottomrule
+  \end{tabular}
+  \par\vspace{0.25cm}
+  \centering\scriptsize One Apple M2 Pro laptop, 16 GB unified memory. Teacher API generation and manual figure/PDF rebuilds excluded.
+
+\end{frame}
+
+\begin{frame}{Future steps}
+  \begin{itemize}
+    \item Starting point when no training data is available: generate it with an LLM and distil by SFT.
+    \item From there, optimise the recipe: learning rate, epochs and rank with Optuna.
+    \item Still unexplored: mixed-bit quantization recipes (for example 4/6 bits).
+  \end{itemize}
+
+\end{frame}
+
+\end{document}

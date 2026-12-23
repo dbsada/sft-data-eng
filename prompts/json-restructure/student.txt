@@ -1,0 +1,14 @@
+Restructure the JSON document.
+
+Instruction: {instruction}
+
+Target contract (JSON Schema):
+{contract}
+
+Input:
+{input}
+
+Reply with one JSON object only: the restructured document. No prose, no code fences. Follow the
+target contract and the instruction. Keep the input's values intact: rename, flatten, nest or
+reorder them, but never invent, duplicate, alter or compute a value. Only fields declared by the
+contract belong in the output; a field that the contract does not include is not carried over.

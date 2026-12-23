@@ -1,0 +1,15 @@
+{question}
+
+Context:
+{context}
+
+Work out the answer in a short piece of reasoning, then give it.
+For percentage-change questions, report the percentage value (for example 11.74, not 0.1174). Do not round intermediate values; give non-integer results to at least four significant digits.
+Use the units the question asks for: "percentage change", "percent change", "what percentage of" or "what percent of" means a percentage; "change", "increase" or "difference" without "percentage"/"percent" means the absolute amount; "ratio" means a decimal ratio (for example 0.7417, not 74.17%).
+For changes and differences, compute later value minus earlier value in the order stated by the question (a decline is negative when the later value is lower); keep the sign. For "difference between A and B", compute A minus B.
+
+Reply exactly in this shape and nothing else:
+<think >
+...your reasoning, at most 90 words...
+</think >
+{{"answer": <number>}}

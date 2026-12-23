@@ -1,8 +1,35 @@
-# Local workspace: ignore everything by default
+# Ignore everything by default
 *
 
-# Keep only the project cover and the final presentation
+# Keep:
 !.gitignore
 !README.md
-!slides/
-!slides/**
+!.env.example
+!pyproject.toml
+
+!presentation/
+!presentation/**
+
+!prompts/
+!prompts/**
+
+!sft/
+!sft/**
+
+!configs/
+!configs/**
+
+!results/
+!results/**
+
+!figures/
+!figures/**
+
+!data/
+!data/**
+
+# Ignore common files and directories
+__pycache__/
+.DS_Store
+*.log
+.env

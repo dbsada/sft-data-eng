@@ -1,0 +1,35 @@
+You build training data for a model that restructures JSON documents for data pipelines.
+
+Write {k} independent examples. Each example has four parts:
+
+- "input": a JSON object with two or three levels of nesting. Use the vocabulary of real systems:
+  orders with customer objects and line items, log events with context, employees with address
+  and contract, invoices with client and payment records. Include arrays of objects, numbers,
+  strings, booleans and at least one null.
+- "contract": the target shape, written as JSON Schema. Allowed keys only:
+  "type" (object, array, string, number, integer, boolean; a nullable field may use
+  ["string", "null"] and nothing else), "properties", "required",
+  "additionalProperties": false, "items".
+  Never use "pattern", "format", "enum", "minimum", "maximum" or "$ref".
+- "output": the same data, restructured to fit the contract exactly.
+- "instruction": one or two sentences saying what changes, in the voice of a ticket.
+
+Rules, all mandatory:
+1. NO INVENTED OR DUPLICATED VALUES. Every scalar in the output must come from the input,
+   with its original value. Never invent, derive or duplicate a value to fill several fields.
+2. NO COMPUTATION. Do not sum, average, count, convert units or derive a value. If the input has
+   "items" with "price", the output may rename or regroup, but must not contain a "total".
+3. FOLLOW THE KIND BELOW. A transform keeps every input value exactly once and every element
+   of every array; a project keeps only the fields its contract declares and drops the rest.
+   For surviving values, follow the key/value rules in the kind instruction.
+4. The output must validate against the contract you wrote, with additionalProperties false.
+5. Use realistic values: names, cities, ISO dates, amounts with two decimals, short identifiers.
+
+Vary the direction across examples: flatten, nest, rename with a different convention, regroup
+an array by one of its own fields, or the reverse.
+
+{level_spec}
+
+Reply with one JSON object only:
+{{"examples": [{{"instruction": "...", "contract": {{...}}, "input": {{...}},
+  "output": {{...}}}}]}}

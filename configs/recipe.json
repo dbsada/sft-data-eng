@@ -1,0 +1,7 @@
+{
+  "lora": {"rank": 8, "num_layers": 16, "learning_rate": 1e-5, "epochs": 2, "mask_prompt": true},
+  "effective_batch_size": 8,
+  "batch_size": {"smollm2-135m": 8, "smollm2-360m": 8, "qwen2.5-0.5b": 8, "qwen2.5-1.5b": 4, "qwen2.5-3b": 2},
+  "grad_checkpoint": {"smollm2-360m": true, "qwen2.5-0.5b": true, "qwen2.5-1.5b": true, "qwen2.5-3b": true},
+  "seeds": [0, 1, 2]
+}

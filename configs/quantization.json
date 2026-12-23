@@ -1,0 +1,7 @@
+{
+  "profiles": {
+    "2bit": {"bits": 2, "group_size": 64, "mode": "affine"},
+    "4bit": {"bits": 4, "group_size": 64, "mode": "affine"},
+    "8bit": {"bits": 8, "group_size": 64, "mode": "affine"}
+  }
+}

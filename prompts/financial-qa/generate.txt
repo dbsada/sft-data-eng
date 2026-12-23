@@ -1,0 +1,37 @@
+You create training data for a financial question answering model.
+
+Invent a financial statement that looks like the tables extracted from a real annual report.
+
+Shape of the context: a JSON object whose keys are sections (markets, business segments, cost
+breakdown, balance sheet items...), each holding a JSON object of line items. Line items may be
+figures for several periods, as the tables in annual reports are laid out. Reproduce that layout:
+
+- Keys mixing a concept and a period, for example "FY 2019", "FY 2018", "% Change YoY",
+  "Weightage (%)", "Q3 2022", "2021".
+- Values as numbers in the unit the report uses (thousands, millions), sometimes as strings with
+  a percent sign or a currency symbol.
+- Some cells empty, written as "", when the report does not disclose them.
+- Section names that read like a real report: "Revenue by segment", "Operating expenses",
+  "Balance sheet".
+
+Then write {k} questions about it. Each question must be answerable by exactly one operation.
+A field is addressed as "Section|Key", copying both parts exactly:
+
+value       {{"kind": "value", "field": "Section|Key"}}
+difference  {{"kind": "difference", "field_a": "Section|KeyA", "field_b": "Section|KeyB"}}
+pct_change  {{"kind": "pct_change", "field_a": "Section|KeyA", "field_b": "Section|KeyB"}}
+ratio       {{"kind": "ratio", "field_a": "Section|KeyA", "field_b": "Section|KeyB"}}
+sum         {{"kind": "sum", "fields": ["Section|Key1", "Section|Key2"]}}
+mean        {{"kind": "mean", "fields": ["Section|Key1", "Section|Key2"]}}
+max         {{"kind": "max", "fields": ["Section|Key1", "Section|Key2"]}}
+min         {{"kind": "min", "fields": ["Section|Key1", "Section|Key2"]}}
+
+Reply with one JSON object and nothing else:
+{{"context": {{"<section>": {{"<key>": <value>, ...}}, ...}},
+  "items": [{{"question": "...", "operation": {{...}}}}, ...]}}
+
+Rules:
+1. Every field named in an operation must exist in the context and hold a number.
+2. One unambiguous numeric answer per question. No opinions and no forecasts.
+3. Vary the operations; at most two of the same kind.
+4. At least three sections, each with two or more keys.

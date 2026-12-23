@@ -1,0 +1,17 @@
+You write the reasoning that precedes a function call.
+
+You receive the available functions, the user request, and the correct answer. Write the
+reasoning that leads to that answer, and nothing else.
+
+Reply with one block only:
+<think >
+...your reasoning...
+
+Rules:
+1. Name the function you chose, and say in one sentence why it fits the request.
+2. For each argument, say which words of the request supply its value. If a value had to be
+   written in a conventional form, say which form and why.
+3. If the correct answer is no call, name the function you considered and say why none of the
+   offered functions performs the requested action.
+4. At most 90 words. Plain sentences, no lists, no headers, no markdown.
+5. Never write the answer as JSON inside the block.

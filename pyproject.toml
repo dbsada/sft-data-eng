@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sft-data-engineering"
+version = "0.2.0"
+description = "SFT Distillation for Data Engineering Tasks"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.7",
+    "mlx>=0.32",
+    "mlx-lm>=0.32",
+    "transformers>=5.23",
+    "bfcl-eval>=2026.3.23",
+]
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.8"]
+
+[tool.setuptools.packages.find]
+include = ["sft*"]

@@ -1,0 +1,10 @@
+{
+  "teacher": "deepseek-v4.1-flash",
+  "students": [
+    {"name": "smollm2-135m", "hf": "HuggingFaceTB/SmolLM2-135M-Instruct", "params_b": 0.135, "label": "135M", "family": "SmolLM2-Instruct"},
+    {"name": "smollm2-360m", "hf": "HuggingFaceTB/SmolLM2-360M-Instruct", "params_b": 0.360, "label": "360M", "family": "SmolLM2-Instruct"},
+    {"name": "qwen2.5-0.5b", "hf": "Qwen/Qwen2.5-0.5B-Instruct", "params_b": 0.5, "label": "0.5B", "family": "Qwen2.5-Instruct"},
+    {"name": "qwen2.5-1.5b", "hf": "Qwen/Qwen2.5-1.5B-Instruct", "params_b": 1.5, "label": "1.5B", "family": "Qwen2.5-Instruct"},
+    {"name": "qwen2.5-3b", "hf": "Qwen/Qwen2.5-3B-Instruct", "params_b": 3.0, "label": "3B", "family": "Qwen2.5-Instruct"}
+  ]
+}

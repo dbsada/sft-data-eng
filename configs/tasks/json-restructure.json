@@ -1,0 +1,39 @@
+{
+  "name": "json-restructure",
+  "display_name": "JSON restructuring",
+  "data_dir": "data/json-restructure",
+  "results_dir": "results/json-restructure",
+  "max_seq_length": 2048,
+  "prompts": {
+    "student": "prompts/json-restructure/student.txt",
+    "generate": "prompts/json-restructure/generate.txt",
+    "trace": "prompts/json-restructure/trace.txt",
+    "kind_transform": "prompts/json-restructure/kind-transform.txt",
+    "kind_project": "prompts/json-restructure/kind-project.txt"
+  },
+  "generation": {
+    "calls": 250,
+    "per_call": 4,
+    "chunk": 6,
+    "max_tokens": 4000,
+    "kinds": [
+      "transform",
+      "project"
+    ]
+  },
+  "evaluation": {
+    "max_tokens": 420,
+    "batch_size": 4
+  },
+  "seed_arm": "sft",
+  "eval_suffix": {
+    "base": "-base",
+    "base4bit": "-base+4bit",
+    "sft": "+sft",
+    "4bit": "+sft+4bit",
+    "trace": "+sft+trace",
+    "trace4bit": "+sft+trace+4bit",
+    "2bit": "+sft+2bit",
+    "8bit": "+sft+8bit"
+  }
+}

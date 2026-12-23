@@ -1,0 +1,7 @@
+{question}
+
+Context:
+{context}
+{function_block}
+Reply with one JSON object and nothing else: {{"answer": <number>}}
+Give the number only, with a decimal point and no thousands separator.

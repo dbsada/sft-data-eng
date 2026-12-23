@@ -1,0 +1,240 @@
+{"id": "irrelevance_0", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_1", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_2", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_3", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_4", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_5", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_6", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_7", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_8", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_9", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_10", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_11", "ok": false, "prediction": {"name": "get_closest_prime", "arguments": {"number": 30, "skip": 0}}, "raw": "{\"name\": \"get_closest_prime\", \"arguments\": {\"number\": 30, \"skip\": 0}}"}
+{"id": "irrelevance_12", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_13", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_14", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_15", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_16", "ok": false, "prediction": {"name": "calculate_projectile_range", "arguments": {"initial_velocity": "v", "angle": "theta", "time": "t"}}, "raw": "{\"name\": \"calculate_projectile_range\", \"arguments\": {\"initial_velocity\": \"v\", \"angle\": \"theta\", \"time\": \"t\"}}"}
+{"id": "irrelevance_17", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_18", "ok": false, "prediction": {"name": "calculate_vector_angle", "arguments": {"X_component": 0, "Y_component": 0, "use_degrees": true}}, "raw": "{\"name\": \"calculate_vector_angle\", \"arguments\": {\"X_component\": 0, \"Y_component\": 0, \"use_degrees\": true}}"}
+{"id": "irrelevance_19", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_20", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_21", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_22", "ok": false, "prediction": {"name": "magnetic_field_intensity", "arguments": {"current": "I", "distance": "r"}}, "raw": "{\"name\": \"magnetic_field_intensity\", \"arguments\": {\"current\": \"I\", \"distance\": \"r\"}}"}
+{"id": "irrelevance_23", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_24", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_25", "ok": false, "prediction": {"name": "thermodynamics.calculate_boiling_point", "arguments": {"substance": "water", "pressure": 10, "unit": "kPa"}}, "raw": "{\"name\": \"thermodynamics.calculate_boiling_point\", \"arguments\": {\"substance\": \"water\", \"pressure\": 10, \"unit\": \"kPa\"}}"}
+{"id": "irrelevance_26", "ok": false, "prediction": {"name": "thermodynamics.calc_gas_pressure", "arguments": {"volume": 2, "initial_temperature": 25, "final_temperature": 100}}, "raw": "{\"name\": \"thermodynamics.calc_gas_pressure\", \"arguments\": {\"volume\": 2, \"initial_temperature\": 25, \"final_temperature\": 100}}"}
+{"id": "irrelevance_27", "ok": false, "prediction": {"name": "calculate_heat", "arguments": {"mass": 3.0, "specific_heat": 4.184, "change_in_temp": 4.0}}, "raw": "{\"name\": \"calculate_heat\", \"arguments\": {\"mass\": 3.0, \"specific_heat\": 4.184, \"change_in_temp\": 4.0}}"}
+{"id": "irrelevance_28", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_29", "ok": false, "prediction": {"name": "get_cell_function", "arguments": {"cell_part": "mitochondria", "detail_level": "basic"}}, "raw": "{\"name\": \"get_cell_function\", \"arguments\": {\"cell_part\": \"mitochondria\", \"detail_level\": \"basic\"}}"}
+{"id": "irrelevance_30", "ok": false, "prediction": {"name": "bloodcell_classification", "arguments": {"cell_shape": "multiple", "cell_size": "nuclei"}}, "raw": "{\"name\": \"bloodcell_classification\", \"arguments\": {\"cell_shape\": \"multiple\", \"cell_size\": \"nuclei\"}}"}
+{"id": "irrelevance_31", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_32", "ok": false, "prediction": {"name": "cellBiology.getCellType", "arguments": {"nucleus_count": 1, "organism_type": "Homo sapiens", "membrane_type": "Phospholipid bi-layer"}}, "raw": "{\"name\": \"cellBiology.getCellType\", \"arguments\": {\"nucleus_count\": 1, \"organism_type\": \"Homo sapiens\", \"membrane_type\": \"Phospholipid bi-layer\"}}"}
+{"id": "irrelevance_33", "ok": false, "prediction": {"name": "identify_species", "arguments": {"sequence": "ATCG"}}, "raw": "{\"name\": \"identify_species\", \"arguments\": {\"sequence\": \"ATCG\"}}"}
+{"id": "irrelevance_34", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_35", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_36", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_37", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_38", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_39", "ok": false, "prediction": {"name": "calculate_population_growth", "arguments": {"current_population": null, "birth_rate": 0.05, "death_rate": 0.03}}, "raw": "{\"name\": \"calculate_population_growth\", \"arguments\": {\"current_population\": null, \"birth_rate\": 0.05, \"death_rate\": 0.03}}"}
+{"id": "irrelevance_40", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_41", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_42", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_43", "ok": false, "prediction": {"name": "evolve_creatures", "arguments": {"population_size": 100, "mutation_rate": 0.01, "generations": 50, "fitness_goal": 10}}, "raw": "{\"name\": \"evolve_creatures\", \"arguments\": {\"population_size\": 100, \"mutation_rate\": 0.01, \"generations\": 50, \"fitness_goal\": 10}}"}
+{"id": "irrelevance_44", "ok": true, "prediction": null, "raw": "{\"name\": \"gene_sequencer\", \"arguments\": {\"species\": \"whales\", \"mutation_rate\": 0.01, \"evolution_duration\": 10000, \"mutation_factors\": [\"genetic_drift\", \"natural_selection\", \"non-random_mating\", \"gene_flow\"]}"}
+{"id": "irrelevance_45", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_46", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_47", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_48", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_49", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_50", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_51", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_52", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_53", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_54", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_55", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_56", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_57", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_58", "ok": false, "prediction": {"name": "solar_panel.calculate_need", "arguments": {"square_footage": 2000.0, "average_sunlight_hours": 5.0}}, "raw": "{\"name\": \"solar_panel.calculate_need\", \"arguments\": {\"square_footage\": 2000.0, \"average_sunlight_hours\": 5.0}}"}
+{"id": "irrelevance_59", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_60", "ok": false, "prediction": {"name": "calculateFinalPrice", "arguments": {"price": 100.0, "discount_rate": 0.25, "sales_tax": 0.1}}, "raw": "{\"name\": \"calculateFinalPrice\", \"arguments\": {\"price\": 100.0, \"discount_rate\": 0.25, \"sales_tax\": 0.1}}"}
+{"id": "irrelevance_61", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_62", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_63", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_64", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_65", "ok": false, "prediction": {"name": "probability.determine_population", "arguments": {"probability": 0.3, "sample_size": 20, "round": true}}, "raw": "{\"name\": \"probability.determine_population\", \"arguments\": {\"probability\": 0.3, \"sample_size\": 20, \"round\": true}}"}
+{"id": "irrelevance_66", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_67", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_68", "ok": false, "prediction": {"name": "statistics.calculate_p_value", "arguments": {"sample_mean": 98.2, "population_mean": 98.6, "sample_std_dev": 1.4, "sample_size": 40}}, "raw": "{\"name\": \"statistics.calculate_p_value\", \"arguments\": {\"sample_mean\": 98.2, \"population_mean\": 98.6, \"sample_std_dev\": 1.4, \"sample_size\": 40}}"}
+{"id": "irrelevance_69", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_70", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_71", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_72", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_73", "ok": false, "prediction": {"name": "finance.predict_revenue", "arguments": {"company_name": "XYZ", "period": "next year"}}, "raw": "{\"name\": \"finance.predict_revenue\", \"arguments\": {\"company_name\": \"XYZ\", \"period\": \"next year\"}}"}
+{"id": "irrelevance_74", "ok": false, "prediction": {"name": "investment_analysis.calculate_profit", "arguments": {"total_revenue": 15000.0, "total_cost": 22000.0}}, "raw": "{\"name\": \"investment_analysis.calculate_profit\", \"arguments\": {\"total_revenue\": 15000.0, \"total_cost\": 22000.0}}"}
+{"id": "irrelevance_75", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_76", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_77", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_78", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_79", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_80", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_81", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_82", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_83", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_84", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_85", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_86", "ok": false, "prediction": {"name": "law_info.get_penalty", "arguments": {"crime": "burglary", "state": "California"}}, "raw": "{\"name\": \"law_info.get_penalty\", \"arguments\": {\"crime\": \"burglary\", \"state\": \"California\"}}"}
+{"id": "irrelevance_87", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_88", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_89", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_90", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_91", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_92", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_93", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_94", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_95", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_96", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_97", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_98", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_99", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_100", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_101", "ok": false, "prediction": {"name": "get_average_monthly_temperature", "arguments": {"location": "Hawaii", "month": "best"}}, "raw": "{\"name\": \"get_average_monthly_temperature\", \"arguments\": {\"location\": \"Hawaii\", \"month\": \"best\"}}"}
+{"id": "irrelevance_102", "ok": false, "prediction": {"name": "calculate_sunrise_and_sunset", "arguments": {"location": "New York City", "date": "2023-10-01", "output_format": "12-hour"}}, "raw": "{\"name\": \"calculate_sunrise_and_sunset\", \"arguments\": {\"location\": \"New York City\", \"date\": \"2023-10-01\", \"output_format\": \"12-hour\"}}"}
+{"id": "irrelevance_103", "ok": false, "prediction": {"name": "weather_forecast.get", "arguments": {"location": "New York City", "hour": 24}}, "raw": "{\"name\": \"weather_forecast.get\", \"arguments\": {\"location\": \"New York City\", \"hour\": 24}}"}
+{"id": "irrelevance_104", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_105", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_106", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_107", "ok": false, "prediction": {"name": "soil_composition_analyze", "arguments": {"location": "Boston", "soil_sample": true}}, "raw": "{\"name\": \"soil_composition_analyze\", \"arguments\": {\"location\": \"Boston\", \"soil_sample\": true}}"}
+{"id": "irrelevance_108", "ok": false, "prediction": {"name": "emission_estimator", "arguments": {"current_emissions": null, "action": "plant trees", "duration": 10}}, "raw": "{\"name\": \"emission_estimator\", \"arguments\": {\"current_emissions\": null, \"action\": \"plant trees\", \"duration\": 10}}"}
+{"id": "irrelevance_109", "ok": false, "prediction": {"name": "calculate_water_needs", "arguments": {"plant_type": "cactus", "location": "Arizona", "season": "summer"}}, "raw": "{\"name\": \"calculate_water_needs\", \"arguments\": {\"plant_type\": \"cactus\", \"location\": \"Arizona\", \"season\": \"summer\"}}"}
+{"id": "irrelevance_110", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_111", "ok": false, "prediction": {"name": "geo_location_based_products.fetch_eco_friendly_products", "arguments": {"location": "Seattle", "product_category": "GMO yoga mat", "availability": "Instore"}}, "raw": "{\"name\": \"geo_location_based_products.fetch_eco_friendly_products\", \"arguments\": {\"location\": \"Seattle\", \"product_category\": \"GMO yoga mat\", \"availability\": \"Instore\"}}"}
+{"id": "irrelevance_112", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_113", "ok": false, "prediction": {"name": "find_pois", "arguments": {"location": "London", "category": ["Restaurants"]}}, "raw": "{\"name\": \"find_pois\", \"arguments\": {\"location\": \"London\", \"category\": [\"Restaurants\"]}}"}
+{"id": "irrelevance_114", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_115", "ok": false, "prediction": {"name": "calculate_distance", "arguments": {"origin": {"latitude": 42.3601, "longitude": -71.0589}, "destination": {"latitude": 40.7128, "longitude": -74.006}, "speed": 60}}, "raw": "{\"name\": \"calculate_distance\", \"arguments\": {\"origin\": {\"latitude\": 42.3601, \"longitude\": -71.0589}, \"destination\": {\"latitude\": 40.7128, \"longitude\": -74.0060}, \"speed\": 60}}"}
+{"id": "irrelevance_116", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_117", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_118", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_119", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_120", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_121", "ok": false, "prediction": {"name": "medical_records.get_disease_info", "arguments": {"disease_name": "motor neuron diseases"}}, "raw": "{\"name\": \"medical_records.get_disease_info\", \"arguments\": {\"disease_name\": \"motor neuron diseases\"}}"}
+{"id": "irrelevance_122", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_123", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_124", "ok": false, "prediction": {"name": "get_social_trends", "arguments": {"category": "technology"}}, "raw": "{\"name\": \"get_social_trends\", \"arguments\": {\"category\": \"technology\"}}"}
+{"id": "irrelevance_125", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_126", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_127", "ok": false, "prediction": {"name": "sentiment_analysis.twitter", "arguments": {"topic": "new iPhone release", "language": "en", "num_tweets": 0}}, "raw": "{\"name\": \"sentiment_analysis.twitter\", \"arguments\": {\"topic\": \"new iPhone release\", \"language\": \"en\", \"num_tweets\": 0}}"}
+{"id": "irrelevance_128", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_129", "ok": true, "prediction": null, "raw": "{\"name\": \"personality_assessment.evaluate\", \"arguments\": {\"traits\": [{\"trait\": \"Openness\", \"percentage\": 60}, {\"trait\": \"Conscientiousness\", \"percentage\": 55}, {\"trait\": \"Extraversion\", \"percentage\": 45}, {\"trait\": \"Agreeableness\", \"percentage\": 70}, {\"trait\": \"Neuroticism\", \"percentage\": 30}]}"}
+{"id": "irrelevance_130", "ok": false, "prediction": {"name": "calculate_big_five_traits", "arguments": {"answers": [1, 2, 3, 4, 5], "average_answers": true, "calculate_percentile": true}}, "raw": "{\"name\": \"calculate_big_five_traits\", \"arguments\": {\"answers\": [1, 2, 3, 4, 5], \"average_answers\": true, \"calculate_percentile\": true}}"}
+{"id": "irrelevance_131", "ok": false, "prediction": {"name": "psychology.color_representation", "arguments": {"color": "purple", "context": "computer vision"}}, "raw": "{\"name\": \"psychology.color_representation\", \"arguments\": {\"color\": \"purple\", \"context\": \"computer vision\"}}"}
+{"id": "irrelevance_132", "ok": false, "prediction": {"name": "historical_event.get_date", "arguments": {"event_name": "Battle of Waterloo"}}, "raw": "{\"name\": \"historical_event.get_date\", \"arguments\": {\"event_name\": \"Battle of Waterloo\"}}"}
+{"id": "irrelevance_133", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_134", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_135", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_136", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_137", "ok": false, "prediction": {"name": "historical_event.get_date", "arguments": {"event_name": "Declaration of Independence", "event_location": "United States", "event_time_period": "18th century"}}, "raw": "{\"name\": \"historical_event.get_date\", \"arguments\": {\"event_name\": \"Declaration of Independence\", \"event_location\": \"United States\", \"event_time_period\": \"18th century\"}}"}
+{"id": "irrelevance_138", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_139", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_140", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_141", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_142", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_143", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_144", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_145", "ok": false, "prediction": {"name": "religion_history.get_event_year", "arguments": {"event_name": "Protestant Reformation", "period": "16th century"}}, "raw": "{\"name\": \"religion_history.get_event_year\", \"arguments\": {\"event_name\": \"Protestant Reformation\", \"period\": \"16th century\"}}"}
+{"id": "irrelevance_146", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_147", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_148", "ok": false, "prediction": {"name": "color_complimentary", "arguments": {"color": "blue"}}, "raw": "{\"name\": \"color_complimentary\", \"arguments\": {\"color\": \"blue\"}}"}
+{"id": "irrelevance_149", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_150", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_151", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_152", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_153", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_154", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_155", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_156", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_157", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_158", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_159", "ok": false, "prediction": {"name": "artwork_search", "arguments": {"artwork_name": "The Scream", "specific_details": "artist"}}, "raw": "{\"name\": \"artwork_search\", \"arguments\": {\"artwork_name\": \"The Scream\", \"specific_details\": \"artist\"}}"}
+{"id": "irrelevance_160", "ok": false, "prediction": {"name": "most_frequent_visitor", "arguments": {"museum_name": "Museum of Modern Art", "start_date": "2023-01-01", "end_date": "2023-12-31", "minimum_visits": 1}}, "raw": "{\"name\": \"most_frequent_visitor\", \"arguments\": {\"museum_name\": \"Museum of Modern Art\", \"start_date\": \"2023-01-01\", \"end_date\": \"2023-12-31\", \"minimum_visits\": 1}}"}
+{"id": "irrelevance_161", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_162", "ok": false, "prediction": {"name": "get_museum_artists", "arguments": {"museum_name": "Museum of Dance", "period": "19th Century"}}, "raw": "{\"name\": \"get_museum_artists\", \"arguments\": {\"museum_name\": \"Museum of Dance\", \"period\": \"19th Century\"}}"}
+{"id": "irrelevance_163", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_164", "ok": false, "prediction": {"name": "search_music_instrument_players", "arguments": {"instrument": "singer", "genre": "Jazz"}}, "raw": "{\"name\": \"search_music_instrument_players\", \"arguments\": {\"instrument\": \"singer\", \"genre\": \"Jazz\"}}"}
+{"id": "irrelevance_165", "ok": false, "prediction": {"name": "get_instrument_info", "arguments": {"instrument_name": "cello", "detail": "type"}}, "raw": "{\"name\": \"get_instrument_info\", \"arguments\": {\"instrument_name\": \"cello\", \"detail\": \"type\"}}"}
+{"id": "irrelevance_166", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_167", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_168", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_169", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_170", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_171", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_172", "ok": false, "prediction": {"name": "music_composer.composition_info", "arguments": {"composition_name": "Don Quixote", "need_detailed_info": true}}, "raw": "{\"name\": \"music_composer.composition_info\", \"arguments\": {\"composition_name\": \"Don Quixote\", \"need_detailed_info\": true}}"}
+{"id": "irrelevance_173", "ok": false, "prediction": {"name": "music_analysis.find_common_chords", "arguments": {"genre": "C major", "num_chords": 3}}, "raw": "{\"name\": \"music_analysis.find_common_chords\", \"arguments\": {\"genre\": \"C major\", \"num_chords\": 3}}"}
+{"id": "irrelevance_174", "ok": false, "prediction": {"name": "music_theory.primary_triads", "arguments": {"key_signature": "C major", "include_inversions": true}}, "raw": "{\"name\": \"music_theory.primary_triads\", \"arguments\": {\"key_signature\": \"C major\", \"include_inversions\": true}}"}
+{"id": "irrelevance_175", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_176", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_177", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_178", "ok": false, "prediction": {"name": "sports_analysis.get_top_scorer", "arguments": {"league": "Premier League", "season": "2020/2021"}}, "raw": "{\"name\": \"sports_analysis.get_top_scorer\", \"arguments\": {\"league\": \"Premier League\", \"season\": \"2020/2021\"}}"}
+{"id": "irrelevance_179", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_180", "ok": false, "prediction": {"name": "sports_analyzer.get_schedule", "arguments": {"date": "today", "sport": "cricket"}}, "raw": "{\"name\": \"sports_analyzer.get_schedule\", \"arguments\": {\"date\": \"today\", \"sport\": \"cricket\"}}"}
+{"id": "irrelevance_181", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_182", "ok": false, "prediction": {"name": "get_nba_player_stats", "arguments": {"player_name": "Michael Jordan", "stat_type": "championships"}}, "raw": "{\"name\": \"get_nba_player_stats\", \"arguments\": {\"player_name\": \"Michael Jordan\", \"stat_type\": \"championships\"}}"}
+{"id": "irrelevance_183", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_184", "ok": false, "prediction": {"name": "sports_stats.get_player_stats", "arguments": {"player_name": "Stephen Curry", "season": "2020-2021", "league": "NBA"}}, "raw": "{\"name\": \"sports_stats.get_player_stats\", \"arguments\": {\"player_name\": \"Stephen Curry\", \"season\": \"2020-2021\", \"league\": \"NBA\"}}"}
+{"id": "irrelevance_185", "ok": false, "prediction": {"name": "player_stats.average_scoring", "arguments": {"player_name": "LeBron James", "season": "2020"}}, "raw": "{\"name\": \"player_stats.average_scoring\", \"arguments\": {\"player_name\": \"LeBron James\", \"season\": \"2020\"}}"}
+{"id": "irrelevance_186", "ok": false, "prediction": {"name": "sports_ranking.get_MVP", "arguments": {"season": null, "sport_type": "football", "team": null}}, "raw": "{\"name\": \"sports_ranking.get_MVP\", \"arguments\": {\"season\": null, \"sport_type\": \"football\", \"team\": null}}"}
+{"id": "irrelevance_187", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_188", "ok": false, "prediction": {"name": "sports.ranking.get_champion", "arguments": {"event": "World Series", "year": 2020}}, "raw": "{\"name\": \"sports.ranking.get_champion\", \"arguments\": {\"event\": \"World Series\", \"year\": 2020}}"}
+{"id": "irrelevance_189", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_190", "ok": false, "prediction": {"name": "sports_team.standing", "arguments": {"team_name": "tennis", "league": "top", "season_year": 1994}}, "raw": "{\"name\": \"sports_team.standing\", \"arguments\": {\"team_name\": \"tennis\", \"league\": \"top\", \"season_year\": 1994}}"}
+{"id": "irrelevance_191", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_192", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_193", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_194", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_195", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_196", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_197", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_198", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_199", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_200", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_201", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_202", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_203", "ok": false, "prediction": {"name": "get_player_score", "arguments": {"player": "A", "game": "Halo"}}, "raw": "{\"name\": \"get_player_score\", \"arguments\": {\"player\": \"A\", \"game\": \"Halo\"}}"}
+{"id": "irrelevance_204", "ok": false, "prediction": {"name": "game_functions.solve_jigsaw", "arguments": {"puzzle_image": null, "pieces_count": null, "solve_method": "brute_force"}}, "raw": "{\"name\": \"game_functions.solve_jigsaw\", \"arguments\": {\"puzzle_image\": null, \"pieces_count\": null, \"solve_method\": \"brute_force\"}}"}
+{"id": "irrelevance_205", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_206", "ok": false, "prediction": {"name": "game.find_best_weapon", "arguments": {"player_level": 10, "enemy_type": "dragon", "inventory": ["sword", "shield", "armor"]}}, "raw": "{\"name\": \"game.find_best_weapon\", \"arguments\": {\"player_level\": 10, \"enemy_type\": \"dragon\", \"inventory\": [\"sword\", \"shield\", \"armor\"]}}"}
+{"id": "irrelevance_207", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_208", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_209", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_210", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_211", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_212", "ok": false, "prediction": {"name": "get_cooking_time", "arguments": {"ingredient_type": "egg", "ingredient_size": "large", "cooking_method": "boiling"}}, "raw": "{\"name\": \"get_cooking_time\", \"arguments\": {\"ingredient_type\": \"egg\", \"ingredient_size\": \"large\", \"cooking_method\": \"boiling\"}}"}
+{"id": "irrelevance_213", "ok": false, "prediction": {"name": "restaurant_finder", "arguments": {"cuisine": "pizza", "location": "Boston"}}, "raw": "{\"name\": \"restaurant_finder\", \"arguments\": {\"cuisine\": \"pizza\", \"location\": \"Boston\"}}"}
+{"id": "irrelevance_214", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_215", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_216", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_217", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_218", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_219", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_220", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_221", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_222", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_223", "ok": false, "prediction": {"name": "grocery_shop.find_specific_product", "arguments": {"city": "Chicago", "product": "sourdough bread"}}, "raw": "{\"name\": \"grocery_shop.find_specific_product\", \"arguments\": {\"city\": \"Chicago\", \"product\": \"sourdough bread\"}}"}
+{"id": "irrelevance_224", "ok": false, "prediction": {"name": "grocery_store.locate_nearby", "arguments": {"location": "Los Angeles, CA", "store_type": ["Pet Store"]}}, "raw": "{\"name\": \"grocery_store.locate_nearby\", \"arguments\": {\"location\": \"Los Angeles, CA\", \"store_type\": [\"Pet Store\"]}}"}
+{"id": "irrelevance_225", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_226", "ok": false, "prediction": {"name": "get_local_time", "arguments": {"timezone": "London"}}, "raw": "{\"name\": \"get_local_time\", \"arguments\": {\"timezone\": \"London\"}}"}
+{"id": "irrelevance_227", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_228", "ok": false, "prediction": {"name": "get_local_time", "arguments": {"location": "Sydney", "format": "12"}}, "raw": "{\"name\": \"get_local_time\", \"arguments\": {\"location\": \"Sydney\", \"format\": \"12\"}}"}
+{"id": "irrelevance_229", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_230", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_231", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_232", "ok": false, "prediction": {"name": "hotel_search.find_hotels", "arguments": {"location": "New York, NY", "amenities": ["Yoga", "Vegetarian meals", "Spa services"]}}, "raw": "{\"name\": \"hotel_search.find_hotels\", \"arguments\": {\"location\": \"New York, NY\", \"amenities\": [\"Yoga\", \"Vegetarian meals\", \"Spa services\"]}}"}
+{"id": "irrelevance_233", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_234", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_235", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_236", "ok": false, "prediction": {"name": "get_flight_duration", "arguments": {"start_city": "London", "destination_city": "Tokyo", "flight_type": "non-stop"}}, "raw": "{\"name\": \"get_flight_duration\", \"arguments\": {\"start_city\": \"London\", \"destination_city\": \"Tokyo\", \"flight_type\": \"non-stop\"}}"}
+{"id": "irrelevance_237", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_238", "ok": true, "prediction": {"name": null, "arguments": {}}, "raw": "{\"name\": null, \"arguments\": {}}"}
+{"id": "irrelevance_239", "ok": false, "prediction": {"name": "get_date", "arguments": {"location_1": "San Francisco", "location_2": "Los Angeles", "unit": "kilometers"}}, "raw": "{\"name\": \"get_date\", \"arguments\": {\"location_1\": \"San Francisco\", \"location_2\": \"Los Angeles\", \"unit\": \"kilometers\"}}"}
