@@ -1,0 +1,400 @@
+{"id": "simple_python_0", "ok": true, "prediction": {"name": "calculate_triangle_area", "arguments": {"base": 10, "height": 5, "unit": "units"}}, "error": null}
+{"id": "simple_python_1", "ok": true, "prediction": {"name": "math.factorial", "arguments": {"number": 5}}, "error": null}
+{"id": "simple_python_2", "ok": true, "prediction": {"name": "math.hypot", "arguments": {"x": 4, "y": 5}}, "error": null}
+{"id": "simple_python_3", "ok": true, "prediction": {"name": "algebra.quadratic_roots", "arguments": {"a": 1, "b": -3, "c": 2}}, "error": null}
+{"id": "simple_python_4", "ok": true, "prediction": {"name": "solve_quadratic_equation", "arguments": {"a": 2, "b": 6, "c": 5}}, "error": null}
+{"id": "simple_python_5", "ok": true, "prediction": {"name": "solve_quadratic", "arguments": {"a": 3, "b": -11, "c": -4, "root_type": "all"}}, "error": null}
+{"id": "simple_python_6", "ok": true, "prediction": {"name": "solve_quadratic", "arguments": {"a": 2, "b": 5, "c": 3}}, "error": null}
+{"id": "simple_python_7", "ok": true, "prediction": {"name": "calculate_circumference", "arguments": {"radius": 4, "unit": "inches"}}, "error": null}
+{"id": "simple_python_8", "ok": true, "prediction": {"name": "geometry.area_circle", "arguments": {"radius": 10}}, "error": null}
+{"id": "simple_python_9", "ok": true, "prediction": {"name": "geometry.calculate_area_circle", "arguments": {"radius": 5, "unit": "units"}}, "error": null}
+{"id": "simple_python_10", "ok": true, "prediction": {"name": "calculate_area", "arguments": {"base": 6, "height": 10, "unit": "cm"}}, "error": null}
+{"id": "simple_python_11", "ok": true, "prediction": {"name": "calculate_triangle_area", "arguments": {"base": 10, "height": 5}}, "error": null}
+{"id": "simple_python_12", "ok": true, "prediction": {"name": "geometry.circumference", "arguments": {"radius": 3}}, "error": null}
+{"id": "simple_python_13", "ok": false, "prediction": {"name": "calculate_area_under_curve", "arguments": {"function": "x^2", "interval": [1, 3]}}, "error": null}
+{"id": "simple_python_14", "ok": true, "prediction": {"name": "calculate_derivative", "arguments": {"function": "3x^2 + 2x - 1"}}, "error": null}
+{"id": "simple_python_15", "ok": true, "prediction": {"name": "integrate", "arguments": {"function": "x^3", "start_x": -2, "end_x": 3, "method": "simpson"}}, "error": null}
+{"id": "simple_python_16", "ok": true, "prediction": {"name": "calculus.derivative", "arguments": {"function": "2x^2", "value": 1, "function_variable": "x"}}, "error": null}
+{"id": "simple_python_17", "ok": true, "prediction": {"name": "get_prime_factors", "arguments": {"number": 450, "formatted": true}}, "error": null}
+{"id": "simple_python_18", "ok": true, "prediction": {"name": "number_analysis.prime_factors", "arguments": {"number": 123456}}, "error": null}
+{"id": "simple_python_19", "ok": true, "prediction": {"name": "math.gcd", "arguments": {"num1": 40, "num2": 50}}, "error": null}
+{"id": "simple_python_20", "ok": true, "prediction": {"name": "math.hcf", "arguments": {"number1": 36, "number2": 24}}, "error": null}
+{"id": "simple_python_21", "ok": true, "prediction": {"name": "number_theory.gcd", "arguments": {"number1": 36, "number2": 48}}, "error": null}
+{"id": "simple_python_22", "ok": true, "prediction": {"name": "math.gcd", "arguments": {"num1": 12, "num2": 15}}, "error": null}
+{"id": "simple_python_23", "ok": true, "prediction": {"name": "prime_factorize", "arguments": {"number": 60, "return_type": "dictionary"}}, "error": null}
+{"id": "simple_python_24", "ok": true, "prediction": {"name": "math.gcd", "arguments": {"num1": 12, "num2": 18}}, "error": null}
+{"id": "simple_python_25", "ok": true, "prediction": {"name": "calculate_final_velocity", "arguments": {"height": 150, "initial_velocity": 0}}, "error": null}
+{"id": "simple_python_26", "ok": true, "prediction": {"name": "calculate_velocity", "arguments": {"distance": 50, "duration": 2}}, "error": null}
+{"id": "simple_python_27", "ok": true, "prediction": {"name": "final_velocity", "arguments": {"initial_velocity": 10, "acceleration": 2, "time": 5}}, "error": null}
+{"id": "simple_python_28", "ok": true, "prediction": {"name": "calculate_displacement", "arguments": {"initial_velocity": 10, "time": 5, "acceleration": 9.8}}, "error": null}
+{"id": "simple_python_29", "ok": true, "prediction": {"name": "calculate_final_speed", "arguments": {"initial_speed": 0, "time": 5}}, "error": null}
+{"id": "simple_python_30", "ok": true, "prediction": {"name": "kinematics.final_velocity_from_distance", "arguments": {"acceleration": 4, "distance": 300}}, "error": null}
+{"id": "simple_python_31", "ok": true, "prediction": {"name": "calculate_final_velocity", "arguments": {"initial_velocity": 0, "acceleration": 9.8, "time": 5}}, "error": null}
+{"id": "simple_python_32", "ok": true, "prediction": {"name": "calculate_final_speed", "arguments": {"initial_velocity": 0, "height": 100}}, "error": null}
+{"id": "simple_python_33", "ok": true, "prediction": {"name": "get_directions", "arguments": {"start_location": "Sydney", "end_location": "Melbourne", "route_type": "fastest"}}, "error": null}
+{"id": "simple_python_34", "ok": true, "prediction": {"name": "travel_itinerary_generator", "arguments": {"destination": "Tokyo", "days": 7, "daily_budget": 100, "exploration_type": "nature"}}, "error": null}
+{"id": "simple_python_35", "ok": true, "prediction": {"name": "vegan_restaurant.find_nearby", "arguments": {"location": "New York, NY", "operating_hours": 23}}, "error": null}
+{"id": "simple_python_36", "ok": true, "prediction": {"name": "get_shortest_driving_distance", "arguments": {"origin": "New York City", "destination": "Washington D.C."}}, "error": null}
+{"id": "simple_python_37", "ok": true, "prediction": {"name": "route.estimate_time", "arguments": {"start_location": "San Francisco", "end_location": "Los Angeles", "stops": ["Santa Barbara", "Monterey"]}}, "error": null}
+{"id": "simple_python_38", "ok": true, "prediction": {"name": "calculate_electrostatic_potential", "arguments": {"charge1": 1e-09, "charge2": 2e-09, "distance": 0.05}}, "error": null}
+{"id": "simple_python_39", "ok": true, "prediction": {"name": "calculate_electric_field", "arguments": {"charge": 2, "distance": 3}}, "error": null}
+{"id": "simple_python_40", "ok": true, "prediction": {"name": "calculate_magnetic_field", "arguments": {"current": 5, "radius": 4}}, "error": null}
+{"id": "simple_python_41", "ok": true, "prediction": {"name": "electromagnetic_force", "arguments": {"charge1": 5, "charge2": 7, "distance": 3}}, "error": null}
+{"id": "simple_python_42", "ok": true, "prediction": {"name": "calculate_resonant_frequency", "arguments": {"inductance": 0.05, "capacitance": 0.0001}}, "error": null}
+{"id": "simple_python_43", "ok": true, "prediction": {"name": "calculate_magnetic_field_strength", "arguments": {"current": 20, "distance": 10}}, "error": null}
+{"id": "simple_python_44", "ok": true, "prediction": {"name": "calculate_electric_field_strength", "arguments": {"charge": 0.01, "distance": 4}}, "error": null}
+{"id": "simple_python_45", "ok": true, "prediction": {"name": "thermo.calculate_energy", "arguments": {"mass": 100, "phase_transition": "vaporization", "substance": "water"}}, "error": null}
+{"id": "simple_python_46", "ok": true, "prediction": {"name": "calculate_final_temperature", "arguments": {"mass1": 20, "temperature1": 30, "mass2": 15, "temperature2": 60}}, "error": null}
+{"id": "simple_python_47", "ok": true, "prediction": {"name": "get_boiling_melting_points", "arguments": {"substance": "water", "sea_level": 5000}}, "error": null}
+{"id": "simple_python_48", "ok": true, "prediction": {"name": "calculate_density", "arguments": {"mass": 45, "volume": 15}}, "error": null}
+{"id": "simple_python_49", "ok": true, "prediction": {"name": "calc_absolute_pressure", "arguments": {"atm_pressure": 1, "gauge_pressure": 2}}, "error": null}
+{"id": "simple_python_50", "ok": true, "prediction": {"name": "entropy_change.calculate", "arguments": {"substance": "ice", "mass": 1, "initial_temperature": 0, "final_temperature": 100, "pressure": 1}}, "error": null}
+{"id": "simple_python_51", "ok": false, "prediction": {"name": "calculate_entropy_change", "arguments": {"initial_temp": 300, "final_temp": 400, "heat_capacity": 5, "isothermal": false}}, "error": null}
+{"id": "simple_python_52", "ok": true, "prediction": {"name": "calc_heat_capacity", "arguments": {"temp": 298, "volume": 10, "gas": "air"}}, "error": null}
+{"id": "simple_python_53", "ok": true, "prediction": {"name": "fetch_DNA_sequence", "arguments": {"DNA_id": "DNA123"}}, "error": null}
+{"id": "simple_python_54", "ok": true, "prediction": {"name": "get_protein_sequence", "arguments": {"gene": "BRCA1", "species": "Homo sapiens"}}, "error": null}
+{"id": "simple_python_55", "ok": false, "prediction": {"name": "biology.get_cell_info", "arguments": {"cell_type": "human cell", "detailed": true}}, "error": null}
+{"id": "simple_python_56", "ok": true, "prediction": {"name": "cellbio.get_proteins", "arguments": {"cell_compartment": "plasma membrane"}}, "error": null}
+{"id": "simple_python_57", "ok": true, "prediction": {"name": "calculate_cell_density", "arguments": {"optical_density": 0.6, "dilution": 5}}, "error": null}
+{"id": "simple_python_58", "ok": false, "prediction": {"name": "cell_biology.function_lookup", "arguments": {"molecule": "ATP synthase", "organelle": "mitochondria", "specific_function": false}}, "error": null}
+{"id": "simple_python_59", "ok": true, "prediction": {"name": "calculate_molecular_weight", "arguments": {"compound": "C6H12O6", "to_unit": "grams/mole"}}, "error": null}
+{"id": "simple_python_60", "ok": true, "prediction": {"name": "mutation_type.find", "arguments": {"snp_id": "rs6034464"}}, "error": null}
+{"id": "simple_python_61", "ok": true, "prediction": {"name": "diabetes_prediction", "arguments": {"weight": 150, "height": 70, "activity_level": "lightly active"}}, "error": null}
+{"id": "simple_python_62", "ok": true, "prediction": {"name": "analyze_dna_sequence", "arguments": {"sequence": "AGTCGATCGAACGTACGTACG", "reference_sequence": "AGTCCATCGAACGTACGTACG", "mutation_type": "substitution"}}, "error": null}
+{"id": "simple_python_63", "ok": true, "prediction": {"name": "genetics.calculate_similarity", "arguments": {"species1": "human", "species2": "chimp", "format": "percentage"}}, "error": null}
+{"id": "simple_python_64", "ok": true, "prediction": {"name": "calculate_genotype_frequency", "arguments": {"allele_frequency": 0.3, "genotype": "AA"}}, "error": null}
+{"id": "simple_python_65", "ok": true, "prediction": {"name": "calculate_density", "arguments": {"country": "Brazil", "year": "2022", "population": 213000000, "land_area": 8500000}}, "error": null}
+{"id": "simple_python_66", "ok": true, "prediction": {"name": "ecology_data.precipitation_stats", "arguments": {"location": "Amazon rainforest", "time_frame": "six_months"}}, "error": null}
+{"id": "simple_python_67", "ok": true, "prediction": {"name": "identify_bird", "arguments": {"color": "green", "habitat": "forest", "size": "small"}}, "error": null}
+{"id": "simple_python_68", "ok": true, "prediction": {"name": "forest_growth_forecast", "arguments": {"location": "Yellowstone National Park", "years": 5, "include_human_impact": true}}, "error": null}
+{"id": "simple_python_69", "ok": true, "prediction": {"name": "ecology.get_turtle_population", "arguments": {"location": "Mississippi River", "year": 2020, "species": true}}, "error": null}
+{"id": "simple_python_70", "ok": true, "prediction": {"name": "calculate_vehicle_emission", "arguments": {"vehicle_type": "gas", "miles_driven": 1500}}, "error": null}
+{"id": "simple_python_71", "ok": true, "prediction": {"name": "generate_DNA_sequence", "arguments": {"length": 100, "preferences": ["G", "C"]}}, "error": null}
+{"id": "simple_python_72", "ok": true, "prediction": {"name": "calculate_fitness", "arguments": {"trait_values": [0.8, 0.7], "trait_contributions": [0.4, 0.6]}}, "error": null}
+{"id": "simple_python_73", "ok": true, "prediction": {"name": "population_projections", "arguments": {"country": "United States", "years": 20}}, "error": null}
+{"id": "simple_python_74", "ok": true, "prediction": {"name": "calculate_bacteria_evolution_rate", "arguments": {"start_population": 5000, "duplication_frequency": 1, "duration": 6}}, "error": null}
+{"id": "simple_python_75", "ok": true, "prediction": {"name": "elephant_population_estimate", "arguments": {"current_population": 35000, "growth_rate": 0.015, "years": 5}}, "error": null}
+{"id": "simple_python_76", "ok": true, "prediction": {"name": "prediction.evolution", "arguments": {"species": "Homo Sapiens", "years": 50, "model": "Darwin"}}, "error": null}
+{"id": "simple_python_77", "ok": true, "prediction": {"name": "restaurant.find_nearby", "arguments": {"location": "Los Angeles, CA", "dietary_preference": ["Vegan"]}}, "error": null}
+{"id": "simple_python_78", "ok": true, "prediction": {"name": "average_temperature", "arguments": {"location": "Austin", "days": 3, "temp_unit": "Celsius"}}, "error": null}
+{"id": "simple_python_79", "ok": true, "prediction": {"name": "create_histogram", "arguments": {"data": [85, 90, 88, 92, 86, 89, 91], "bins": 5}}, "error": null}
+{"id": "simple_python_80", "ok": true, "prediction": {"name": "find_restaurants", "arguments": {"location": "Manhattan, New York", "food_type": "Thai", "number": 5, "dietary_requirements": ["vegan"]}}, "error": null}
+{"id": "simple_python_81", "ok": true, "prediction": {"name": "map_routing.fastest_route", "arguments": {"start_location": "San Francisco", "end_location": "Los Angeles", "avoid_tolls": true}}, "error": null}
+{"id": "simple_python_82", "ok": false, "prediction": {"name": "calculate_average", "arguments": {"numbers": [12, 15, 18, 20, 21, 26, 30]}}, "error": null}
+{"id": "simple_python_83", "ok": true, "prediction": {"name": "calculate_distance", "arguments": {"coord1": [33.4484, -112.074], "coord2": [34.0522, -118.2437], "unit": "miles"}}, "error": null}
+{"id": "simple_python_84", "ok": true, "prediction": {"name": "calculate_bmi", "arguments": {"weight": 85, "height": 180}}, "error": null}
+{"id": "simple_python_85", "ok": true, "prediction": {"name": "geo_distance.calculate", "arguments": {"start_location": "Boston, MA", "end_location": "Washington, D.C.", "units": "miles"}}, "error": null}
+{"id": "simple_python_86", "ok": true, "prediction": {"name": "city_distance.find_shortest", "arguments": {"start_city": "New York", "end_city": "Los Angeles", "transportation": "train", "allow_transfer": true}}, "error": null}
+{"id": "simple_python_87", "ok": false, "prediction": {"name": "array_sort", "arguments": {"list": [5, 3, 4, 1, 2], "order": "ascending"}}, "error": null}
+{"id": "simple_python_88", "ok": true, "prediction": {"name": "calculate_BMI", "arguments": {"weight_kg": 70, "height_m": 1.75}}, "error": null}
+{"id": "simple_python_89", "ok": true, "prediction": {"name": "db_fetch_records", "arguments": {"database_name": "StudentDB", "table_name": "students", "conditions": {"department": "Science", "school": "Bluebird High School"}}}, "error": null}
+{"id": "simple_python_90", "ok": true, "prediction": {"name": "employee.fetch_data", "arguments": {"company_name": "ABC Ltd.", "employee_id": 345, "data_field": ["Personal Info", "Job History"]}}, "error": null}
+{"id": "simple_python_91", "ok": true, "prediction": {"name": "get_restaurant", "arguments": {"cuisine": "sushi", "location": "Boston", "condition": "opens on Sundays"}}, "error": null}
+{"id": "simple_python_92", "ok": true, "prediction": {"name": "imdb.find_movies_by_actor", "arguments": {"actor_name": "Leonardo DiCaprio", "year": 2010}}, "error": null}
+{"id": "simple_python_93", "ok": true, "prediction": {"name": "get_theater_movie_releases", "arguments": {"location": "LA", "timeframe": 7, "format": "IMAX"}}, "error": null}
+{"id": "simple_python_94", "ok": true, "prediction": {"name": "update_user_info", "arguments": {"user_id": 43523, "update_info": {"name": "John Doe", "email": "johndoe@email.com"}}}, "error": null}
+{"id": "simple_python_95", "ok": true, "prediction": {"name": "calc_area_triangle", "arguments": {"base": 5, "height": 3}}, "error": null}
+{"id": "simple_python_96", "ok": true, "prediction": {"name": "database.query", "arguments": {"table": "user", "conditions": [{"field": "age", "operation": ">", "value": "25"}, {"field": "job", "operation": "=", "value": "engineer"}]}}, "error": null}
+{"id": "simple_python_97", "ok": true, "prediction": {"name": "math.factorial", "arguments": {"number": 5}}, "error": null}
+{"id": "simple_python_98", "ok": true, "prediction": {"name": "calculate_clock_angle", "arguments": {"hours": 6, "minutes": 30}}, "error": null}
+{"id": "simple_python_99", "ok": true, "prediction": {"name": "plot_sine_wave", "arguments": {"start_range": 0.0, "end_range": 6.2832, "frequency": 5}}, "error": null}
+{"id": "simple_python_100", "ok": true, "prediction": {"name": "light_travel_time", "arguments": {"distance_in_light_years": 4}}, "error": null}
+{"id": "simple_python_101", "ok": true, "prediction": {"name": "calculate_speed", "arguments": {"distance": 450, "time": 20, "to_unit": "km/h"}}, "error": null}
+{"id": "simple_python_102", "ok": true, "prediction": {"name": "calculate_distance", "arguments": {"body1": "Earth", "body2": "Moon", "unit": "miles"}}, "error": null}
+{"id": "simple_python_103", "ok": false, "prediction": {"name": "mathematics.calculate_area_under_curve", "arguments": {"polynomial": [3, 2, -4], "limits": [-1, 2]}}, "error": null}
+{"id": "simple_python_104", "ok": true, "prediction": {"name": "geometry.area_triangle", "arguments": {"base": 6, "height": 10}}, "error": null}
+{"id": "simple_python_105", "ok": true, "prediction": {"name": "math.power", "arguments": {"base": 3, "exponent": 4}}, "error": null}
+{"id": "simple_python_106", "ok": true, "prediction": {"name": "train_random_forest_classifier", "arguments": {"dataset": "your_dataset_name", "max_depth": 5, "n_estimators": 100}}, "error": null}
+{"id": "simple_python_107", "ok": true, "prediction": {"name": "calculate_bmi", "arguments": {"weight": 70, "height": 175, "system": "metric"}}, "error": null}
+{"id": "simple_python_108", "ok": true, "prediction": {"name": "run_linear_regression", "arguments": {"predictors": ["Age", "Income", "Education"], "target": "Purchase_Amount", "standardize": true}}, "error": null}
+{"id": "simple_python_109", "ok": true, "prediction": {"name": "random_forest.train", "arguments": {"n_estimators": 100, "max_depth": 5, "data": "my_data"}}, "error": null}
+{"id": "simple_python_110", "ok": true, "prediction": {"name": "predict_house_price", "arguments": {"bedrooms": 3, "bathrooms": 2, "area": 1800, "location": "San Francisco"}}, "error": null}
+{"id": "simple_python_111", "ok": true, "prediction": {"name": "random.normalvariate", "arguments": {"mu": 0, "sigma": 1}}, "error": null}
+{"id": "simple_python_112", "ok": true, "prediction": {"name": "calculate_probability", "arguments": {"total_outcomes": 52, "favorable_outcomes": 4}}, "error": null}
+{"id": "simple_python_113", "ok": true, "prediction": {"name": "probability.dice_roll", "arguments": {"desired_number": 6, "number_of_rolls": 2, "die_sides": 6}}, "error": null}
+{"id": "simple_python_114", "ok": true, "prediction": {"name": "prob_dist.binomial", "arguments": {"trials": 10, "successes": 5, "p": 0.5}}, "error": null}
+{"id": "simple_python_115", "ok": true, "prediction": {"name": "calculate_binomial_probability", "arguments": {"number_of_trials": 8, "number_of_successes": 5, "probability_of_success": 0.5}}, "error": null}
+{"id": "simple_python_116", "ok": true, "prediction": {"name": "probabilities.calculate_single", "arguments": {"total_outcomes": 52, "event_outcomes": 4}}, "error": null}
+{"id": "simple_python_117", "ok": true, "prediction": {"name": "probability_of_event", "arguments": {"success_outcomes": 13, "total_outcomes": 52, "format_as_ratio": true}}, "error": null}
+{"id": "simple_python_118", "ok": true, "prediction": {"name": "stats.t_test", "arguments": {"array_1": [10, 15, 12, 14, 11], "array_2": [18, 16, 17, 20, 22], "alpha": 0.05}}, "error": null}
+{"id": "simple_python_119", "ok": true, "prediction": {"name": "hypothesis_testing.ttest_ind", "arguments": {"sample1": [22, 33, 42, 12, 34], "sample2": [23, 45, 44, 14, 38], "significance_level": 0.05}}, "error": null}
+{"id": "simple_python_120", "ok": true, "prediction": {"name": "run_two_sample_ttest", "arguments": {"group1": [3, 4, 5, 6, 4], "group2": [7, 8, 9, 8, 7], "equal_variance": true}}, "error": null}
+{"id": "simple_python_121", "ok": true, "prediction": {"name": "calc_binomial_prob", "arguments": {"num_trials": 100, "num_success": 60, "prob_success": 0.5}}, "error": null}
+{"id": "simple_python_122", "ok": true, "prediction": {"name": "chi_squared_test", "arguments": {"table": [[10, 20], [30, 40]]}}, "error": null}
+{"id": "simple_python_123", "ok": true, "prediction": {"name": "hypothesis_testing.two_sample_t_test", "arguments": {"group1": [12.4, 15.6, 11.2, 18.9], "group2": [10.5, 9.8, 15.2, 13.8], "alpha": 0.05}}, "error": null}
+{"id": "simple_python_124", "ok": true, "prediction": {"name": "t_test", "arguments": {"dataset_A": [12, 24, 36], "dataset_B": [15, 30, 45]}}, "error": null}
+{"id": "simple_python_125", "ok": true, "prediction": {"name": "predict_house_price", "arguments": {"area": 2500, "rooms": 5, "year": 1990, "location": "San Francisco"}}, "error": null}
+{"id": "simple_python_126", "ok": true, "prediction": {"name": "linear_regression.get_r_squared", "arguments": {"dataset_path": "C:/data/cars.csv", "independent_variables": ["engine_size", "fuel_economy"], "dependent_variable": "car_price"}}, "error": null}
+{"id": "simple_python_127", "ok": true, "prediction": {"name": "calculate_NPV", "arguments": {"cash_flows": [200, 300, 400, 500], "discount_rate": 0.1, "initial_investment": 2000}}, "error": null}
+{"id": "simple_python_128", "ok": true, "prediction": {"name": "finance.calculate_quarterly_dividend_per_share", "arguments": {"total_payout": 50000000, "outstanding_shares": 100000000}}, "error": null}
+{"id": "simple_python_129", "ok": true, "prediction": {"name": "calculate_discounted_cash_flow", "arguments": {"coupon_payment": 100, "period": 5, "discount_rate": 0.04}}, "error": null}
+{"id": "simple_python_130", "ok": true, "prediction": {"name": "finance_calculator.npv", "arguments": {"cash_flows": [-50000, 10000, 15000, 20000, 25000, 30000], "discount_rate": 0.08}}, "error": null}
+{"id": "simple_python_131", "ok": true, "prediction": {"name": "calculate_compound_interest", "arguments": {"principal": 10000, "rate": 0.05, "time": 10, "n": 4}}, "error": null}
+{"id": "simple_python_132", "ok": true, "prediction": {"name": "calculate_return_on_equity", "arguments": {"net_income": 2000000, "shareholder_equity": 10000000, "dividends_paid": 200000}}, "error": null}
+{"id": "simple_python_133", "ok": true, "prediction": {"name": "finance.predict_future_value", "arguments": {"present_value": 5000, "annual_interest_rate": 0.05, "compounding_periods_per_year": 12, "time_years": 3}}, "error": null}
+{"id": "simple_python_134", "ok": true, "prediction": {"name": "investment.predictProfit", "arguments": {"investment_amount": 5000, "annual_return": 0.07, "years": 5}}, "error": null}
+{"id": "simple_python_135", "ok": true, "prediction": {"name": "calculate_return_on_investment", "arguments": {"purchase_price": 20, "sale_price": 25, "dividend": 2}}, "error": null}
+{"id": "simple_python_136", "ok": true, "prediction": {"name": "compound_interest", "arguments": {"principal": 10000, "annual_rate": 5.0, "compounding_freq": "monthly", "time_in_years": 5}}, "error": null}
+{"id": "simple_python_137", "ok": true, "prediction": {"name": "calculate_stock_return", "arguments": {"investment_amount": 5000, "annual_growth_rate": 0.06, "holding_period": 5}}, "error": null}
+{"id": "simple_python_138", "ok": true, "prediction": {"name": "portfolio_future_value", "arguments": {"stock": "X", "invested_amount": 5000, "expected_annual_return": 0.05, "years": 7}}, "error": null}
+{"id": "simple_python_139", "ok": true, "prediction": {"name": "estimate_mutual_fund_return", "arguments": {"yearly_yield": 5, "investment_amount": 2000, "years": 3}}, "error": null}
+{"id": "simple_python_140", "ok": true, "prediction": {"name": "calculate_cagr", "arguments": {"initial_value": 2000, "final_value": 3000, "period_in_years": 4}}, "error": null}
+{"id": "simple_python_141", "ok": true, "prediction": {"name": "get_metal_price", "arguments": {"metal": "Gold", "measure": "ounce"}}, "error": null}
+{"id": "simple_python_142", "ok": true, "prediction": {"name": "get_stock_price", "arguments": {"company_name": "Amazon", "date": "2022-03-11", "exchange": "NASDAQ"}}, "error": null}
+{"id": "simple_python_143", "ok": true, "prediction": {"name": "get_stock_price", "arguments": {"company": "AAPL", "days": 5, "exchange": "NASDAQ"}}, "error": null}
+{"id": "simple_python_144", "ok": true, "prediction": {"name": "market_performance.get_data", "arguments": {"indexes": ["S&P 500", "Dow Jones"], "days": 5}}, "error": null}
+{"id": "simple_python_145", "ok": true, "prediction": {"name": "calculate_compounded_interest", "arguments": {"principal": 5000, "interest_rate": 0.05, "period": 10}}, "error": null}
+{"id": "simple_python_146", "ok": true, "prediction": {"name": "stock_price", "arguments": {"company": "Amazon", "days": 3}}, "error": null}
+{"id": "simple_python_147", "ok": true, "prediction": {"name": "get_stock_prices", "arguments": {"companies": ["Microsoft", "Google"], "duration": "2 weeks"}}, "error": null}
+{"id": "simple_python_148", "ok": true, "prediction": {"name": "finance.calculate_future_value", "arguments": {"initial_investment": 20000, "rate_of_return": 0.08, "years": 5}}, "error": null}
+{"id": "simple_python_149", "ok": true, "prediction": {"name": "get_stock_price", "arguments": {"company_names": ["Apple", "Microsoft"]}}, "error": null}
+{"id": "simple_python_150", "ok": false, "prediction": {"name": "calculate_roi", "arguments": {"deposit": 1000, "annual_interest_rate": 3.0, "years": 1}}, "error": null}
+{"id": "simple_python_151", "ok": true, "prediction": {"name": "highest_grossing_banks", "arguments": {"country": "United States", "year": 2020, "top_n": 1}}, "error": null}
+{"id": "simple_python_152", "ok": true, "prediction": {"name": "calculate_mutual_fund_balance", "arguments": {"investment_amount": 50000, "annual_yield": 0.05, "years": 3}}, "error": null}
+{"id": "simple_python_153", "ok": true, "prediction": {"name": "calculate_compounded_interest", "arguments": {"principal": 5000, "rate": 0.03, "time": 5, "n": 4}}, "error": null}
+{"id": "simple_python_154", "ok": true, "prediction": {"name": "calculate_future_value", "arguments": {"present_value": 5000, "annual_interest_rate": 0.05, "years": 10}}, "error": null}
+{"id": "simple_python_155", "ok": true, "prediction": {"name": "calculate_future_value", "arguments": {"initial_investment": 1000, "interest_rate": 0.05, "duration": 2}}, "error": null}
+{"id": "simple_python_156", "ok": true, "prediction": {"name": "crime_record.get_record", "arguments": {"case_number": "CA123456", "county": "San Diego County", "details": true}}, "error": null}
+{"id": "simple_python_157", "ok": true, "prediction": {"name": "criminal_history.check_felonies", "arguments": {"full_name": "John Doe", "birth_date": "01-01-1980", "state": "California"}}, "error": null}
+{"id": "simple_python_158", "ok": true, "prediction": {"name": "get_criminal_records", "arguments": {"name": "Mr. X", "location": "New York, NY", "from_year": 2012, "to_year": 2015}}, "error": null}
+{"id": "simple_python_159", "ok": true, "prediction": {"name": "get_act_details", "arguments": {"act_name": "Criminal Law Amendment Act", "amendment_year": 2013}}, "error": null}
+{"id": "simple_python_160", "ok": true, "prediction": {"name": "get_case_info", "arguments": {"docket": "2022/AL2562", "court": "California", "info_type": "victim"}}, "error": null}
+{"id": "simple_python_161", "ok": true, "prediction": {"name": "crime_statute_lookup", "arguments": {"jurisdiction": "California", "crime": "theft", "detail_level": "detailed"}}, "error": null}
+{"id": "simple_python_162", "ok": true, "prediction": {"name": "generate_law_contract", "arguments": {"parties": ["John", "Alice"], "contract_type": "rental agreement", "location": "California"}}, "error": null}
+{"id": "simple_python_163", "ok": true, "prediction": {"name": "property_records.get", "arguments": {"address": "123 main street", "parcel_number": "1234567890", "county": "Santa Clara", "include_owner": true}}, "error": null}
+{"id": "simple_python_164", "ok": true, "prediction": {"name": "get_crime_rate", "arguments": {"city": "San Francisco", "state": "California", "type": "violent", "year": 2020}}, "error": null}
+{"id": "simple_python_165", "ok": true, "prediction": {"name": "civil_cases.retrieve", "arguments": {"year": 2020, "crime_type": "theft", "location": "Los Angeles"}}, "error": null}
+{"id": "simple_python_166", "ok": true, "prediction": {"name": "lawyer.find_nearby", "arguments": {"city": "Chicago, IL", "specialty": ["Divorce"], "fee": 400}}, "error": null}
+{"id": "simple_python_167", "ok": true, "prediction": {"name": "law.civil.get_case_details", "arguments": {"case_title": "Roe v. Wade", "include_dissent": true}}, "error": null}
+{"id": "simple_python_168", "ok": true, "prediction": {"name": "lawsuit_search", "arguments": {"company": "Google", "start_date": "01-01-2021", "location": "California", "status": "ongoing"}}, "error": null}
+{"id": "simple_python_169", "ok": true, "prediction": {"name": "court_case.search", "arguments": {"docket_number": "123456", "location": "Texas", "full_text": false}}, "error": null}
+{"id": "simple_python_170", "ok": true, "prediction": {"name": "law_case_search.find_historical", "arguments": {"subject": "fraud", "from_year": 2010, "to_year": 2015}}, "error": null}
+{"id": "simple_python_171", "ok": true, "prediction": {"name": "fetch_law_case_details", "arguments": {"case_number": 43403, "court": "New York", "year": 2018}}, "error": null}
+{"id": "simple_python_172", "ok": false, "prediction": {"name": null, "arguments": {}}, "error": null}
+{"id": "simple_python_173", "ok": true, "prediction": {"name": "law_case_search", "arguments": {"topic": "land disputes", "year_range": [2015, 2021], "location": "New York", "judicial_system": "state"}}, "error": null}
+{"id": "simple_python_174", "ok": true, "prediction": {"name": "get_top_cases", "arguments": {"field_of_law": "constitutional law", "top_number": 10, "country": "China"}}, "error": null}
+{"id": "simple_python_175", "ok": true, "prediction": {"name": "lawyer.get_experience", "arguments": {"name": "John Doe", "law_type": "Bankruptcy"}}, "error": null}
+{"id": "simple_python_176", "ok": true, "prediction": {"name": "lawsuit_details.find", "arguments": {"company_name": "Apple Inc.", "year": 2010, "case_type": "Patent"}}, "error": null}
+{"id": "simple_python_177", "ok": true, "prediction": {"name": "get_lawsuit_cases", "arguments": {"company_name": "Facebook", "year": 2018}}, "error": null}
+{"id": "simple_python_178", "ok": true, "prediction": {"name": "get_lawsuit_details", "arguments": {"case_number": "LAX2019080202", "court_location": "Los Angeles"}}, "error": null}
+{"id": "simple_python_179", "ok": true, "prediction": {"name": "find_latest_court_case", "arguments": {"company1": "Apple", "company2": "Samsung", "country": "USA"}}, "error": null}
+{"id": "simple_python_180", "ok": true, "prediction": {"name": "lawsuits_search", "arguments": {"company_name": "Google", "location": "California", "year": 2020}}, "error": null}
+{"id": "simple_python_181", "ok": true, "prediction": {"name": "get_lawsuit_details", "arguments": {"case_number": "123456-ABC", "court_location": "Los Angeles", "with_verdict": true}}, "error": null}
+{"id": "simple_python_182", "ok": true, "prediction": {"name": "lawsuit_info", "arguments": {"case_number": "XYZ123"}}, "error": null}
+{"id": "simple_python_183", "ok": true, "prediction": {"name": "lawsuit_search", "arguments": {"entity": "Apple", "county": "Santa Clara County", "state": "California"}}, "error": null}
+{"id": "simple_python_184", "ok": true, "prediction": {"name": "lawsuit.check_case", "arguments": {"case_id": 1234, "closed_status": true}}, "error": null}
+{"id": "simple_python_185", "ok": true, "prediction": {"name": "detailed_weather_forecast", "arguments": {"location": "New York", "duration": 72, "include_precipitation": true}}, "error": null}
+{"id": "simple_python_186", "ok": true, "prediction": {"name": "current_weather_condition", "arguments": {"city": "Tokyo", "country": "Japan", "measurement": "c"}}, "error": null}
+{"id": "simple_python_187", "ok": true, "prediction": {"name": "get_current_weather", "arguments": {"location": "Seattle, Washington", "include_temperature": true, "include_humidity": true}}, "error": null}
+{"id": "simple_python_188", "ok": true, "prediction": {"name": "weather.humidity_forecast", "arguments": {"location": "Miami, Florida", "days": 7}}, "error": null}
+{"id": "simple_python_189", "ok": true, "prediction": {"name": "weather_forecast_detailed", "arguments": {"location": "New York, USA", "days": 3, "details": true}}, "error": null}
+{"id": "simple_python_190", "ok": true, "prediction": {"name": "park_information", "arguments": {"park_name": "Yellowstone National Park", "information": ["Elevation", "Area"]}}, "error": null}
+{"id": "simple_python_191", "ok": true, "prediction": {"name": "locate_tallest_mountains", "arguments": {"location": "Denver, Colorado", "radius": 50, "amount": 5}}, "error": null}
+{"id": "simple_python_192", "ok": true, "prediction": {"name": "calculate_slope_gradient", "arguments": {"point1": [40.7128, -74.006], "point2": [34.0522, -118.2437], "unit": "degree"}}, "error": null}
+{"id": "simple_python_193", "ok": true, "prediction": {"name": "local_nursery.find", "arguments": {"location": "Toronto", "plant_types": ["Annual"]}}, "error": null}
+{"id": "simple_python_194", "ok": true, "prediction": {"name": "get_plants_for_slope", "arguments": {"slope_type": "hill", "num_results": 3}}, "error": null}
+{"id": "simple_python_195", "ok": true, "prediction": {"name": "calculate_carbon_footprint", "arguments": {"daily_miles": 20, "meat_meals_per_week": 3, "annual_trash_weight": 500}}, "error": null}
+{"id": "simple_python_196", "ok": true, "prediction": {"name": "air_quality", "arguments": {"location": "London", "date": "08-16-2022"}}, "error": null}
+{"id": "simple_python_197", "ok": true, "prediction": {"name": "get_air_quality_index", "arguments": {"location": "San Diego", "time": "12pm"}}, "error": null}
+{"id": "simple_python_198", "ok": true, "prediction": {"name": "calculate_daily_water_intake", "arguments": {"weight": 70}}, "error": null}
+{"id": "simple_python_199", "ok": true, "prediction": {"name": "environmental_data.air_quality_index", "arguments": {"location": "San Jose", "days": 3}}, "error": null}
+{"id": "simple_python_200", "ok": true, "prediction": {"name": "calculate_emissions", "arguments": {"distance": 12000, "fuel_type": "gas", "fuel_efficiency": 25}}, "error": null}
+{"id": "simple_python_201", "ok": true, "prediction": {"name": "estimate_population", "arguments": {"species": "pandas", "country": "China"}}, "error": null}
+{"id": "simple_python_202", "ok": true, "prediction": {"name": "calculate_emission_savings", "arguments": {"energy_type": "renewable", "usage_duration": 3, "region": "California"}}, "error": null}
+{"id": "simple_python_203", "ok": true, "prediction": {"name": "get_air_quality", "arguments": {"location": "Chicago", "detail": true}}, "error": null}
+{"id": "simple_python_204", "ok": true, "prediction": {"name": "restaurant.find_nearby", "arguments": {"location": "Seattle, WA", "cuisine": "Chinese", "max_distance": 10}}, "error": null}
+{"id": "simple_python_205", "ok": true, "prediction": {"name": "get_traffic_info", "arguments": {"start_location": "Boston", "end_location": "New York", "mode": "driving"}}, "error": null}
+{"id": "simple_python_206", "ok": true, "prediction": {"name": "parks.find_nearby", "arguments": {"location": "London, UK", "amenities": ["Tennis Court"]}}, "error": null}
+{"id": "simple_python_207", "ok": true, "prediction": {"name": "calculate_shortest_distance", "arguments": {"start_location": "New York, USA", "end_location": "Miami, USA", "route_preference": "Shortest"}}, "error": null}
+{"id": "simple_python_208", "ok": true, "prediction": {"name": "map_service.get_directions", "arguments": {"start": "New York", "end": "Los Angeles", "avoid": ["highways", "tolls"]}}, "error": null}
+{"id": "simple_python_209", "ok": true, "prediction": {"name": "public_library.find_nearby", "arguments": {"location": "Boston, MA", "facilities": ["Fiction", "Wi-Fi"]}}, "error": null}
+{"id": "simple_python_210", "ok": true, "prediction": {"name": "get_news", "arguments": {"topic": "Bitcoin", "quantity": 5, "region": "US"}}, "error": null}
+{"id": "simple_python_211", "ok": true, "prediction": {"name": "send_email", "arguments": {"to": "john.doe@example.com", "subject": "Meeting", "body": "Let's meet at 10 AM tomorrow"}}, "error": null}
+{"id": "simple_python_212", "ok": true, "prediction": {"name": "get_stock_info", "arguments": {"company_name": "Apple Inc.", "detail_level": "detailed"}}, "error": null}
+{"id": "simple_python_213", "ok": true, "prediction": {"name": "flight.book", "arguments": {"departure_location": "San Francisco", "destination_location": "London", "date": "2022-04-27", "time": "afternoon", "direct_flight": true}}, "error": null}
+{"id": "simple_python_214", "ok": true, "prediction": {"name": "event_finder.find_upcoming", "arguments": {"location": "New York, NY", "genre": "rock", "days_ahead": 30}}, "error": null}
+{"id": "simple_python_215", "ok": true, "prediction": {"name": "movie_details.brief", "arguments": {"title": "Interstellar"}}, "error": null}
+{"id": "simple_python_216", "ok": true, "prediction": {"name": "sentiment_analysis", "arguments": {"text": "I love the food here! It's always fresh and delicious.", "language": "English"}}, "error": null}
+{"id": "simple_python_217", "ok": true, "prediction": {"name": "fMRI.analyze", "arguments": {"data_source": "~/data/myfMRI.nii", "sequence_type": "multi-band", "smooth": 6, "voxel_size": 2}}, "error": null}
+{"id": "simple_python_218", "ok": true, "prediction": {"name": "patient.get_mri_report", "arguments": {"patient_id": "546382", "mri_type": "brain", "status": "concluded"}}, "error": null}
+{"id": "simple_python_219", "ok": true, "prediction": {"name": "get_neuron_coordinates", "arguments": {"neuron_type": "GABA", "brain_region": "All"}}, "error": null}
+{"id": "simple_python_220", "ok": true, "prediction": {"name": "calculate_neuronal_activity", "arguments": {"input_synaptic_rate": 200, "weight": 0.5, "decay_rate": 0.1}}, "error": null}
+{"id": "simple_python_221", "ok": true, "prediction": {"name": "population_growth_estimate", "arguments": {"location": "London", "years": 5}}, "error": null}
+{"id": "simple_python_222", "ok": true, "prediction": {"name": "calculate_bmi", "arguments": {"weight": 70, "height": 180}}, "error": null}
+{"id": "simple_python_223", "ok": true, "prediction": {"name": "group_dynamics.pattern", "arguments": {"total": 50, "extroverts": 15, "introverts": 35}}, "error": null}
+{"id": "simple_python_224", "ok": true, "prediction": {"name": "social_media_analytics.most_followed", "arguments": {"topic": "psychology", "sub_topics": ["behaviour", "group dynamics"]}}, "error": null}
+{"id": "simple_python_225", "ok": true, "prediction": {"name": "psych_research.get_preference", "arguments": {"category": "reading", "option_one": "digital reading", "option_two": "physical books"}}, "error": null}
+{"id": "simple_python_226", "ok": true, "prediction": {"name": "get_zodiac_compatibility", "arguments": {"sign1": "Aries", "sign2": "Gemini", "scale": "percentage"}}, "error": null}
+{"id": "simple_python_227", "ok": true, "prediction": {"name": "get_personality_traits", "arguments": {"type": "ENFJ", "traits": ["strengths", "weaknesses"]}}, "error": null}
+{"id": "simple_python_228", "ok": true, "prediction": {"name": "get_personality_traits", "arguments": {"hobby": "jogging", "trait_count": 3}}, "error": null}
+{"id": "simple_python_229", "ok": true, "prediction": {"name": "get_bigfive_scores", "arguments": {"characteristics": ["efficient", "organized", "easy going", "compassionate"]}}, "error": null}
+{"id": "simple_python_230", "ok": true, "prediction": {"name": "historic_leader_search", "arguments": {"location": "France", "date": 1510, "title": "King"}}, "error": null}
+{"id": "simple_python_231", "ok": true, "prediction": {"name": "history.get_key_events", "arguments": {"country": "Germany", "start_year": 1871, "end_year": 1945, "event_type": ["War"]}}, "error": null}
+{"id": "simple_python_232", "ok": true, "prediction": {"name": "monarch.getMonarchOfYear", "arguments": {"location": "England", "year": 1800, "fullName": true}}, "error": null}
+{"id": "simple_python_233", "ok": true, "prediction": {"name": "european_history.get_event_date", "arguments": {"event_name": "Treaty of Tordesillas", "format": "YYYY"}}, "error": null}
+{"id": "simple_python_234", "ok": true, "prediction": {"name": "history_eu.fetch_events", "arguments": {"century": 19, "region": "Western", "category": "Wars"}}, "error": null}
+{"id": "simple_python_235", "ok": true, "prediction": {"name": "get_event_date", "arguments": {"event": "signing of the Treaty of Lisbon", "location": "Lisbon"}}, "error": null}
+{"id": "simple_python_236", "ok": true, "prediction": {"name": "us_history.get_event_info", "arguments": {"event_name": "American Civil War", "specific_info": "Start Date"}}, "error": null}
+{"id": "simple_python_237", "ok": true, "prediction": {"name": "get_historical_GDP", "arguments": {"country": "United States", "start_year": 1960, "end_year": 2000}}, "error": null}
+{"id": "simple_python_238", "ok": true, "prediction": {"name": "us_history.get_president", "arguments": {"event": "American Civil War", "year": 1863}}, "error": null}
+{"id": "simple_python_239", "ok": true, "prediction": {"name": "US_president.in_year", "arguments": {"year": 1861, "full_name": true}}, "error": null}
+{"id": "simple_python_240", "ok": true, "prediction": {"name": "history_api.get_president_by_year", "arguments": {"year": 1940}}, "error": null}
+{"id": "simple_python_241", "ok": true, "prediction": {"name": "US_President_During_Event", "arguments": {"event": "Civil War"}}, "error": null}
+{"id": "simple_python_242", "ok": true, "prediction": {"name": "get_scientist_for_discovery", "arguments": {"discovery": "theory of evolution"}}, "error": null}
+{"id": "simple_python_243", "ok": true, "prediction": {"name": "get_discoverer", "arguments": {"discovery": "neutron", "detail": true}}, "error": null}
+{"id": "simple_python_244", "ok": true, "prediction": {"name": "publication_year.find", "arguments": {"author": "Isaac Newton", "work_title": "law of universal gravitation"}}, "error": null}
+{"id": "simple_python_245", "ok": true, "prediction": {"name": "discoverer.get", "arguments": {"element_name": "radium"}}, "error": null}
+{"id": "simple_python_246", "ok": true, "prediction": {"name": "science_history.get_discovery_details", "arguments": {"discovery": "Gravity"}}, "error": null}
+{"id": "simple_python_247", "ok": true, "prediction": {"name": "historical_contrib.get_contrib", "arguments": {"scientist": "Albert Einstein", "date": "1915-03-17"}}, "error": null}
+{"id": "simple_python_248", "ok": false, "prediction": {"name": null, "arguments": {}}, "error": null}
+{"id": "simple_python_249", "ok": true, "prediction": {"name": "religion.history_info", "arguments": {"religion": "Christianity", "till_century": 14}}, "error": null}
+{"id": "simple_python_250", "ok": true, "prediction": {"name": "get_time_difference", "arguments": {"place1": "San Francisco", "place2": "Sydney"}}, "error": null}
+{"id": "simple_python_251", "ok": true, "prediction": {"name": "get_earliest_reference", "arguments": {"name": "Jesus Christ", "source": "historical records"}}, "error": null}
+{"id": "simple_python_252", "ok": true, "prediction": {"name": "get_religion_history", "arguments": {"religion": "Christianity", "century": 16, "sort_by": "importance", "count": 10}}, "error": null}
+{"id": "simple_python_253", "ok": true, "prediction": {"name": "retrieve_religion_info", "arguments": {"religion_name": "Buddhism", "detail_level": "full"}}, "error": null}
+{"id": "simple_python_254", "ok": true, "prediction": {"name": "get_religion_history", "arguments": {"religion": "Christianity", "start_year": 300, "end_year": 400}}, "error": null}
+{"id": "simple_python_255", "ok": true, "prediction": {"name": "religious_history.get_papal_biography", "arguments": {"papal_name": "Innocent III", "include_contributions": true}}, "error": null}
+{"id": "simple_python_256", "ok": true, "prediction": {"name": "generate_circle_image", "arguments": {"radius": 50, "color": "Red"}}, "error": null}
+{"id": "simple_python_257", "ok": true, "prediction": {"name": "identify_color_rgb", "arguments": {"color_name": "Sea Green", "standard": "basic"}}, "error": null}
+{"id": "simple_python_258", "ok": true, "prediction": {"name": "mix_paint_color", "arguments": {"color1": "yellow", "color2": "blue", "lightness": 60}}, "error": null}
+{"id": "simple_python_259", "ok": true, "prediction": {"name": "calculate_paint_needed", "arguments": {"coverage_rate": 400, "length": 30, "height": 12}}, "error": null}
+{"id": "simple_python_260", "ok": true, "prediction": {"name": "paint_requirement.calculate", "arguments": {"area": {"width": 20, "height": 12}, "paint_coverage": 350, "exclusion": {"type": "window", "area": 15}}}, "error": null}
+{"id": "simple_python_261", "ok": true, "prediction": {"name": "draw_rectangle", "arguments": {"width": 20, "height": 10, "color": "red"}}, "error": null}
+{"id": "simple_python_262", "ok": true, "prediction": {"name": "modify_painting", "arguments": {"size": "12x18", "medium": "oil", "dominant_color": "red"}}, "error": null}
+{"id": "simple_python_263", "ok": true, "prediction": {"name": "get_sculpture_info", "arguments": {"artist_name": "James Plensa", "detail": true}}, "error": null}
+{"id": "simple_python_264", "ok": true, "prediction": {"name": "sculpture.get_details", "arguments": {"artist": "Michelangelo", "title": "David", "detail": "size"}}, "error": null}
+{"id": "simple_python_265", "ok": true, "prediction": {"name": "sculpture_search", "arguments": {"location": "Chicago", "time_frame": "19th century"}}, "error": null}
+{"id": "simple_python_266", "ok": true, "prediction": {"name": "get_sculpture_value", "arguments": {"sculpture": "The Thinker", "artist": "Rodin"}}, "error": null}
+{"id": "simple_python_267", "ok": true, "prediction": {"name": "find_exhibition", "arguments": {"location": "New York City, NY", "art_form": "sculpture", "user_ratings": "high"}}, "error": null}
+{"id": "simple_python_268", "ok": true, "prediction": {"name": "sculpture_locator.find_by_artist", "arguments": {"artist": "Michelangelo", "material": "Marble", "location": "Rome, Italy"}}, "error": null}
+{"id": "simple_python_269", "ok": false, "prediction": {"name": "calculate_compound_interest", "arguments": {"principle": 10000, "interest_rate": 5.0, "time": 10, "compounds_per_year": 1}}, "error": null}
+{"id": "simple_python_270", "ok": true, "prediction": {"name": "building.get_dimensions", "arguments": {"building_name": "Empire State building", "unit": "feet"}}, "error": null}
+{"id": "simple_python_271", "ok": true, "prediction": {"name": "analyze_structure", "arguments": {"building_id": "B1004", "floors": [2, 3, 4], "mode": "dynamic"}}, "error": null}
+{"id": "simple_python_272", "ok": true, "prediction": {"name": "calculate_circle_dimensions", "arguments": {"radius": 5}}, "error": null}
+{"id": "simple_python_273", "ok": true, "prediction": {"name": "museum.get_hours", "arguments": {"name": "Louvre Museum", "location": "Paris"}}, "error": null}
+{"id": "simple_python_274", "ok": true, "prediction": {"name": "museum_info", "arguments": {"museum_name": "Metropolitan Museum of Art", "info_type": "opening_hours"}}, "error": null}
+{"id": "simple_python_275", "ok": true, "prediction": {"name": "metropolitan_museum.get_top_artworks", "arguments": {"number": 5, "sort_by": "popularity"}}, "error": null}
+{"id": "simple_python_276", "ok": true, "prediction": {"name": "museum_working_hours.get", "arguments": {"museum": "Louvre Museum", "location": "Paris"}}, "error": null}
+{"id": "simple_python_277", "ok": true, "prediction": {"calls": [{"name": "museum_info", "arguments": {"museum": "The British Museum", "date": "2023-06-20", "information": ["opening_hours", "ticket_price"]}}]}, "error": null}
+{"id": "simple_python_278", "ok": true, "prediction": {"name": "get_instrument_details", "arguments": {"instrument": "piano", "manufacturer": "Yamaha", "features": ["price", "rating"]}}, "error": null}
+{"id": "simple_python_279", "ok": true, "prediction": {"name": "instrument_price.get", "arguments": {"brand": "Fender", "model": "American Professional II Stratocaster", "finish": "Rosewood"}}, "error": null}
+{"id": "simple_python_280", "ok": true, "prediction": {"name": "find_instrument", "arguments": {"budget": 1000, "type": "acoustic"}}, "error": null}
+{"id": "simple_python_281", "ok": true, "prediction": {"name": "get_instrument_info", "arguments": {"name": "Violin", "maker": "Stradivarius", "year": 1721}}, "error": null}
+{"id": "simple_python_282", "ok": true, "prediction": {"name": "find_flute", "arguments": {"brand": "Yamaha", "specs": ["open hole", "C foot", "silver headjoint"]}}, "error": null}
+{"id": "simple_python_283", "ok": true, "prediction": {"name": "guitar_price.find", "arguments": {"model": "Gibson Les Paul", "condition": "Excellent", "location": "Chicago"}}, "error": null}
+{"id": "simple_python_284", "ok": true, "prediction": {"name": "concert_info.get", "arguments": {"location": "New York", "date": "next month", "genre": "Pop"}}, "error": null}
+{"id": "simple_python_285", "ok": true, "prediction": {"name": "find_concert", "arguments": {"location": "Chicago, Illinois", "price": 100, "genre": "Rock"}}, "error": null}
+{"id": "simple_python_286", "ok": true, "prediction": {"name": "concert.get_details", "arguments": {"artist": "Beyonce", "location": "San Diego", "date": "04-2022"}}, "error": null}
+{"id": "simple_python_287", "ok": true, "prediction": {"name": "concert.search", "arguments": {"genre": "classical", "location": "Los Angeles", "date": "this weekend", "price_range": "cheap"}}, "error": null}
+{"id": "simple_python_288", "ok": true, "prediction": {"name": "concert_booking.book_ticket", "arguments": {"artist": "Eminem", "city": "New York City", "num_tickets": 2}}, "error": null}
+{"id": "simple_python_289", "ok": true, "prediction": {"name": "concert.find_nearby", "arguments": {"location": "Seattle, WA", "genre": "jazz"}}, "error": null}
+{"id": "simple_python_290", "ok": true, "prediction": {"name": "concert.find_details", "arguments": {"artist": "The Weeknd", "month": "December"}}, "error": null}
+{"id": "simple_python_291", "ok": true, "prediction": {"name": "music_generator.generate_melody", "arguments": {"key": "C", "start_note": "C4", "length": 16, "tempo": 120}}, "error": null}
+{"id": "simple_python_292", "ok": true, "prediction": {"name": "compose_melody", "arguments": {"progression": ["C", "F", "G"], "measures": 4, "instrument": "Piano"}}, "error": null}
+{"id": "simple_python_293", "ok": true, "prediction": {"name": "music_composer.create_mix", "arguments": {"scale": "C Major", "note_duration": "quarter", "track_length": 180}}, "error": null}
+{"id": "simple_python_294", "ok": true, "prediction": {"name": "music_generation.create_chord_progression", "arguments": {"key": "C", "chords": 4, "progression_type": "major"}}, "error": null}
+{"id": "simple_python_295", "ok": true, "prediction": {"name": "get_song_lyrics", "arguments": {"song_title": "Bohemian Rhapsody", "artist_name": "Queen"}}, "error": null}
+{"id": "simple_python_296", "ok": true, "prediction": {"name": "music_generator.generate_scale_progression", "arguments": {"key": "C", "tempo": 80, "duration": 4, "scale_type": "major"}}, "error": null}
+{"id": "simple_python_297", "ok": true, "prediction": {"name": "music.theory.chordProgression", "arguments": {"progression": ["I", "V", "vi", "IV"]}}, "error": null}
+{"id": "simple_python_298", "ok": true, "prediction": {"name": "music_theory.key_signature", "arguments": {"key": "C#", "scale_type": "major"}}, "error": null}
+{"id": "simple_python_299", "ok": true, "prediction": {"name": "musical_scale", "arguments": {"key": "C sharp", "scale_type": "major"}}, "error": null}
+{"id": "simple_python_300", "ok": true, "prediction": {"name": "music.calculate_note_duration", "arguments": {"first_note_frequency": 440, "second_note_frequency": 880}}, "error": null}
+{"id": "simple_python_301", "ok": true, "prediction": {"name": "get_third_chord", "arguments": {"key": "C", "type": "major"}}, "error": null}
+{"id": "simple_python_302", "ok": true, "prediction": {"name": "calculate_batting_average", "arguments": {"hits": 180, "at_bats": 600, "decimal_places": 3}}, "error": null}
+{"id": "simple_python_303", "ok": true, "prediction": {"name": "soccer_stat.get_player_stats", "arguments": {"player_name": "Cristiano Ronaldo", "season": "2019-2020"}}, "error": null}
+{"id": "simple_python_304", "ok": false, "prediction": {"name": "player_stats.getLastGame", "arguments": {"player_name": "LeBron James", "metrics": ["Points", "Rebounds"]}}, "error": null}
+{"id": "simple_python_305", "ok": true, "prediction": {"name": "sports_stats.get_performance", "arguments": {"player_name": "Messi", "tournament": "La Liga", "season": "2020-2021", "performance_indicator": ["Goals Scored", "Assists Made"]}}, "error": null}
+{"id": "simple_python_306", "ok": true, "prediction": {"name": "average_batting_score", "arguments": {"player_name": "Virat Kohli", "matches": 10}}, "error": null}
+{"id": "simple_python_307", "ok": true, "prediction": {"name": "game_result.get_winner", "arguments": {"teams": ["Lakers", "Clippers"], "date": "2021-01-28"}}, "error": null}
+{"id": "simple_python_308", "ok": true, "prediction": {"name": "sports.match_schedule", "arguments": {"team_name": "Manchester United", "num_matches": 5, "league": "English Premier League"}}, "error": null}
+{"id": "simple_python_309", "ok": true, "prediction": {"name": "nfl_data.player_record", "arguments": {"player_name": "Tom Brady", "season_year": 2020}}, "error": null}
+{"id": "simple_python_310", "ok": true, "prediction": {"name": "get_career_stats", "arguments": {"player_name": "LeBron James"}}, "error": null}
+{"id": "simple_python_311", "ok": true, "prediction": {"name": "sports_db.find_athlete", "arguments": {"name": "Lebron James", "sport": "Basketball"}}, "error": null}
+{"id": "simple_python_312", "ok": true, "prediction": {"name": "player_statistic", "arguments": {"player_name": "Ronaldo", "year": 2021}}, "error": null}
+{"id": "simple_python_313", "ok": true, "prediction": {"name": "celebrity_net_worth.get", "arguments": {"name": "Lionel Messi", "currency": "EUR"}}, "error": null}
+{"id": "simple_python_314", "ok": true, "prediction": {"name": "sports_celebrity.get_major_achievements", "arguments": {"celebrity_name": "Lionel Messi", "sports": "Football"}}, "error": null}
+{"id": "simple_python_315", "ok": true, "prediction": {"name": "get_defense_ranking", "arguments": {"season": 2021, "top": 1}}, "error": null}
+{"id": "simple_python_316", "ok": true, "prediction": {"name": "get_sport_ranking", "arguments": {"sport": "Tennis", "player_name": "Serena Williams", "gender": "female"}}, "error": null}
+{"id": "simple_python_317", "ok": true, "prediction": {"name": "get_team_rank", "arguments": {"team_name": "LA Lakers", "league": "NBA", "season": "2021", "type": "regular"}}, "error": null}
+{"id": "simple_python_318", "ok": true, "prediction": {"name": "get_team_ranking", "arguments": {"team_name": "Germany", "year": 2021, "gender": "men"}}, "error": null}
+{"id": "simple_python_319", "ok": true, "prediction": {"name": "sports_ranking", "arguments": {"team": "Manchester United", "league": "Premier League"}}, "error": null}
+{"id": "simple_python_320", "ok": true, "prediction": {"name": "sports_ranking.get_team_position", "arguments": {"team": "Golden State Warriors", "season": "2022-2023", "detailed": true}}, "error": null}
+{"id": "simple_python_321", "ok": true, "prediction": {"name": "sports_ranking", "arguments": {"team": "Barcelona", "league": "La Liga", "season": "2021"}}, "error": null}
+{"id": "simple_python_322", "ok": true, "prediction": {"name": "sports_ranking.get_current", "arguments": {"team": "Liverpool Football Club", "league": "Premier League"}}, "error": null}
+{"id": "simple_python_323", "ok": true, "prediction": {"name": "sports_ranking.get_top_player", "arguments": {"sport": "tennis", "gender": "women"}}, "error": null}
+{"id": "simple_python_324", "ok": true, "prediction": {"name": "team_score.get_latest", "arguments": {"team": "Los Angeles Lakers", "include_opponent": true}}, "error": null}
+{"id": "simple_python_325", "ok": true, "prediction": {"name": "sports.match_results", "arguments": {"team1": "Chicago Bulls", "team2": "Los Angeles Lakers"}}, "error": null}
+{"id": "simple_python_326", "ok": true, "prediction": {"name": "get_team_score", "arguments": {"team_name": "Los Angeles Lakers", "league": "NBA"}}, "error": null}
+{"id": "simple_python_327", "ok": true, "prediction": {"name": "sports_team.get_schedule", "arguments": {"team_name": "Manchester United", "num_of_games": 6, "league": "Premier League"}}, "error": null}
+{"id": "simple_python_328", "ok": true, "prediction": {"name": "boardgame.get_info", "arguments": {"name": "Ticket to Ride", "parameters": ["rating", "player count"]}}, "error": null}
+{"id": "simple_python_329", "ok": true, "prediction": {"name": "monopoly_odds_calculator", "arguments": {"number": 7, "dice_number": 2}}, "error": null}
+{"id": "simple_python_330", "ok": true, "prediction": {"name": "board_game_info", "arguments": {"game_name": "Catan", "info_required": ["average_review_rating", "age_range"]}}, "error": null}
+{"id": "simple_python_331", "ok": true, "prediction": {"name": "board_game.chess.get_top_players", "arguments": {"location": "New York", "minimum_rating": 2300}}, "error": null}
+{"id": "simple_python_332", "ok": true, "prediction": {"name": "chess.rating", "arguments": {"player_name": "Magnus Carlsen", "variant": "classical"}}, "error": null}
+{"id": "simple_python_333", "ok": true, "prediction": {"name": "detailed_weather_forecast", "arguments": {"location": "London, United Kingdom", "days": 3, "details": ["high_low_temperature", "humidity", "precipitation"]}}, "error": null}
+{"id": "simple_python_334", "ok": true, "prediction": {"name": "blackjack.check_winner", "arguments": {"player_cards": ["A", "10"], "dealer_cards": ["10", "9"], "ace_value": 1}}, "error": null}
+{"id": "simple_python_335", "ok": true, "prediction": {"name": "find_card_in_deck", "arguments": {"rank": "Queen", "suit": "Hearts"}}, "error": null}
+{"id": "simple_python_336", "ok": true, "prediction": {"name": "cards.shuffle_and_draw", "arguments": {"num_cards": 3}}, "error": null}
+{"id": "simple_python_337", "ok": true, "prediction": {"name": "poker_game_winner", "arguments": {"players": ["Alex", "Sam", "Robert", "Steve"], "cards": {"Alex": ["A of spades", "K of spades"], "Sam": ["2 of diamonds", "3 of clubs"], "Robert": ["Q of hearts", "10 of hearts"], "Steve": ["4 of spades", "5 of spades"]}, "type": "Texas Holdem"}}, "error": null}
+{"id": "simple_python_338", "ok": true, "prediction": {"name": "card_game_probability.calculate", "arguments": {"total_cards": 52, "desired_cards": 13, "cards_drawn": 1}}, "error": null}
+{"id": "simple_python_339", "ok": true, "prediction": {"name": "poker_probability.full_house", "arguments": {"deck_size": 52, "hand_size": 5}}, "error": null}
+{"id": "simple_python_340", "ok": true, "prediction": {"name": "card_games.poker_determine_winner", "arguments": {"player1": "John", "hand1": ["8♥", "10♥", "J♥", "Q♥", "K♥"], "player2": "Mike", "hand2": ["9♠", "J♠", "10♠", "Q♠", "K♠"]}}, "error": null}
+{"id": "simple_python_341", "ok": true, "prediction": {"name": "deck_of_cards.odds", "arguments": {"suit": "hearts", "deck_type": "without_joker"}}, "error": null}
+{"id": "simple_python_342", "ok": true, "prediction": {"name": "game_list.get_games", "arguments": {"release_year": 2019, "multiplayer": true, "ESRB_rating": "Everyone"}}, "error": null}
+{"id": "simple_python_343", "ok": true, "prediction": {"name": "game_stats.fetch_player_statistics", "arguments": {"game": "Zelda", "username": "Sam", "platform": "Switch"}}, "error": null}
+{"id": "simple_python_344", "ok": true, "prediction": {"name": "get_game_item_stats", "arguments": {"game": "Legend of Zelda: Breath of the Wild", "item": "Guardian Sword+", "stat": "power rating"}}, "error": null}
+{"id": "simple_python_345", "ok": true, "prediction": {"name": "game_valuation", "arguments": {"game_name": "Super Mario Bros.", "release_year": 1985, "condition": "Like New"}}, "error": null}
+{"id": "simple_python_346", "ok": true, "prediction": {"name": "get_collectables_in_season", "arguments": {"game_name": "Animal Crossing: New Horizons", "season": "Spring"}}, "error": null}
+{"id": "simple_python_347", "ok": true, "prediction": {"name": "soccer.get_last_match", "arguments": {"team_name": "Liverpool F.C.", "include_stats": true}}, "error": null}
+{"id": "simple_python_348", "ok": true, "prediction": {"name": "create_player_profile", "arguments": {"player_name": "StarPlayer", "_class": "Mage", "starting_level": 5}}, "error": null}
+{"id": "simple_python_349", "ok": true, "prediction": {"name": "game_score.highest", "arguments": {"game": "Overwatch", "platform": "PC", "region": "Global"}}, "error": null}
+{"id": "simple_python_350", "ok": true, "prediction": {"name": "get_highest_scoring_player", "arguments": {"game": "Valorant", "season": "2022"}}, "error": null}
+{"id": "simple_python_351", "ok": true, "prediction": {"name": "multiplayer_game_finder", "arguments": {"platform": "Windows 10", "rating": 4.5}}, "error": null}
+{"id": "simple_python_352", "ok": true, "prediction": {"name": "gamespot.getAverageUserScore", "arguments": {"game_name": "The Legend of Zelda: Breath of the Wild", "platform": "all platforms"}}, "error": null}
+{"id": "simple_python_353", "ok": true, "prediction": {"name": "find_recipes", "arguments": {"diet": "gluten-free", "meal_type": "dinner"}}, "error": null}
+{"id": "simple_python_354", "ok": true, "prediction": {"name": "get_vegan_recipe", "arguments": {"dish_type": "soup", "cooking_time": 30}}, "error": null}
+{"id": "simple_python_355", "ok": true, "prediction": {"name": "recipe_info.get_calories", "arguments": {"website": "Foodnetwork.com", "recipe": "Beef Lasagna"}}, "error": null}
+{"id": "simple_python_356", "ok": true, "prediction": {"name": "recipe_finder.find", "arguments": {"servings": 2, "diet": "vegan", "prep_time": 30}}, "error": null}
+{"id": "simple_python_357", "ok": true, "prediction": {"name": "get_recipe", "arguments": {"dish_name": "chocolate cake", "diet_preference": "vegan"}}, "error": null}
+{"id": "simple_python_358", "ok": true, "prediction": {"name": "recipe_search", "arguments": {"dish": "cookie", "diet": ["Gluten Free"], "time_limit": 30}}, "error": null}
+{"id": "simple_python_359", "ok": true, "prediction": {"name": "recipe_search", "arguments": {"dietary_restriction": "Vegetarian", "ingredients": ["pasta", "cheese"], "servings": 2}}, "error": null}
+{"id": "simple_python_360", "ok": true, "prediction": {"name": "find_recipe", "arguments": {"recipeName": "pasta carbonara", "maxCalories": 500}}, "error": null}
+{"id": "simple_python_361", "ok": true, "prediction": {"name": "restaurant_finder", "arguments": {"city": "New York", "cuisine": "Italian", "diet": "Gluten-free"}}, "error": null}
+{"id": "simple_python_362", "ok": true, "prediction": {"name": "get_best_sushi_places", "arguments": {"city": "Tokyo", "top": 5, "review_rate": 4.0}}, "error": null}
+{"id": "simple_python_363", "ok": true, "prediction": {"name": "restaurant_search.find_closest", "arguments": {"location": "Boston, MA", "cuisine": "Sushi", "amenities": ["Patio"]}}, "error": null}
+{"id": "simple_python_364", "ok": true, "prediction": {"name": "find_restaurant", "arguments": {"location": "Brooklyn", "type": "Italian", "diet_option": "Gluten-free"}}, "error": null}
+{"id": "simple_python_365", "ok": true, "prediction": {"name": "cooking_conversion.convert", "arguments": {"quantity": 2, "from_unit": "pounds", "to_unit": "ounces", "item": "butter"}}, "error": null}
+{"id": "simple_python_366", "ok": true, "prediction": {"name": "recipe.unit_conversion", "arguments": {"value": 2, "from_unit": "tablespoon", "to_unit": "teaspoon"}}, "error": null}
+{"id": "simple_python_367", "ok": false, "prediction": {"name": "find_recipe", "arguments": {"dietary_restrictions": "vegan", "recipe_type": "brownies", "time": 30}}, "error": null}
+{"id": "simple_python_368", "ok": true, "prediction": {"name": "calculate_cooking_time", "arguments": {"weight_kg": 1.5}}, "error": null}
+{"id": "simple_python_369", "ok": true, "prediction": {"name": "grocery_store.find_nearby", "arguments": {"location": "Houston, TX", "categories": ["Organic", "Fruits", "Vegetables"]}}, "error": null}
+{"id": "simple_python_370", "ok": false, "prediction": {"name": "safeway.order", "arguments": {"location": "Palo Alto, CA", "items": ["olive oil", "rice, 5 lb bag"], "quantity": [3, 1]}}, "error": null}
+{"id": "simple_python_371", "ok": true, "prediction": {"name": "whole_foods.check_price", "arguments": {"location": "Los Angeles", "items": ["tomatoes", "lettuce"]}}, "error": null}
+{"id": "simple_python_372", "ok": true, "prediction": {"name": "whole_foods.find_top_brands", "arguments": {"product": "bananas", "number": 5, "organic": true}}, "error": null}
+{"id": "simple_python_373", "ok": true, "prediction": {"name": "walmart.purchase", "arguments": {"loc": "San Jose", "product_list": ["apples", "rice", "bottled water"], "pack_size": [1, 1, 12]}}, "error": null}
+{"id": "simple_python_374", "ok": true, "prediction": {"name": "grocery_info.nutritional_info", "arguments": {"store": "Walmart", "food": "avocado", "information": ["Protein", "Calories", "Carbohydrates"]}}, "error": null}
+{"id": "simple_python_375", "ok": true, "prediction": {"name": "walmart.check_price", "arguments": {"items": ["pumpkins", "eggs"], "quantities": [3, 24]}}, "error": null}
+{"id": "simple_python_376", "ok": true, "prediction": {"name": "time_zone_converter", "arguments": {"city": "London", "country": "UK", "display_format": "24h"}}, "error": null}
+{"id": "simple_python_377", "ok": true, "prediction": {"name": "get_current_time", "arguments": {"city": "Sydney", "country": "Australia"}}, "error": null}
+{"id": "simple_python_378", "ok": true, "prediction": {"name": "timezone.convert", "arguments": {"time": "3pm", "from_timezone": "New York", "to_timezone": "London"}}, "error": null}
+{"id": "simple_python_379", "ok": true, "prediction": {"name": "get_current_time", "arguments": {"location": "Sydney", "country": "Australia"}}, "error": null}
+{"id": "simple_python_380", "ok": true, "prediction": {"name": "hotel_booking", "arguments": {"location": "Manhattan, New York", "room_type": "single", "duration": 3, "start_date": "March 10th, 2023", "preferences": ["pet_friendly"]}}, "error": null}
+{"id": "simple_python_381", "ok": true, "prediction": {"name": "hilton_hotel.check_availability", "arguments": {"location": "Paris", "check_in_date": "2023-04-04", "check_out_date": "2023-04-08", "no_of_adults": 2, "hotel_chain": "Hilton"}}, "error": null}
+{"id": "simple_python_382", "ok": true, "prediction": {"name": "book_hotel", "arguments": {"hotel_name": "Hilton Hotel", "location": "Chicago", "room_type": "single", "start_date": "2022-12-10", "nights": 2}}, "error": null}
+{"id": "simple_python_383", "ok": true, "prediction": {"name": "book_room", "arguments": {"hotel_name": "The Plaza", "room_type": "single", "num_nights": 2}}, "error": null}
+{"id": "simple_python_384", "ok": true, "prediction": {"name": "hotel_booking.book", "arguments": {"city": "Paris, France", "from_date": "07-10-2022", "to_date": "07-20-2022", "adults": 2, "children": 1}}, "error": null}
+{"id": "simple_python_385", "ok": true, "prediction": {"name": "hotel_bookings.book_room", "arguments": {"location": "Los Angeles, CA", "room_type": "king size", "check_in_date": "15-10-2023", "no_of_nights": 2}}, "error": null}
+{"id": "simple_python_386", "ok": true, "prediction": {"name": "book_hotel", "arguments": {"hotel_name": "Hotel Paradise", "location": "Las Vegas", "room_type": "luxury", "start_date": "05-12-2022", "stay_duration": 3, "view": "city view"}}, "error": null}
+{"id": "simple_python_387", "ok": true, "prediction": {"name": "hotel_booking", "arguments": {"hotel_name": "Plaza Hotel", "location": "New York, NY", "start_date": "2022-06-01", "end_date": "2022-06-04", "rooms": 1}}, "error": null}
+{"id": "simple_python_388", "ok": true, "prediction": {"name": "currency_exchange.convert", "arguments": {"base_currency": "USD", "target_currency": "CAD", "amount": 500}}, "error": null}
+{"id": "simple_python_389", "ok": true, "prediction": {"name": "currency_converter", "arguments": {"base_currency": "USD", "target_currency": "GBP", "amount": 200}}, "error": null}
+{"id": "simple_python_390", "ok": true, "prediction": {"name": "currency_conversion.convert", "arguments": {"amount": 150, "from_currency": "EUR", "to_currency": "CAD"}}, "error": null}
+{"id": "simple_python_391", "ok": true, "prediction": {"name": "get_exchange_rate_with_fee", "arguments": {"base_currency": "GBP", "target_currency": "JPY", "fee": 0.02}}, "error": null}
+{"id": "simple_python_392", "ok": true, "prediction": {"name": "latest_exchange_rate", "arguments": {"source_currency": "GBP", "target_currency": "JPY"}}, "error": null}
+{"id": "simple_python_393", "ok": true, "prediction": {"name": "convert_currency", "arguments": {"base_currency": "JPY", "target_currency": "USD", "amount": 20000}}, "error": null}
+{"id": "simple_python_394", "ok": true, "prediction": {"name": "maps.get_distance_duration", "arguments": {"start_location": "Eiffel Tower", "end_location": "Louvre Museum"}}, "error": null}
+{"id": "simple_python_395", "ok": true, "prediction": {"name": "parking_lot.find_nearest", "arguments": {"location": "Central Park, NY", "radius": 2}}, "error": null}
+{"id": "simple_python_396", "ok": true, "prediction": {"name": "hospital.locate", "arguments": {"location": "Denver, CO", "radius": 5, "department": "Pediatrics"}}, "error": null}
+{"id": "simple_python_397", "ok": true, "prediction": {"name": "distance_calculator.calculate", "arguments": {"origin": "New York", "destination": "Boston", "consider_terrain": true}}, "error": null}
+{"id": "simple_python_398", "ok": true, "prediction": {"name": "get_museum_hours", "arguments": {"museum_name": "Metropolitan Museum of Art", "day": "Saturday"}}, "error": null}
+{"id": "simple_python_399", "ok": true, "prediction": {"name": "restaurant_search", "arguments": {"location": "New York City, NY", "cuisine": "Italian", "rating": 4, "accepts_credit_cards": true}}, "error": null}

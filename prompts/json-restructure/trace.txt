@@ -1,0 +1,17 @@
+Restructure the JSON document.
+
+Instruction: {instruction}
+
+Target contract (JSON Schema):
+{contract}
+
+Input:
+{input}
+
+Reason first about how the fields map, then write the result.
+
+Reply exactly in this shape and nothing else:
+<think >
+...your reasoning, at most 90 words...
+</think >
+<the restructured JSON document>

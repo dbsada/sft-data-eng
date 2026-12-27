@@ -1,0 +1,202 @@
+[
+  {
+    "model": "smollm2-135m",
+    "variant": "base",
+    "path": "HuggingFaceTB/SmolLM2-135M-Instruct",
+    "size_mb": 272.0,
+    "load_s": 1.16,
+    "tokens_per_s": 298.5,
+    "peak_mb": 321.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-135m",
+    "variant": "2bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-2bit/smollm2-135m-2bit",
+    "size_mb": 45.7,
+    "load_s": 0.26,
+    "tokens_per_s": 354.4,
+    "peak_mb": 206.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-135m",
+    "variant": "4bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-4bit/smollm2-135m-4bit",
+    "size_mb": 79.4,
+    "load_s": 0.26,
+    "tokens_per_s": 390.4,
+    "peak_mb": 237.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-135m",
+    "variant": "8bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-8bit/smollm2-135m-8bit",
+    "size_mb": 146.6,
+    "load_s": 0.22,
+    "tokens_per_s": 347.3,
+    "peak_mb": 308.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-360m",
+    "variant": "base",
+    "path": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "size_mb": 726.6,
+    "load_s": 0.52,
+    "tokens_per_s": 157.6,
+    "peak_mb": 812.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-360m",
+    "variant": "2bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-2bit/smollm2-360m-2bit",
+    "size_mb": 116.8,
+    "load_s": 0.23,
+    "tokens_per_s": 261.8,
+    "peak_mb": 354.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-360m",
+    "variant": "4bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-4bit/smollm2-360m-4bit",
+    "size_mb": 207.3,
+    "load_s": 0.29,
+    "tokens_per_s": 269.9,
+    "peak_mb": 444.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "smollm2-360m",
+    "variant": "8bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-8bit/smollm2-360m-8bit",
+    "size_mb": 388.2,
+    "load_s": 0.31,
+    "tokens_per_s": 219.2,
+    "peak_mb": 625.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-0.5b",
+    "variant": "base",
+    "path": "Qwen/Qwen2.5-0.5B-Instruct",
+    "size_mb": 997.9,
+    "load_s": 0.98,
+    "tokens_per_s": 137.5,
+    "peak_mb": 1090.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-0.5b",
+    "variant": "2bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-2bit/qwen2.5-0.5b-2bit",
+    "size_mb": 166.0,
+    "load_s": 0.62,
+    "tokens_per_s": 226.1,
+    "peak_mb": 279.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-0.5b",
+    "variant": "4bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-4bit/qwen2.5-0.5b-4bit",
+    "size_mb": 289.5,
+    "load_s": 0.64,
+    "tokens_per_s": 240.3,
+    "peak_mb": 401.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-0.5b",
+    "variant": "8bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-8bit/qwen2.5-0.5b-8bit",
+    "size_mb": 536.5,
+    "load_s": 0.71,
+    "tokens_per_s": 196.9,
+    "peak_mb": 647.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "variant": "base",
+    "path": "Qwen/Qwen2.5-1.5B-Instruct",
+    "size_mb": 3097.3,
+    "load_s": 1.66,
+    "tokens_per_s": 48.6,
+    "peak_mb": 3200.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "variant": "2bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-2bit/qwen2.5-1.5b-2bit",
+    "size_mb": 494.2,
+    "load_s": 0.76,
+    "tokens_per_s": 141.6,
+    "peak_mb": 690.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "variant": "4bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-4bit/qwen2.5-1.5b-4bit",
+    "size_mb": 880.1,
+    "load_s": 0.81,
+    "tokens_per_s": 121.6,
+    "peak_mb": 1076.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-1.5b",
+    "variant": "8bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-8bit/qwen2.5-1.5b-8bit",
+    "size_mb": 1651.9,
+    "load_s": 1.05,
+    "tokens_per_s": 79.5,
+    "peak_mb": 1848.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-3b",
+    "variant": "base",
+    "path": "Qwen/Qwen2.5-3B-Instruct",
+    "size_mb": 6181.8,
+    "load_s": 3.04,
+    "tokens_per_s": 24.8,
+    "peak_mb": 6262.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-3b",
+    "variant": "2bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-2bit/qwen2.5-3b-2bit",
+    "size_mb": 976.4,
+    "load_s": 0.91,
+    "tokens_per_s": 77.4,
+    "peak_mb": 1220.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-3b",
+    "variant": "4bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-4bit/qwen2.5-3b-4bit",
+    "size_mb": 1747.8,
+    "load_s": 1.14,
+    "tokens_per_s": 62.3,
+    "peak_mb": 1992.0,
+    "output_tokens": 64
+  },
+  {
+    "model": "qwen2.5-3b",
+    "variant": "8bit",
+    "path": "/Users/diego/Desktop/SFT/artifacts/models-8bit/qwen2.5-3b-8bit",
+    "size_mb": 3290.6,
+    "load_s": 1.7,
+    "tokens_per_s": 38.5,
+    "peak_mb": 3534.0,
+    "output_tokens": 64
+  }
+]

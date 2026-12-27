@@ -1,0 +1,632 @@
+\documentclass[11pt]{article}
+
+\usepackage[preprint]{acl}
+\usepackage{times}
+\renewcommand{\ttdefault}{cmtt}
+\usepackage{booktabs}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{stfloats}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+
+\definecolor{answerblue}{HTML}{1F77B4}
+\definecolor{traceorange}{HTML}{D95F02}
+
+\title{SFT Distillation for Data Engineering Tasks}
+\author{Diego Besada and Natalia Corch\'on\\
+  December 2026 \\}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Deploying large language models in data-engineering pipelines is limited by latency, cost and
+privacy. This work asks how much of a strong teacher's capability can be transferred to compact
+open-weight students that fit on a personal 16 GB laptop, by supervised fine-tuning on
+program-verified synthetic data, and how far that transfer survives quantization. We study three
+verifiable tasks with different output shapes: function calling, where the student emits a short
+JSON call or abstains; financial
+question answering, where it computes a number from a financial statement; and JSON
+restructuring, where it transforms a document according to an explicit contract. Five students
+between 135M and 3B parameters are trained with answer and trace targets; 8, 4 and 2-bit
+quantization is tested on each task's winning experiment. We observe that a reasoning trace helps when the output requires computation; it can hurt short
+structured calls and gives no consistent gain for JSON restructuring. Across the 8/4/2-bit profiles,
+8-bit stays close to full precision, 4-bit already costs accuracy in the smallest models, and
+at matched memory a larger 4/8-bit model can match or outperform a smaller full-precision one on
+function calling and financial QA. We discuss these observations as hypotheses rather than
+general laws.
+\end{abstract}
+
+\section{Introduction}
+
+Many data-engineering tasks need semantic flexibility while producing outputs that a program can
+check without human judgement. Strong language models solve these tasks reliably, but calling
+them on every row is slow and expensive. We ask how much of that capability survives compression
+into models that fit on a personal computer, from 135M to 3B parameters, when the training signal
+is produced by a teacher and admitted by a deterministic validator.
+
+A single task cannot separate the limit of the method from the limit of the task. We therefore
+study three tasks that differ in what the student must produce: function calling, whose output
+is a short JSON object; financial question answering, whose output is one number computed from a
+financial statement; and JSON restructuring, whose output is a transformed document constrained
+by an explicit contract. The third task is generated and benchmarked by the same teacher, which
+gives an aligned control for the first two public benchmarks. The space of data-engineering
+tasks is open-ended, and this list could be extended with many other candidates;
+Appendix~\ref{app:discarded} records the alternatives considered and why they were dropped.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+  \item A task-agnostic pipeline where a new task plugs in only its prompt format, validator and
+        benchmark; generation, training and evaluation stay unchanged.
+  \item A controlled comparison of five students (135M--3B) across three tasks, answer and trace
+        training experiments, full and 8/4/2-bit weights on each task's winning experiment, and
+        seed repeats on that experiment.
+  \item Observations on when a trace helps or hurts, where quantization loss appears, and how
+        matched-memory choices compare; we discuss them as hypotheses together with
+        contamination and distribution shift.
+\end{enumerate}
+
+\section{Related Work}
+
+\paragraph{Benchmarks, students and adaptation.}
+We use BFCL \citep{patil2025bfcl} as the function-calling benchmark, FinanceReasoning
+\citep{tang2025financereasoning} as the numerical financial QA benchmark, and our own held-out JSON
+restructuring benchmark. The students are SmolLM2 \citep{allal2025smollm2} and Qwen2.5
+\citep{yang2024qwen2}, adapted with LoRA \citep{hu2021lora}, which keeps the published weights
+frozen and trains a small adapter.
+
+\paragraph{Related approaches.}
+Model-generated supervision appears in Self-Instruct \citep{wang2023selfinstruct} and APIGen
+\citep{liu2024apigen}; traces relate to rationale distillation \citep{hsieh2023distilling} and
+chain-of-thought prompting \citep{wei2022chain}. Post-training quantization includes 8-bit
+\citep{dettmers2022llmint8}, blockwise \citep{frantar2023gptq} and activation-aware
+\citep{lin2024awq} schemes.
+
+\section{Method}
+
+\paragraph{Sequence-level distillation.}
+The teacher generates a complete response to each prompt, and the validator checks it. The
+student is fine-tuned to reproduce each accepted response token by token, with prompt tokens
+masked. This setup needs only black-box access to the teacher, allows different tokenizers, and
+admits rejection sampling before training. Logit-based distillation matches next-token
+probabilities, which needs white-box access and shared tokenizers.
+
+\paragraph{Two training experiments.}
+Both experiments use the same requests and verified labels (Figure~\ref{fig:experiments}).
+The answer experiment trains on the verified answer. The trace experiment prepends a generated
+\texttt{<think>...</think>} trace from a separate prompt, not internal reasoning, filtered for
+length.
+
+\begin{figure}[H]
+  \centering
+  \scriptsize
+  \begin{tikzpicture}[font=\ttfamily\scriptsize]
+    \draw[black!35, line width=0.4pt] (-0.3, 0.66) -- (6.1, 0.66);
+    \node[font=\bfseries\scriptsize, anchor=west] at (-0.2, 0.42)
+      {\textcolor{answerblue}{\rule{0.18cm}{0.18cm}}~answer experiment};
+    \node[inner sep=1pt, align=left, text width=6.4cm, anchor=west] at (-0.3, -0.02)
+      {assistant:\\ \{"answer": 0.84\}};
+    \draw[black!25, line width=0.3pt] (-0.3, -0.52) -- (6.1, -0.52);
+    \node[font=\bfseries\scriptsize, anchor=west] at (-0.2, -0.78)
+      {\textcolor{traceorange}{\rule{0.18cm}{0.18cm}}~trace experiment};
+    \node[inner sep=1pt, align=left, text width=6.4cm, anchor=west] at (-0.3, -1.68)
+      {assistant:\\ <think>\\
+       \ \ 31400 / 37500 = 0.8373\\
+       </think>\\
+       \{"answer": 0.84\}};
+    \draw[black!35, line width=0.4pt] (-0.3, -2.42) -- (6.1, -2.42);
+  \end{tikzpicture}
+  \caption{Training targets for the two experiments.}
+  \label{fig:experiments}
+\end{figure}
+
+\begin{figure*}[b]
+  \centering
+  \resizebox{\linewidth}{!}{%
+  \begin{tikzpicture}[font=\scriptsize,
+      box/.style={draw=black!70, rounded corners=2pt, align=center, inner sep=2pt},
+      arr/.style={-{Stealth[length=2mm]}, semithick, black!60}]
+    % Teacher
+    \draw[black!70, rounded corners=3pt] (0.95, 1.35) rectangle (3.50, 3.15);
+    \node[font=\small\bfseries] at (2.225, 2.95) {Teacher};
+    \node[box, fill=black!5, text width=1.95cm] at (2.225, 2.10) {DeepSeek V4.1\\Flash};
+    % Validator
+    \node[box, minimum width=1.05cm, minimum height=0.7cm] (validator) at (4.45, 2.25) {Validator};
+    % Train split
+    \node[box, minimum width=1.3cm, minimum height=0.7cm] (split) at (6.15, 2.25) {Train split};
+    % Learners
+    \draw[black!70, rounded corners=3pt] (8.00, 1.35) rectangle (16.2, 3.18);
+    \node[font=\small\bfseries] at (12.1, 3.02) {Learners};
+    \draw[black!70, rounded corners=2pt] (8.25, 1.55) rectangle (10.75, 2.85);
+    \node[font=\scriptsize\bfseries] at (9.5, 2.67) {SmolLM2};
+    \node[box, minimum width=1.0cm, minimum height=0.55cm] at (8.95, 2.05) {135M};
+    \node[box, minimum width=1.0cm, minimum height=0.55cm] at (10.05, 2.05) {360M};
+    \draw[black!70, rounded corners=2pt] (11.00, 1.55) rectangle (15.95, 2.85);
+    \node[font=\scriptsize\bfseries] at (13.475, 2.67) {Qwen2.5};
+    \node[box, minimum width=1.05cm, minimum height=0.55cm] at (11.80, 2.05) {0.5B};
+    \node[box, minimum width=1.05cm, minimum height=0.55cm] at (13.35, 2.05) {1.5B};
+    \node[box, minimum width=1.05cm, minimum height=0.55cm] at (14.90, 2.05) {3B};
+    % Benchmarks
+    \draw[black!70, rounded corners=3pt] (1.40, -0.45) rectangle (10.70, 0.93);
+    \node[font=\small\bfseries] at (2.75, 0.73) {Benchmarks};
+    \node[box, minimum width=2.2cm, minimum height=0.68cm] at (3.0, 0.07) {BFCL\\function calling};
+    \node[box, minimum width=2.8cm, minimum height=0.68cm] at (6.0, 0.07) {FinanceReasoning\\financial QA};
+    \node[box, minimum width=2.2cm, minimum height=0.68cm] at (9.25, 0.07) {JSON\\restructuring};
+    % Arrows and labels
+    \draw[arr] (3.50, 2.25) -- (3.925, 2.25);
+    \draw[arr] (4.975, 2.25) -- (5.50, 2.25);
+    \draw[arr] (6.80, 2.25) -- (8.00, 2.25) node[midway, above=1.5pt, font=\scriptsize] {LoRA SFT};
+    \draw[arr] (12.30, 1.35) .. controls (12.10, 0.95) and (11.50, 0.55) .. (10.70, 0.30);
+    \node[font=\scriptsize, anchor=west] at (11.75, 0.52) {evaluated on};
+  \end{tikzpicture}}
+  \caption{Actors and relationships for the three tasks.}
+  \label{fig:actors}
+\end{figure*}
+
+\paragraph{Task-agnostic pipeline.}
+A task contributes a prompt format, a deterministic validator and an evaluation benchmark
+(Figure~\ref{fig:actors}). The teacher generates data; the validator admits confirmed records;
+surviving records train one LoRA adapter per task and student; students are scored on the
+benchmark, which also scores the teacher where available.
+
+\section{Experimental Setup}
+
+\paragraph{Students.}
+Five open-weight models: SmolLM2-135M, SmolLM2-360M, Qwen2.5-0.5B, Qwen2.5-1.5B and
+Qwen2.5-3B. Every task uses the same five students and training recipe;
+its prompt format is shared by all five students.
+
+\paragraph{Training recipe.}
+LoRA rank 8 over the last 16 layers, Adam with learning rate $10^{-5}$,
+two epochs, prompt tokens masked. The effective batch size is 8 for every model; micro-batches
+are $8,8,8,4,2$ from 135M to 3B with gradient accumulation $1,1,1,2,4$, and gradient checkpointing
+is enabled from 360M upward. Every task and student uses a 2048-token window, checked against
+all five student tokenizers. Each model trains once per task and experiment; the winning
+experiment is repeated with two other seeds to estimate seed noise.
+
+\paragraph{Conditions.}
+For each task and student we evaluate three conditions: the published weights (no adapter), an
+adapter trained on the verified answer, and an adapter trained on the trace followed by the
+answer. Quantization is weight-only groupwise affine post-training (MLX, group size 64, scale and offset)
+applied to the frozen 16-bit base at 8, 4 and 2 bits; activations stay unquantized. The same
+adapter trained on the full-precision base is attached unchanged to every quantized base.
+
+\paragraph{Tasks and metrics.}
+The tasks share one pipeline but use different benchmarks and metrics. Function calling is
+scored on three basic BFCL v4 categories---\texttt{simple\_python}, \texttt{multiple} and
+\texttt{irrelevance}---with the official metric. Financial QA uses the easy split of
+FinanceReasoning, scored by rounding the prediction to the precision requested in the question,
+then numeric equality within 0.2\% relative tolerance following the benchmark's tolerance. JSON restructuring uses our held-out benchmark, scored by exact match
+against the contract and all values.
+
+\section{Results}
+
+\subsection{Function Calling}
+\label{sec:task1}
+
+\paragraph{Task and data.}
+The input is one to four function definitions in BFCL's dialect and a user request. The model
+must output a JSON call, several calls when requested, or an abstention (\texttt{null} name) when
+no offered function applies:
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{\linewidth}
+    \raggedright
+    \noindent{\scriptsize\color{black!55} input}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+function payments.create_invoice_3
+  customer : string
+  amount   : float
+  currency : EUR USD GBP SEK
+  memo     : string
+
+request  Create an invoice for Anna
+         Lindqvist for 249.99 USD,
+         memo: consulting hours
+\end{verbatim}}
+    \vspace{-0.2\baselineskip}
+    \noindent{\scriptsize\color{black!55} output}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+{"name": "payments.create_invoice_3",
+ "arguments": {...}}
+\end{verbatim}}
+  \end{minipage}
+  \caption{Function-calling example with one function.}
+  \label{fig:fc_examples}
+\end{figure}
+
+\paragraph{Results.}
+Figures~\ref{fig:fc_simple}--\ref{fig:fc_irrelevance} show BFCL accuracy by category, with exact
+numbers below each plot.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/function-calling-simple.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 0.0 & 41.0 & 9.2 \\
+    SmolLM2-360M & 0.2 & 65.5 & 27.5 \\
+    Qwen2.5-0.5B & 82.2 & 79.8 & 68.8 \\
+    Qwen2.5-1.5B & 90.8 & 90.8 & 76.0 \\
+    Qwen2.5-3B & 93.8 & 93.8 & 86.0 \\
+    \midrule
+    Teacher & \multicolumn{3}{c}{96.5} \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Simple category.}
+  \label{fig:fc_simple}
+\end{figure}
+
+In the simple category, training helps the SmolLM2 students most because they start from
+failure; the Qwen students are already strong and move little, and the 3B is close to the
+teacher.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/function-calling-multiple.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 0.0 & 20.0 & 3.5 \\
+    SmolLM2-360M & 0.0 & 48.5 & 10.0 \\
+    Qwen2.5-0.5B & 75.5 & 77.5 & 56.0 \\
+    Qwen2.5-1.5B & 87.0 & 91.0 & 77.5 \\
+    Qwen2.5-3B & 93.0 & 95.5 & 86.5 \\
+    \midrule
+    Teacher & \multicolumn{3}{c}{97.0} \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Multiple category.}
+  \label{fig:fc_multiple}
+\end{figure}
+
+Multiple calls are harder: training still lifts both small students, while the larger Qwen
+models start high and gain little.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/function-calling-irrelevance.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 91.2 & 20.8 & 58.3 \\
+    SmolLM2-360M & 24.2 & 2.9 & 31.7 \\
+    Qwen2.5-0.5B & 1.7 & 61.7 & 34.6 \\
+    Qwen2.5-1.5B & 12.1 & 72.5 & 62.5 \\
+    Qwen2.5-3B & 65.4 & 82.1 & 78.8 \\
+    \midrule
+    Teacher & \multicolumn{3}{c}{89.6} \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Irrelevance category.}
+  \label{fig:fc_irrelevance}
+\end{figure}
+
+The official metric counts unparseable output as abstention, so irrelevance scores must be read
+with output validity in mind.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/function-calling-seeds.png}
+  \caption{Seed noise on the answer experiment: min to max over three runs, dot is the mean.}
+  \label{fig:fc_seeds}
+\end{figure*}
+
+\paragraph{Trace and seed noise.}
+On simple and multiple calls the trace experiment stays below the answer experiment, with the
+largest gaps at 360M and the smallest at 3B. This is consistent with the output contract: a
+trace may take space from the short JSON call without supplying a computation the call needs.
+Seed repeats show the largest spread at 360M and 0.5B, while the 3B remains stable
+(Figure~\ref{fig:fc_seeds}); differences inside these spreads should not be over-interpreted.
+
+\subsection{Financial Question Answering}
+\label{sec:task2}
+
+\paragraph{Task and data.}
+The input consists of a financial statement formatted as tables from an annual report and a
+question; the output is a single number. For training, the teacher writes the statement, the
+question and an operation that computes the answer; a program executes the operation, and the
+result is the label. Each record also includes a trace, so the answer and trace experiments
+share the same questions and labels:
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{\linewidth}
+    \raggedright
+    \noindent{\scriptsize\color{black!55} input}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+question  By how much did operating
+          expenses increase from
+          FY 2021 to FY 2022?
+
+context   Operating expenses:
+            FY 2022   31420
+            FY 2021   28950
+\end{verbatim}}
+    \vspace{-0.2\baselineskip}
+    \noindent{\scriptsize\color{black!55} output}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+{"answer": 2470.0}
+\end{verbatim}}
+  \end{minipage}
+  \caption{Financial QA example.}
+  \label{fig:fa_example}
+\end{figure}
+
+\paragraph{Results.}
+Figure~\ref{fig:finance} reports accuracy for the published weights and for the answer and trace
+experiments, with exact values listed in the table below the plot. Answer-only training helps
+the larger models, but the trace is much stronger, consistent with supplying the computation
+needed to obtain the answer; the gain over answers is largest for the 3B student.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/finance-qa-summary.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 0.9 & 1.1 & 1.7 \\
+    SmolLM2-360M & 0.6 & 1.5 & 5.6 \\
+    Qwen2.5-0.5B & 1.3 & 7.9 & 16.0 \\
+    Qwen2.5-1.5B & 8.6 & 14.9 & 31.8 \\
+    Qwen2.5-3B & 14.4 & 25.0 & 43.8 \\
+    \midrule
+    Teacher & \multicolumn{3}{c}{80.7} \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Financial QA.}
+  \label{fig:finance}
+\end{figure}
+
+Seed repeats of the winning trace experiment are shown in Figure~\ref{fig:fa_seeds}. Seed spread
+stays below the trace gain for all students except 135M, where both are below one point; the
+widest range is at 3B.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/finance-qa-seeds.png}
+  \caption{Financial QA seed noise.}
+  \label{fig:fa_seeds}
+\end{figure}
+
+\subsection{JSON Restructuring}
+\label{sec:task3}
+
+\paragraph{Task and data.}
+The input contains an instruction, a contract and a JSON document. The model must restructure
+the document: rename fields, move nested objects or drop fields according to the instruction and
+contract, returning exactly the required JSON. The benchmark has two kinds: \texttt{transform}
+keeps every input value exactly once while moving or renaming keys, and \texttt{project} keeps
+only fields allowed by the contract:
+
+\begin{figure}[H]
+  \centering
+  \begin{minipage}{\linewidth}
+    \raggedright
+    \noindent{\scriptsize\color{black!55} input}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+instruction Rename keys to snake_case
+            and flatten client
+contract    invoice_id, client_name,
+            client_country
+input       {"invoiceId": "INV-7",
+             "client": {"name": "Vermeer",
+                        "country": "NL"}}
+\end{verbatim}}
+    \vspace{-0.2\baselineskip}
+    \noindent{\scriptsize\color{black!55} output}\hspace{0.7em}\leaders\hrule height 0.4pt\hfill\kern0pt\par\vspace{-0.2\baselineskip}
+    {\scriptsize\begin{verbatim}
+{"invoice_id": "INV-7",
+ "client_name": "Vermeer",
+ "client_country": "NL"}
+\end{verbatim}}
+  \end{minipage}
+  \caption{JSON restructuring example.}
+  \label{fig:json_example}
+\end{figure}
+
+\paragraph{Results.}
+Figures~\ref{fig:json_transform} and~\ref{fig:json_project} show exact match by kind, with exact
+values below each plot. Training gives the largest gains at the smallest sizes.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/json-transform.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 0.0 & 86.7 & 71.7 \\
+    SmolLM2-360M & 6.7 & 97.5 & 85.0 \\
+    Qwen2.5-0.5B & 59.2 & 100.0 & 98.3 \\
+    Qwen2.5-1.5B & 85.0 & 100.0 & 98.3 \\
+    Qwen2.5-3B & 82.5 & 100.0 & 100.0 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Transform.}
+  \label{fig:json_transform}
+\end{figure}
+
+Training closes most of the gap: the Qwen models reach near-perfect exact match, while the
+SmolLM2 students depend on training. The trace experiment gives no gain from 0.5B upward.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/json-project.png}
+  \vspace{3pt}
+
+  \scriptsize
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}l ccc@{}}
+    \toprule
+    \textbf{Student} & \textbf{published} & \textbf{answers} & \textbf{trace} \\
+    \midrule
+    SmolLM2-135M & 0.0 & 81.7 & 62.5 \\
+    SmolLM2-360M & 5.0 & 92.5 & 81.7 \\
+    Qwen2.5-0.5B & 24.2 & 95.0 & 95.0 \\
+    Qwen2.5-1.5B & 68.3 & 98.3 & 98.3 \\
+    Qwen2.5-3B & 74.2 & 98.3 & 98.3 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Project.}
+  \label{fig:json_project}
+\end{figure}
+
+Project is harder than transform for the published models. Training still lifts every student
+substantially, and the Qwen models again approach the ceiling; the trace does not help.
+
+Seed repeats of the winning answer experiment show small spread, with the widest range at
+135M (Figure~\ref{fig:json_seeds}).
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=0.98\linewidth]{figures/json-seeds.png}
+  \caption{JSON restructuring seed noise (pooled over transform and project).}
+  \label{fig:json_seeds}
+\end{figure}
+
+\section{Quantization Study}
+\label{sec:quant}
+
+\subsection{Footprint and Speed}
+
+For the 16 GB laptop used here, we measured weights, peak memory and decoding speed for the
+published, 8-bit, 4-bit and 2-bit models (Figure~\ref{fig:quant_footprint}) with MLX, batch 1
+and a fixed prompt. Speed counts 64 tokens after warm-up (median of 3 runs, no EOS); peak memory
+is MLX peak. Compression lowers storage and peak memory and raises speed in nearly every pair,
+so a larger quantized model can be smaller and faster than a smaller one.
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\linewidth]{figures/quant-footprint.png}
+  \caption{Footprint and speed by precision.}
+  \label{fig:quant_footprint}
+\end{figure*}
+
+\newpage
+\subsection{Accuracy Against Measured Size}
+
+Eight bits is almost free on all evaluated tasks and students. Four bits costs accuracy mostly in
+the smallest students, and on financial QA at larger Qwen sizes. Two bits is at or near zero on
+all evaluated tasks, even at 3B. Accuracy is on each task's winning experiment against disk size
+(Figure~\ref{fig:quant_size}); function calling reports \texttt{simple\_python}, financial QA
+uses the \emph{easy} split and JSON pools both kinds. Quantized runs share the full-precision
+adapter.
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/quant-size.png}
+  \caption{Accuracy against measured weights on disk.}
+  \label{fig:quant_size}
+\end{figure}
+
+\subsection{Matched Memory: Smaller or Larger Quantized Model?}
+
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{figures/quant-memory.png}
+  \caption{Matched peak memory pairs.}
+  \label{fig:quant_memory}
+\end{figure}
+
+Figure~\ref{fig:quant_memory} compares same-family Qwen2.5 pairs with mean peak memory within
+11\%; green is the smaller model, purple the larger quantized one. At four or eight bits, the
+larger quantized model wins function calling and financial QA in every pair; on JSON the smaller
+model is close or ahead. Two bits collapses. Larger quantized models can thus use fixed memory better.
+
+\section{Discussion and Conclusions}
+
+\paragraph{Main result.}
+The same verifiable pipeline transfers teacher capability to students from 135M to 3B parameters
+across three tasks, though Financial QA remains near floor below 0.5B.
+
+\paragraph{Trace value depends on the output.}
+Function calling and JSON restructuring both require a fixed structured JSON output, so a trace
+may compete with that short output; this could explain why simple and multiple calls score lower
+with the trace and JSON restructuring is flat or lower from 0.5B upward and worse in smaller
+students.
+Financial QA is the contrast: the output is a computed number, and a trace may supply the
+procedure, gaining over answers across the range. This suggests that a trace may help when the
+task requires deriving the answer, and hurt when the model must emit a fixed contract. Our trace,
+however, is generated by a separate prompt as a structured chain-of-thought-like sequence. The
+teacher's free-form internal reasoning was often long and contradictory, so a standard reasoning
+trace could behave differently. Cross-task predictions remain untested and would show whether the pattern follows
+the output shape rather than the task.
+
+\paragraph{Contamination, shift and alignment.}
+BFCL is public since 2024, so the students may have seen it; its scores are an upper bound on
+skill, though the paired published/trained comparisons remain valid because both share the same
+contamination. FinanceReasoning appeared in 2025 after all students, avoiding leakage. JSON
+restructuring also avoids contamination because one teacher writes training and test data, so it
+acts as an aligned control for what data alone can teach. Teacher-generated financial and JSON
+data inherit the teacher's distribution. In practice this alignment is unusual: training data
+rarely matches the test distribution so closely. For BFCL and FinanceReasoning, a practical
+approach would be to steer the teacher toward the benchmark distribution by prompting and
+few-shot examples; we did not include this. It also risks overfitting: matching the benchmark
+helps only if the benchmark is well designed, whereas a weak benchmark or memorisation may
+teach the model the benchmark rather than the skill. Contamination and alignment should
+therefore be reported separately when tasks are compared.
+
+\paragraph{Matched memory and model size.}
+At matched memory, two bits does not work because the model already collapses at that precision;
+at intermediate precision, a larger quantized model tends to do better than a smaller
+full-precision one, although JSON stays close. With only four pairs, we cannot establish when a
+larger quantized model is preferable. Mixed-bit combinations, larger models that only fit after quantization,
+and training directly with low-precision weights \citep{dettmers2023qlora} instead of quantizing
+after full-precision training remain untested.
+
+\paragraph{Other limitations.}
+We run one training seed per cell plus seed repeats on each winning experiment; some small
+quantization gaps lie inside seed spread. The training recipe is fixed and was not optimised;
+tuning learning rate, epochs and rank with Optuna remains future work. Speed uses one laptop,
+one prompt and 64 fixed tokens. Synthetic functions in function calling are never executed, so
+verification certifies shape and grounding, not behaviour. With only three tasks, the patterns reported here cannot support broad conclusions; more
+held-out tasks and seed repeats across all cells remain future work.
+
+\appendix
+
+\section{Tasks Considered and Discarded}
+\label{app:discarded}
+
+Several candidate tasks were set aside during task selection: Regex synthesis, text-to-SQL over
+public data, SQL over generated databases, DSCodeBench, StructEval and MMTU.
+
+Regex synthesis was one of the most attractive candidates and the task we most wanted to keep,
+but its evaluation is not deterministic in the required sense. Different regexes can be correct,
+so an output cannot be compared with the teacher's regex directly. Running a candidate regex on a
+corpus can also accept two expressions that agree on sampled inputs but diverge on an edge case.
+Asking the teacher to correct outputs during training would move the objective closer to
+reinforcement learning and beyond the scope of this pipeline. We therefore had to exclude it.
+
+Meanwhile, we set aside StructEval because some cases need a vision judge, MMTU because it
+includes vision and unverifiable answers, text-to-SQL over public data because execution is too
+heavy for our hardware, SQL over generated databases because it needs a query sandbox, and
+DSCodeBench because it runs third-party code.
+
+\bibliography{references}
+\end{document}

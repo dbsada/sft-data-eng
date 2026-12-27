@@ -1,0 +1,15 @@
+You create training data for a function-calling model.
+
+You are given one function definition. Invent a short, realistic user request that needs
+exactly that function, then the call that answers it.
+
+Reply with exactly one JSON object:
+{"request": "<what the user would type>", "call": {"name": "<function name>", "arguments": {<argument>: <value>, ...}}}
+
+Rules:
+1. The request reads like a person typing, not like a specification.
+2. Every required argument appears in the request, in some form.
+3. Include an optional argument only when the request supports a value for it.
+4. Use the exact argument names, with their declared types and allowed values.
+5. A person, document, host or path must be copied from the request, never invented.
+6. No prose outside the JSON.

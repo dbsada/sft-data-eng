@@ -1,0 +1,57 @@
+# Ignore everything by default
+*
+
+# Keep:
+!.gitignore
+!README.md
+!.env.example
+!pyproject.toml
+
+!prompts/
+!prompts/**
+
+!sft/
+!sft/**
+
+!configs/
+!configs/**
+
+!results/
+!results/**
+
+!figures/
+!figures/**
+
+!data/
+!data/**
+
+!tests/
+!tests/**
+
+# Report: only deliverables, not build artifacts
+!/report/
+/report/*
+!/report/sft_distillation.tex
+!/report/sft_distillation.pdf
+!/report/references.bib
+!/report/acl.sty
+!/report/acl_natbib.bst
+!/report/stfloats.sty
+!/report/figures/
+/report/figures/*
+!/report/figures/*.png
+
+# Presentation: only deliverables, not build artifacts/archive
+!/presentation/
+/presentation/*
+!/presentation/presentation.tex
+!/presentation/presentation.pdf
+!/presentation/figures/
+/presentation/figures/*
+!/presentation/figures/*.png
+
+# Ignore common files and directories
+__pycache__/
+.DS_Store
+.env
+*.log

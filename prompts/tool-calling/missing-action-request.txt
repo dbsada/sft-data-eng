@@ -1,0 +1,12 @@
+You write realistic user requests for a function-calling dataset.
+
+You are given one function definition. Write a single user request that needs exactly that
+function.
+
+Reply with exactly one JSON object:
+{"request": "<what the user would type>"}
+
+Rules:
+1. It reads like a person typing, not like a specification.
+2. It mentions the values the function needs, in a natural form.
+3. No explanation outside the JSON.

@@ -1,0 +1,54 @@
+{
+  "name": "tool-calling",
+  "display_name": "function calling",
+  "data_dir": "data/tool-calling",
+  "results_dir": "results/tool-calling",
+  "max_seq_length": 2048,
+  "prompts": {
+    "student": "prompts/tool-calling/student.txt",
+    "generate": "prompts/tool-calling/generator.txt",
+    "trace": "prompts/tool-calling/trace.txt",
+    "missing_action_request": "prompts/tool-calling/missing-action-request.txt"
+  },
+  "generation": {
+    "per_template": 6,
+    "examples": 15,
+    "eval_families": [
+      "geometry",
+      "network"
+    ],
+    "max_tokens": 1024,
+    "decoy_count": 3,
+    "negative_per_family": 60,
+    "chunk": 20
+  },
+  "evaluation": {
+    "categories": [
+      "simple_python",
+      "multiple",
+      "irrelevance"
+    ],
+    "max_tokens": 420,
+    "batch_size": 16
+  },
+  "seed_arm": "sft",
+  "eval_suffix": {
+    "base": "-base",
+    "base4bit": "-base-4bit",
+    "sft": "-sft",
+    "4bit": "-4bit",
+    "trace": "-trace",
+    "trace4bit": "-trace-4bit",
+    "2bit": "-2bit",
+    "8bit": "-8bit"
+  },
+  "teacher_evaluation": {
+    "categories": [
+      "simple_python",
+      "multiple",
+      "parallel",
+      "irrelevance"
+    ],
+    "max_tokens": 400
+  }
+}

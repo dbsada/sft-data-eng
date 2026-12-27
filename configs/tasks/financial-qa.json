@@ -1,0 +1,38 @@
+{
+  "name": "financial-qa",
+  "display_name": "Financial question answering",
+  "data_dir": "data/financial-qa",
+  "results_dir": "results/financial-qa",
+  "max_seq_length": 2048,
+  "prompts": {
+    "student": "prompts/financial-qa/student.txt",
+    "generate": "prompts/financial-qa/generate.txt",
+    "trace": "prompts/financial-qa/trace.txt"
+  },
+  "generation": {
+    "contexts": 20,
+    "per_context": 5,
+    "max_tokens": 1200,
+    "chunk": 10
+  },
+  "evaluation": {
+    "split": "easy",
+    "max_tokens": 120,
+    "batch_size": 4
+  },
+  "seed_arm": "trace",
+  "eval_suffix": {
+    "base": "-base",
+    "base4bit": "-base+4bit",
+    "sft": "+sft",
+    "4bit": "+sft+4bit",
+    "trace": "+sft+trace",
+    "trace4bit": "+sft+trace+4bit",
+    "trace2bit": "+sft+trace+2bit",
+    "trace8bit": "+sft+trace+8bit"
+  },
+  "teacher_evaluation": {
+    "split": "easy",
+    "max_tokens": 400
+  }
+}
